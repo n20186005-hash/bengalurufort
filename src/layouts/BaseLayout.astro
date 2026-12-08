@@ -6,11 +6,12 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description: string;
-  image?: string;
+  image?: string | null;
   imageAlt?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   lang?: 'kn-IN' | 'en-IN';
   alternatePath?: string;
+  defaultLanguage?: 'kn-IN' | 'en-IN';
   robots?: 'index,follow' | 'noindex,follow';
 }
 const {
@@ -21,10 +22,11 @@ const {
   jsonLd,
   lang = 'kn-IN',
   alternatePath,
+  defaultLanguage = 'en-IN',
   robots = 'index,follow'
 } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
-const ogImage = Astro.site ? new URL(image, Astro.site).href : image;
+const ogImage = image && Astro.site ? new URL(image, Astro.site).href : image;
 const isEnglish = lang === 'en-IN';
 const metaImageAlt =
   imageAlt ??
@@ -33,6 +35,7 @@ const metaImageAlt =
     : 'ಬೆಂಗಳೂರು ಕೋಟೆ (Bengaluru Fort), ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, ಭಾರತ');
 const siteName = isEnglish ? 'Bengaluru Fort Bengaluru — Visitor Guide' : 'ಬೆಂಗಳೂರು ಕೋಟೆ ಬೆಂಗಳೂರು — ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ';
 const alternateAbsolute = alternatePath && Astro.site ? new URL(alternatePath, Astro.site).href : alternatePath;
+const defaultUrl = lang === defaultLanguage ? canonical : alternateAbsolute;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -46,7 +49,7 @@ const alternateAbsolute = alternatePath && Astro.site ? new URL(alternatePath, A
     {canonical && <link rel="canonical" href={canonical} />}
     {canonical && <link rel="alternate" hreflang={isEnglish ? 'en-IN' : 'kn-IN'} href={canonical} />}
     {alternateAbsolute && <link rel="alternate" hreflang={isEnglish ? 'kn-IN' : 'en-IN'} href={alternateAbsolute} />}
-    {(isEnglish ? canonical : alternateAbsolute) && <link rel="alternate" hreflang="x-default" href={isEnglish ? canonical : alternateAbsolute} />}
+    {defaultUrl && <link rel="alternate" hreflang="x-default" href={defaultUrl} />}
     <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png" />
@@ -61,11 +64,11 @@ const alternateAbsolute = alternatePath && Astro.site ? new URL(alternatePath, A
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={ogImage} />
-    <meta property="og:image:alt" content={metaImageAlt} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    {ogImage && <meta property="og:image:alt" content={metaImageAlt} />}
     {canonical && <meta property="og:url" content={canonical} />}
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:card" content={ogImage ? "summary_large_image" : "summary"} />
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}

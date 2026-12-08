@@ -1,0 +1,10 @@
+---
+import NearbyPlace from '../../components/NearbyPlace.astro';
+import { places, type Place } from '../../lib/nearby';
+export function getStaticPaths() {
+  return places.map(place => ({ params: { slug: place.slug }, props: { place } }));
+}
+interface Props { place: Place }
+const { place } = Astro.props;
+---
+<NearbyPlace lang="kn" place={place} />
