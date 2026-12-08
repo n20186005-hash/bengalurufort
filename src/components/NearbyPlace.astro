@@ -15,7 +15,7 @@ const nearbyPlaces = placeIndex >= 33
   ? places.slice(Math.max(33, placeIndex - 2), placeIndex + 3)
   : group ? places.slice(group.start, group.end) : [];
 const siblings = nearbyPlaces.filter(item => item.slug !== place.slug).slice(0, 3);
-const source = place.source || map;
+const source = place.visitSource || place.source || map;
 const accessByKind: Record<string, [string, string]> = {
   market: ['Morning is the best time to see the trade. Individual stalls set their own hours.', 'ವ್ಯಾಪಾರ ನೋಡಲು ಮುಂಜಾನೆ ಸೂಕ್ತ. ಪ್ರತಿ ಮಳಿಗೆಗೂ ಅದರದೇ ಸಮಯವಿದೆ.'],
   garden: ['Check gate hours and separate event hours on the horticulture department’s notice.', 'ಗೇಟಿನ ಸಮಯ ಮತ್ತು ಪ್ರತ್ಯೇಕ ಕಾರ್ಯಕ್ರಮದ ಸಮಯವನ್ನು ತೋಟಗಾರಿಕೆ ಇಲಾಖೆಯ ಪ್ರಕಟಣೆಯಲ್ಲಿ ನೋಡಿ.'],
@@ -68,7 +68,7 @@ const visitFaq = en
      ['Can I get there by public transport?', transport]]
   : [['ಚಿಕ್ಕ ಭೇಟಿಯಲ್ಲಿ ಯಾವುದಕ್ಕೆ ಆದ್ಯತೆ ಕೊಡಬೇಕು?', highlight],
      ['ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಯಲ್ಲಿ ಹೋಗಬಹುದೇ?', transport]];
-const faq = [...standardFaq, ...(detail ? [detail.faq] : []), ...visitFaq];
+const faq = [...standardFaq, ...(p.practicalFaq ? [p.practicalFaq] : []), ...(detail ? [detail.faq] : []), ...visitFaq];
 const title = `${p.name} | ${en ? 'Visit, Directions & Tips' : 'ಭೇಟಿ, ಸಾರಿಗೆ ಮತ್ತು ಸಲಹೆಗಳು'}`;
 const photo = place.photo;
 const jsonLd = {

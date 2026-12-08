@@ -12,9 +12,13 @@
       "description": "The Mysore-era summer residence is built around teak pillars, cusped arches and a raised verandah.",
       "route": "Start in the garden, then compare the timber columns from the front and side of the verandah.",
       "photoTip": "From the garden path, frame the whole verandah before moving closer to the arches.",
-      "hours": "",
+      "hours": "Daily 08:30–17:30.",
       "tickets": "",
-      "highlight": "Compare the timber verandah with the stone fort gateway before visiting the palace interiors."
+      "highlight": "Compare the timber verandah with the stone fort gateway before visiting the palace interiors.",
+      "practicalFaq": [
+        "Is this the palace in Srirangapatna?",
+        "Visit the Bengaluru palace beside Kote Venkataramana Temple, near Kalasipalya bus stand. Hyder Ali began the building and Tipu Sultan completed it in 1791."
+      ]
     },
     "kn": {
       "name": "ಟಿಪ್ಪು ಸುಲ್ತಾನರ ಬೇಸಿಗೆ ಅರಮನೆ",
@@ -24,14 +28,19 @@
       "description": "ಮೈಸೂರು ಆಡಳಿತ ಕಾಲದ ಈ ಬೇಸಿಗೆ ನಿವಾಸದಲ್ಲಿ ತೇಗದ ಕಂಬಗಳು, ಅಲಂಕೃತ ಕಮಾನುಗಳು ಮತ್ತು ಎತ್ತರದ ಜಗುಲಿ ಗಮನ ಸೆಳೆಯುತ್ತವೆ.",
       "route": "ತೋಟದಿಂದ ಆರಂಭಿಸಿ, ಜಗುಲಿಯ ಮುಂಭಾಗ ಮತ್ತು ಬದಿಯಿಂದ ಮರದ ಕಂಬಗಳ ವಿನ್ಯಾಸ ಹೋಲಿಸಿ.",
       "photoTip": "ತೋಟದ ದಾರಿಯಿಂದ ಜಗುಲಿಯ ಪೂರ್ಣ ನೋಟ ಸೆರೆಹಿಡಿದು ನಂತರ ಕಮಾನುಗಳ ಸಮೀಪಕ್ಕೆ ಹೋಗಿ.",
-      "hours": "",
+      "hours": "ಪ್ರತಿದಿನ 08:30–17:30.",
       "tickets": "",
-      "highlight": "ಅರಮನೆಯ ಒಳಗೆ ಹೋಗುವ ಮೊದಲು ಮರದ ಜಗುಲಿ ಮತ್ತು ಕೋಟೆಯ ಕಲ್ಲಿನ ದ್ವಾರವನ್ನು ಹೋಲಿಸಿ."
+      "highlight": "ಅರಮನೆಯ ಒಳಗೆ ಹೋಗುವ ಮೊದಲು ಮರದ ಜಗುಲಿ ಮತ್ತು ಕೋಟೆಯ ಕಲ್ಲಿನ ದ್ವಾರವನ್ನು ಹೋಲಿಸಿ.",
+      "practicalFaq": [
+        "ಇದು ಶ್ರೀರಂಗಪಟ್ಟಣದ ಅರಮನೆಯೇ?",
+        "ಕಲಾಸಿಪಾಳ್ಯ ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ ಕೋಟೆ ವೆಂಕಟರಮಣ ದೇವಾಲಯದ ಪಕ್ಕದಲ್ಲಿರುವ ಬೆಂಗಳೂರು ಅರಮನೆಗೆ ಬನ್ನಿ. ಹೈದರ್ ಅಲಿ ನಿರ್ಮಾಣ ಆರಂಭಿಸಿದರು ಮತ್ತು ಟಿಪ್ಪು ಸುಲ್ತಾನ್ 1791ರಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಿದರು."
+      ]
     },
     "photo": {
       "image": "/images/nearby/tipu-sultans-summer-palace.jpg",
       "source": "https://karnatakatravel.blogspot.com/2012/05/tipu-sultan-palace.html"
-    }
+    },
+    "visitSource": "https://bengaluruurban.nic.in/en/tourist-place/tipu-sultans-summer-palace/"
   },
   {
     "slug": "kote-venkataramana-temple",
@@ -352,9 +361,13 @@
       "description": "Turrets and battlements make the Wodeyar palace a distinctive stop in Vasanth Nagar.",
       "route": "Check the visitor entrance on Palace Road, then take in the lawn-side towers before touring the permitted rooms.",
       "photoTip": "From the visitor lawn, frame the stone towers together with the main frontage.",
-      "hours": "",
+      "hours": "Daily 10:00–17:00.",
       "tickets": "",
-      "highlight": "Use the grounds for a clear view of the turrets and battlements before entering the palace."
+      "highlight": "Use the grounds for a clear view of the turrets and battlements before entering the palace.",
+      "practicalFaq": [
+        "Is there a Kannada audio guide?",
+        "The palace offers a one-hour audio tour in Kannada and English, among other languages. Ask for your preferred language when you enter."
+      ]
     },
     "kn": {
       "name": "ಬೆಂಗಳೂರು ಅರಮನೆ",
@@ -364,14 +377,19 @@
       "description": "ಗೋಪುರಗಳು ಮತ್ತು ಕೋಟೆಯಂತಹ ಗೋಡೆಗಳಿಂದ ಒಡೆಯರ ಅರಮನೆ ವಸಂತ ನಗರದ ವಿಶಿಷ್ಟ ತಾಣವಾಗಿದೆ.",
       "route": "ಅರಮನೆ ರಸ್ತೆಯ ಸಂದರ್ಶಕರ ದ್ವಾರ ನೋಡಿ, ಹುಲ್ಲುಹಾಸಿನ ಬದಿಯ ಗೋಪುರಗಳ ನಂತರ ಅನುಮತಿಸಿದ ಕೊಠಡಿಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
       "photoTip": "ಸಂದರ್ಶಕರ ಹುಲ್ಲುಹಾಸಿನಿಂದ ಕಲ್ಲಿನ ಗೋಪುರ ಮತ್ತು ಮುಖ್ಯ ಮುಂಭಾಗವನ್ನು ಒಟ್ಟಿಗೆ ಚಿತ್ರಿಸಿ.",
-      "hours": "",
+      "hours": "ಪ್ರತಿದಿನ 10:00–17:00.",
       "tickets": "",
-      "highlight": "ಅರಮನೆ ಒಳಗೆ ಹೋಗುವ ಮೊದಲು ಆವರಣದಿಂದ ಗೋಪುರಗಳು ಮತ್ತು ಕೋಟೆಗೋಡೆಯ ಅಂಚುಗಳನ್ನು ನೋಡಿ."
+      "highlight": "ಅರಮನೆ ಒಳಗೆ ಹೋಗುವ ಮೊದಲು ಆವರಣದಿಂದ ಗೋಪುರಗಳು ಮತ್ತು ಕೋಟೆಗೋಡೆಯ ಅಂಚುಗಳನ್ನು ನೋಡಿ.",
+      "practicalFaq": [
+        "ಕನ್ನಡ ಧ್ವನಿ ಮಾರ್ಗದರ್ಶಿ ಇದೆಯೇ?",
+        "ಅರಮನೆಯಲ್ಲಿ ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಸೇರಿದಂತೆ ಹಲವು ಭಾಷೆಗಳಲ್ಲಿ ಒಂದು ಗಂಟೆಯ ಧ್ವನಿ ಪ್ರವಾಸವಿದೆ. ಪ್ರವೇಶಿಸುವಾಗ ನಿಮಗೆ ಬೇಕಾದ ಭಾಷೆಯನ್ನು ಕೇಳಿ."
+      ]
     },
     "photo": {
       "image": "/images/nearby/bangalore-palace.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Bangalore_Palace_facade_on_a_cloudy_day.jpg"
-    }
+    },
+    "visitSource": "https://bengaluruurban.nic.in/en/tourist-place/bangalore-palace/"
   },
   {
     "slug": "national-gallery-of-modern-art",
@@ -386,9 +404,13 @@
       "description": "A mansion and later gallery spaces provide different settings for modern Indian art.",
       "route": "Start at the mansion reception, read the exhibition guide and leave time for the garden on your way out.",
       "photoTip": "Frame the mansion from its garden and check the rules before photographing artworks.",
-      "hours": "",
-      "tickets": "",
-      "highlight": "Allow time for both the mansion setting and the later exhibition rooms."
+      "hours": "Tuesday–Friday 10:00–18:00. Saturday and Sunday 11:00–20:00. Closed Mondays and national holidays.",
+      "tickets": "Indian visitors ₹20. Foreign nationals ₹500. Free through class XII with school ID.",
+      "highlight": "Allow time for both the mansion setting and the later exhibition rooms.",
+      "practicalFaq": [
+        "How do school students get free admission?",
+        "Bring a school ID for free admission through class XII. Weekend opening starts one hour later than on weekdays."
+      ]
     },
     "kn": {
       "name": "ರಾಷ್ಟ್ರೀಯ ಆಧುನಿಕ ಕಲಾ ಗ್ಯಾಲರಿ ಬೆಂಗಳೂರು",
@@ -398,14 +420,19 @@
       "description": "ಹಳೆಯ ಭವನ ಮತ್ತು ನಂತರದ ಗ್ಯಾಲರಿಗಳು ಆಧುನಿಕ ಭಾರತೀಯ ಕಲೆಗೆ ವಿಭಿನ್ನ ವೀಕ್ಷಣಾ ವಾತಾವರಣ ನೀಡುತ್ತವೆ.",
       "route": "ಭವನದ ಸ್ವಾಗತ ಕಚೇರಿಯಿಂದ ಆರಂಭಿಸಿ, ಪ್ರದರ್ಶನದ ಮಾರ್ಗದರ್ಶಿ ಓದಿ, ಹಿಂದಿರುಗುವಾಗ ತೋಟಕ್ಕೂ ಸಮಯ ಕೊಡಿ.",
       "photoTip": "ತೋಟದಿಂದ ಭವನದ ಚಿತ್ರ ಸೆರೆಹಿಡಿಯಿರಿ; ಕಲಾಕೃತಿಗಳ ಚಿತ್ರಕ್ಕೂ ಮುನ್ನ ನಿಯಮ ನೋಡಿ.",
-      "hours": "",
-      "tickets": "",
-      "highlight": "ಹಳೆಯ ಭವನ ಮತ್ತು ನಂತರದ ಪ್ರದರ್ಶನ ಕೊಠಡಿಗಳು ಎರಡಕ್ಕೂ ಸಮಯ ಕೊಡಿ."
+      "hours": "ಮಂಗಳವಾರದಿಂದ ಶುಕ್ರವಾರ 10:00–18:00. ಶನಿವಾರ ಮತ್ತು ಭಾನುವಾರ 11:00–20:00. ಸೋಮವಾರ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ರಜಾದಿನಗಳಲ್ಲಿ ಮುಚ್ಚಿರುತ್ತದೆ.",
+      "tickets": "ಭಾರತೀಯ ಸಂದರ್ಶಕರಿಗೆ ₹20. ವಿದೇಶಿ ಪ್ರಜೆಗಳಿಗೆ ₹500. ಶಾಲಾ ಗುರುತಿನ ಚೀಟಿ ತೋರಿಸಿದರೆ 12ನೇ ತರಗತಿಯವರೆಗೆ ಉಚಿತ.",
+      "highlight": "ಹಳೆಯ ಭವನ ಮತ್ತು ನಂತರದ ಪ್ರದರ್ಶನ ಕೊಠಡಿಗಳು ಎರಡಕ್ಕೂ ಸಮಯ ಕೊಡಿ.",
+      "practicalFaq": [
+        "ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಪ್ರವೇಶ ಹೇಗೆ ಸಿಗುತ್ತದೆ?",
+        "12ನೇ ತರಗತಿಯವರೆಗೆ ಉಚಿತ ಪ್ರವೇಶಕ್ಕಾಗಿ ಶಾಲಾ ಗುರುತಿನ ಚೀಟಿ ತನ್ನಿ. ವಾರಾಂತ್ಯದಲ್ಲಿ ಕೆಲಸದ ದಿನಗಳಿಗಿಂತ ಒಂದು ಗಂಟೆ ತಡವಾಗಿ ತೆರೆಯುತ್ತದೆ."
+      ]
     },
     "photo": {
       "image": "/images/nearby/national-gallery-of-modern-art.jpg",
       "source": "https://www.deccanherald.com/india/karnataka/ngma-once-home-to-royals-and-the-moneyed-elite-931692.html"
-    }
+    },
+    "visitSource": "https://ngmaindia.gov.in/ngma_bangaluru_hours_admission.asp"
   },
   {
     "slug": "karnataka-chitrakala-parishath",
@@ -964,9 +991,13 @@
       "description": "The hilltop complex combines a large worship hall with terraces above the surrounding neighbourhood.",
       "route": "Follow the visitor queue uphill and allow time for the shrine and outer terrace.",
       "photoTip": "Frame the hilltop towers from below, outside the shrine photography restrictions.",
-      "hours": "",
+      "hours": "Darshan 04:15–05:15, 07:15–13:15 and 16:15–20:00. There is no afternoon break on weekends and public holidays.",
       "tickets": "",
-      "highlight": "Allow time for both the worship hall and the view from the terraces."
+      "highlight": "Allow time for both the worship hall and the view from the terraces.",
+      "practicalFaq": [
+        "Can I take photographs inside the temple?",
+        "Photography is prohibited indoors. For wheelchair, ramp or lift access, ask at the temple reception."
+      ]
     },
     "kn": {
       "name": "ಇಸ್ಕಾನ್ ಶ್ರೀ ರಾಧಾ ಕೃಷ್ಣ ದೇವಾಲಯ",
@@ -976,14 +1007,19 @@
       "description": "ಬೆಟ್ಟದ ಮೇಲಿರುವ ಈ ದೇವಾಲಯದಲ್ಲಿ ದೊಡ್ಡ ಆರಾಧನಾ ಮಂಟಪ ಮತ್ತು ಸುತ್ತಿನ ಬಡಾವಣೆಯನ್ನು ನೋಡುವ ತಾರಸಿಗಳಿವೆ.",
       "route": "ಸಂದರ್ಶಕರ ಸರದಿ ದಾರಿಯಲ್ಲಿ ಮೇಲಕ್ಕೆ ಹೋಗಿ; ಸನ್ನಿಧಿ ಮತ್ತು ಹೊರ ತಾರಸಿಗೆ ಸಮಯ ಕೊಡಿ.",
       "photoTip": "ಸನ್ನಿಧಿಯ ಛಾಯಾಚಿತ್ರ ನಿರ್ಬಂಧದ ಹೊರಗೆ, ಕೆಳಗಿನಿಂದ ಗೋಪುರಗಳನ್ನು ಚಿತ್ರಿಸಿ.",
-      "hours": "",
+      "hours": "ದರ್ಶನ 04:15–05:15, 07:15–13:15 ಮತ್ತು 16:15–20:00. ವಾರಾಂತ್ಯ ಮತ್ತು ಸಾರ್ವಜನಿಕ ರಜಾದಿನಗಳಲ್ಲಿ ಮಧ್ಯಾಹ್ನ ವಿರಾಮವಿಲ್ಲ.",
       "tickets": "",
-      "highlight": "ಪೂಜಾ ಸಭಾಂಗಣ ಮತ್ತು ಮೇಲ್ಛಾವಣಿಯ ತೆರೆದ ಅಂಗಳದ ನೋಟ ಎರಡಕ್ಕೂ ಸಮಯ ಕೊಡಿ."
+      "highlight": "ಪೂಜಾ ಸಭಾಂಗಣ ಮತ್ತು ಮೇಲ್ಛಾವಣಿಯ ತೆರೆದ ಅಂಗಳದ ನೋಟ ಎರಡಕ್ಕೂ ಸಮಯ ಕೊಡಿ.",
+      "practicalFaq": [
+        "ದೇವಾಲಯದ ಒಳಗೆ ಚಿತ್ರ ತೆಗೆಯಬಹುದೇ?",
+        "ದೇವಾಲಯದ ಒಳಗೆ ಛಾಯಾಚಿತ್ರ ತೆಗೆಯುವಂತಿಲ್ಲ. ಗಾಲಿಕುರ್ಚಿ, ಇಳಿಜಾರು ದಾರಿ ಅಥವಾ ಲಿಫ್ಟ್‌ಗಾಗಿ ಸ್ವಾಗತ ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ."
+      ]
     },
     "photo": {
       "image": "/images/nearby/iskcon-bangalore.jpg",
       "source": "https://www.tusktravel.com/blog/famous-iskcon-temples-in-india/"
-    }
+    },
+    "visitSource": "https://www.iskconbangalore.org/contact-us/"
   },
   {
     "slug": "seshadri-iyer-memorial-hall",
@@ -1100,9 +1136,13 @@
       "description": "Zoo paths and separately arranged safari visits offer different ways to see the park’s animals.",
       "route": "Choose zoo or safari access before arrival and leave travel time for the road beyond the city.",
       "photoTip": "Use marked viewing areas and keep cameras off animal barriers.",
-      "hours": "",
+      "hours": "Closed Tuesdays. Zoo and butterfly park 09:30–17:00. Safari 10:00–16:30.",
       "tickets": "",
-      "highlight": "Decide whether to do the zoo, the safari or both before entering the park."
+      "highlight": "Decide whether to do the zoo, the safari or both before entering the park.",
+      "practicalFaq": [
+        "Should I visit the zoo or take the safari first?",
+        "If the safari is your priority, start there. It finishes at 16:30, half an hour before the zoo and butterfly park."
+      ]
     },
     "kn": {
       "name": "ಬನ್ನೇರುಘಟ್ಟ ಜೈವಿಕ ಉದ್ಯಾನ",
@@ -1112,14 +1152,19 @@
       "description": "ಮೃಗಾಲಯದ ನಡೆ ದಾರಿಗಳು ಮತ್ತು ಪ್ರತ್ಯೇಕವಾಗಿ ಆಯೋಜಿಸುವ ಸಫಾರಿ ಮೂಲಕ ಉದ್ಯಾನದ ಪ್ರಾಣಿಗಳನ್ನು ಬೇರೆ ರೀತಿಯಲ್ಲಿ ನೋಡಬಹುದು.",
       "route": "ಬರುವ ಮುನ್ನ ಮೃಗಾಲಯ ಅಥವಾ ಸಫಾರಿ ಆಯ್ದು, ನಗರದ ಹೊರಗಿನ ರಸ್ತೆ ಪ್ರಯಾಣಕ್ಕೂ ಸಮಯ ಕೊಡಿ.",
       "photoTip": "ಗುರುತಿಸಿದ ವೀಕ್ಷಣಾ ಪ್ರದೇಶ ಬಳಸಿ; ಪ್ರಾಣಿ ತಡೆಗೋಡೆಗಳ ಮೇಲೆ ಕ್ಯಾಮೆರಾ ಇಡಬೇಡಿ.",
-      "hours": "",
+      "hours": "ಮಂಗಳವಾರ ಮುಚ್ಚಿರುತ್ತದೆ. ಮೃಗಾಲಯ ಮತ್ತು ಚಿಟ್ಟೆ ಉದ್ಯಾನ 09:30–17:00. ಸಫಾರಿ 10:00–16:30.",
       "tickets": "",
-      "highlight": "ಉದ್ಯಾನ ಪ್ರವೇಶಿಸುವ ಮೊದಲು ಮೃಗಾಲಯ, ಸಫಾರಿ ಅಥವಾ ಎರಡನ್ನೂ ನೋಡಬೇಕೇ ಎಂದು ತೀರ್ಮಾನಿಸಿ."
+      "highlight": "ಉದ್ಯಾನ ಪ್ರವೇಶಿಸುವ ಮೊದಲು ಮೃಗಾಲಯ, ಸಫಾರಿ ಅಥವಾ ಎರಡನ್ನೂ ನೋಡಬೇಕೇ ಎಂದು ತೀರ್ಮಾನಿಸಿ.",
+      "practicalFaq": [
+        "ಮೊದಲು ಮೃಗಾಲಯ ನೋಡಬೇಕೇ ಅಥವಾ ಸಫಾರಿಗೆ ಹೋಗಬೇಕೇ?",
+        "ಸಫಾರಿ ಮುಖ್ಯವಾಗಿದ್ದರೆ ಅಲ್ಲಿಂದ ಆರಂಭಿಸಿ. ಅದು 16:30ಕ್ಕೆ, ಮೃಗಾಲಯ ಮತ್ತು ಚಿಟ್ಟೆ ಉದ್ಯಾನ ಮುಚ್ಚುವ ಅರ್ಧ ಗಂಟೆ ಮುನ್ನ ಮುಗಿಯುತ್ತದೆ."
+      ]
     },
     "photo": {
       "image": "/images/nearby/bannerghatta-biological-park.jpg",
       "source": "https://www.deccanherald.com/india/karnataka/bengaluru/hakki-pikki-iruliga-tribals-get-land-rights-in-bannerghatta-2660079"
-    }
+    },
+    "visitSource": "https://www.bannerughattabiopark.org/time_to_visit.html"
   },
   {
     "slug": "st-andrews-church",
