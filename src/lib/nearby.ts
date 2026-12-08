@@ -16,4 +16,7 @@ export const groups = [
   { en: 'Gandhi Nagar, Malleshwaram and Rajajinagar', kn: 'ಗಾಂಧಿನಗರ, ಮಲ್ಲೇಶ್ವರ ಮತ್ತು ರಾಜಾಜಿನಗರ', start: 24, end: 29 },
   { en: 'Central Library', kn: 'ಕೇಂದ್ರ ಗ್ರಂಥಾಲಯ', start: 29, end: 30 },
   { en: 'South Bengaluru', kn: 'ದಕ್ಷಿಣ ಬೆಂಗಳೂರು', start: 30, end: 33 },
+  { en: 'Cantonment and Shivajinagar', kn: 'ಕಂಟೋನ್ಮೆಂಟ್ ಮತ್ತು ಶಿವಾಜಿನಗರ', start: 33, end: 35 },
+  { en: 'Fraser Town and Cleveland Town', kn: 'ಫ್ರೇಸರ್ ಟೌನ್ ಮತ್ತು ಕ್ಲೀವ್‌ಲ್ಯಾಂಡ್ ಟೌನ್', start: 35, end: 38 },
+  { en: 'Richards Town and Cooke Town', kn: 'ರಿಚರ್ಡ್ಸ್ ಟೌನ್ ಮತ್ತು ಕುಕ್ ಟೌನ್', start: 38, end: 41 },
 ];

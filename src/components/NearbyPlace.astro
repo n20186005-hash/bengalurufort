@@ -7,7 +7,11 @@ const en = lang === 'en';
 const p = place[lang];
 const map = mapHref(place);
 const group = groups.find(g => places.slice(g.start, g.end).some(item => item.slug === place.slug));
-const siblings = group ? places.slice(group.start, group.end).filter(item => item.slug !== place.slug).slice(0, 3) : [];
+const placeIndex = places.findIndex(item => item.slug === place.slug);
+const nearbyPlaces = placeIndex >= 33
+  ? places.slice(Math.max(33, placeIndex - 2), placeIndex + 3)
+  : group ? places.slice(group.start, group.end) : [];
+const siblings = nearbyPlaces.filter(item => item.slug !== place.slug).slice(0, 3);
 const source = place.source || map;
 const accessByKind: Record<string, [string, string]> = {
   market: ['Morning is the best time to see the trade. Individual stalls set their own hours.', 'ವ್ಯಾಪಾರ ನೋಡಲು ಮುಂಜಾನೆ ಸೂಕ್ತ. ಪ್ರತಿ ಮಳಿಗೆಗೂ ಅದರದೇ ಸಮಯವಿದೆ.'],
@@ -90,7 +94,7 @@ const jsonLd = {
       {photo && (
         <figure class="arch-card overflow-hidden lg:w-96">
           <img class="aspect-[4/3] w-full object-cover" src={photo.image} alt={p.name} fetchpriority="high" />
-          <figcaption class="px-4 py-3 text-sm"><a class="text-fort underline" href={photo.source}>{en ? 'Photo and credit' : 'ಛಾಯಾಚಿತ್ರ ಮತ್ತು ಕೃಪೆ'}</a></figcaption>
+          <figcaption class="px-4 py-3 text-sm">{photo.caption && <span class="block">{photo.caption[lang]}</span>}<a class="text-fort underline" href={photo.source}>{en ? 'Photo and credit' : 'ಛಾಯಾಚಿತ್ರ ಮತ್ತು ಕೃಪೆ'}</a></figcaption>
         </figure>
       )}
     </section>
