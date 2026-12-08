@@ -1,0 +1,320 @@
+{
+  "st-andrews-church": {
+    "source": "https://standrewschurch.org.in/brief-history/",
+    "en": {
+      "about": "St Andrew’s congregation, Church of South India, looks after the church and its worship programme. The Scottish congregation opened the kirk here in November 1866, when Cubbon Road served Bangalore’s Cantonment.",
+      "features": "Look past the tall red tower to the pointed openings and pale trim, then follow the repeating side windows along Cubbon Road. Seen from the pavement, the tower and nave read as two distinct parts of the building.",
+      "steps": [
+        "Begin on the Cubbon Road pavement",
+        "Look along the side windows before approaching the gate",
+        "Continue toward Shivajinagar for Russell Market"
+      ],
+      "transport": "From M.G. Road metro, use an auto-rickshaw or walk toward Cubbon Road. Give the driver Cubbon Road and the kirk’s name together.",
+      "faq": [
+        "Can I see the architecture with the gate closed?",
+        "Yes. The Cubbon Road pavement gives a view of the tower and the long side elevation."
+      ]
+    },
+    "kn": {
+      "about": "ದಕ್ಷಿಣ ಭಾರತ ಚರ್ಚ್‌ನ ಸೇಂಟ್ ಆಂಡ್ರೂಸ್ ಸಭೆಯು ಕಟ್ಟಡ ಮತ್ತು ಆರಾಧನಾ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತದೆ. ಕಬ್ಬನ್ ರಸ್ತೆ ಬೆಂಗಳೂರು ಕಂಟೋನ್ಮೆಂಟ್‌ನ ಭಾಗವಾಗಿದ್ದಾಗ ಸ್ಕಾಟಿಷ್ ಸಭೆಯು 1866ರ ನವೆಂಬರ್‌ನಲ್ಲಿ ಇಲ್ಲಿ ಚರ್ಚ್ ತೆರೆಯಿತು.",
+      "features": "ಎತ್ತರದ ಕೆಂಪು ಗೋಪುರದ ಬಳಿಕ ಮೊನಚಾದ ಕಮಾನು ಮತ್ತು ತಿಳಿ ಬಣ್ಣದ ಅಂಚು ಗಮನಿಸಿ. ಕಬ್ಬನ್ ರಸ್ತೆಯ ಬದಿಯಲ್ಲಿ ಒಂದೇ ಲಯದಲ್ಲಿ ಕಾಣುವ ಕಿಟಕಿಗಳನ್ನು ನೋಡಿ. ಪಾದಚಾರಿ ಮಾರ್ಗದಿಂದ ಗೋಪುರ ಮತ್ತು ಪ್ರಾರ್ಥನಾ ಸಭಾಂಗಣ ಎರಡು ಪ್ರತ್ಯೇಕ ಭಾಗಗಳಾಗಿ ಕಾಣುತ್ತವೆ.",
+      "steps": [
+        "ಕಬ್ಬನ್ ರಸ್ತೆಯ ಪಾದಚಾರಿ ಮಾರ್ಗದಲ್ಲಿ ಆರಂಭಿಸಿ",
+        "ಗೇಟಿನತ್ತ ಹೋಗುವ ಮುನ್ನ ಪಕ್ಕದ ಕಿಟಕಿಗಳ ಸಾಲು ನೋಡಿ",
+        "ರಸೆಲ್ ಮಾರುಕಟ್ಟೆಗೆ ಶಿವಾಜಿನಗರದತ್ತ ಮುಂದುವರಿಯಿರಿ"
+      ],
+      "transport": "ಎಂ.ಜಿ. ರಸ್ತೆ ಮೆಟ್ರೋದಿಂದ ಕಬ್ಬನ್ ರಸ್ತೆಯತ್ತ ನಡೆದು ಅಥವಾ ಆಟೋದಲ್ಲಿ ಬನ್ನಿ. ಚಾಲಕರಿಗೆ ಕಬ್ಬನ್ ರಸ್ತೆ ಮತ್ತು ಚರ್ಚ್ ಹೆಸರನ್ನು ಒಟ್ಟಿಗೆ ತಿಳಿಸಿ.",
+      "faq": [
+        "ಗೇಟ್ ಮುಚ್ಚಿದ್ದರೂ ವಾಸ್ತುಶಿಲ್ಪ ನೋಡಬಹುದೇ?",
+        "ಹೌದು. ಕಬ್ಬನ್ ರಸ್ತೆಯ ಪಾದಚಾರಿ ಮಾರ್ಗದಿಂದ ಗೋಪುರ ಮತ್ತು ಉದ್ದನೆಯ ಪಾರ್ಶ್ವ ಕಾಣುತ್ತವೆ."
+      ]
+    },
+    "photos": [
+      {
+        "image": "/images/nearby/st-andrews-church-detail.jpg",
+        "source": "https://www.tripadvisor.in/Attraction_Review-g297628-d4400999-Reviews-St_Andrew_s_Church-Bengaluru_Bangalore_District_Karnataka.html",
+        "caption": {
+          "en": "Tower and nave after dark",
+          "kn": "ರಾತ್ರಿಯ ಬೆಳಕಿನಲ್ಲಿ ಗೋಪುರ ಮತ್ತು ಸಭಾಂಗಣ"
+        }
+      }
+    ],
+    "mapQuery": "CSI St Andrews Church, Cubbon Road, Bengaluru"
+  },
+  "russell-market": {
+    "source": "https://data.opencity.in/dataset/6442ea62-7f2d-49c2-9de1-320d6a5c1de1/resource/6c27af3a-3424-4329-9fd8-fd091716dc77/download/bccc-revised-new-english-speech-2026-27.pdf#page=10",
+    "en": {
+      "about": "Bengaluru Central City Corporation lists Russell Market’s redevelopment in its municipal budget. The 1927 market building grew out of the earlier Shivajinagar marketplace and still gives the surrounding shopping streets their focus.",
+      "features": "The entrance arch and corner turrets are easiest to see before you enter the busy frontage. Look for produce and flower stalls, and leave room for handcarts where the shopfronts narrow.",
+      "steps": [
+        "Begin on the Shivajinagar side and find the signed entrance",
+        "Follow the active produce stalls without blocking unloading",
+        "Return to the frontage for the view toward St Mary’s Basilica"
+      ],
+      "transport": "Use Shivajinagar bus station as your approach. Walk toward the signed market entrance by St Mary’s Basilica.",
+      "faq": [
+        "Should I set aside time for the church next door?",
+        "Yes. The market and St Mary’s Basilica are separate stops on the same frontage area. Finish your shopping before going to the church."
+      ]
+    },
+    "kn": {
+      "about": "ಬೆಂಗಳೂರು ಕೇಂದ್ರ ನಗರ ಪಾಲಿಕೆ ರಸೆಲ್ ಮಾರುಕಟ್ಟೆಯ ಪುನರಾಭಿವೃದ್ಧಿಯನ್ನು ತನ್ನ ಬಜೆಟ್‌ನಲ್ಲಿ ಸೇರಿಸಿದೆ. ಶಿವಾಜಿನಗರದ ಹಿಂದಿನ ಮಾರುಕಟ್ಟೆಯಿಂದ ಬೆಳೆದ ಈ 1927ರ ಕಟ್ಟಡ ಇಂದಿಗೂ ಸುತ್ತಿನ ವ್ಯಾಪಾರ ಬೀದಿಗಳ ಕೇಂದ್ರವಾಗಿದೆ.",
+      "features": "ಜನನಿಬಿಡ ಮುಂಭಾಗಕ್ಕೆ ಹೋಗುವ ಮುನ್ನ ಪ್ರವೇಶ ಕಮಾನು ಮತ್ತು ಮೂಲೆಗಳ ಸಣ್ಣ ಗೋಪುರಗಳು ಚೆನ್ನಾಗಿ ಕಾಣುತ್ತವೆ. ಹಣ್ಣು, ತರಕಾರಿ ಮತ್ತು ಹೂವಿನ ಮಳಿಗೆಗಳನ್ನು ನೋಡಿ. ದಾರಿ ಕಿರಿದಾದಲ್ಲಿ ತಳ್ಳುಗಾಡಿಗಳಿಗೆ ಜಾಗ ಬಿಡಿ.",
+      "steps": [
+        "ಶಿವಾಜಿನಗರದ ಬದಿಯಿಂದ ಹೆಸರಿನ ಫಲಕವಿರುವ ಪ್ರವೇಶ ಹುಡುಕಿ",
+        "ಸರಕು ಇಳಿಸುವವರಿಗೆ ಅಡ್ಡಿಯಾಗದೆ ಹಣ್ಣು ತರಕಾರಿ ಮಳಿಗೆಗಳ ಬಳಿ ಸಾಗಿರಿ",
+        "ಸೇಂಟ್ ಮೇರೀಸ್ ಬೆಸಿಲಿಕಾದತ್ತ ನೋಟಕ್ಕೆ ಮುಂಭಾಗಕ್ಕೆ ಮರಳಿ"
+      ],
+      "transport": "ಶಿವಾಜಿನಗರ ಬಸ್ ನಿಲ್ದಾಣದ ಮೂಲಕ ಬನ್ನಿ. ಅಲ್ಲಿಂದ ಸೇಂಟ್ ಮೇರೀಸ್ ಬೆಸಿಲಿಕಾ ಪಕ್ಕದ ಮಾರುಕಟ್ಟೆಯ ಫಲಕದತ್ತ ನಡೆದು ಬನ್ನಿ.",
+      "faq": [
+        "ಪಕ್ಕದ ಚರ್ಚ್‌ಗೂ ಸಮಯ ಇಡಬೇಕೇ?",
+        "ಹೌದು. ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಸೇಂಟ್ ಮೇರೀಸ್ ಬೆಸಿಲಿಕಾ ಒಂದೇ ವಲಯದ ಎರಡು ಪ್ರತ್ಯೇಕ ತಾಣಗಳು. ಖರೀದಿ ಮುಗಿಸಿ ಚರ್ಚ್‌ಗೆ ಹೋಗಿ."
+      ]
+    },
+    "photos": [
+      {
+        "image": "/images/nearby/russell-market-detail.jpg",
+        "source": "https://www.deccanherald.com/india/karnataka/bengaluru/bengalurus-russell-market-set-for-makeover-3725891",
+        "caption": {
+          "en": "The working market frontage",
+          "kn": "ಮಾರುಕಟ್ಟೆಯ ಜನನಿಬಿಡ ಮುಂಭಾಗ"
+        }
+      }
+    ],
+    "mapQuery": "Russell Market, Shivajinagar, Bengaluru"
+  },
+  "st-johns-church-cleveland-town": {
+    "source": "https://stjohnsbangalore.church/",
+    "en": {
+      "about": "St John’s Church is a Church of South India parish on St John’s Hill. The foundation was laid in 1853, and the church was consecrated in 1857, leaving Cleveland Town a landmark from the Cantonment’s Anglican period.",
+      "features": "From the Church Road approach look for the clock in the tower and the pointed side openings. Give the stone cross in front its own view before stepping back to see how it aligns with the tower.",
+      "steps": [
+        "Start at 132 Church Road",
+        "Look at the cross and tower from the public approach",
+        "Continue to the cathedral via Promenade Road"
+      ],
+      "transport": "Ask for the Church Road entrance in Cleveland Town. If arriving from the cathedral, walk from Promenade Road to Church Road.",
+      "faq": [
+        "Which of the two Cleveland Town churches is on Church Road?",
+        "St John’s is on Church Road. St Francis Xavier Cathedral is at Father Servanton Circle on Promenade Road."
+      ]
+    },
+    "kn": {
+      "about": "ಸೇಂಟ್ ಜಾನ್ಸ್ ಬೆಟ್ಟದ ಈ ಚರ್ಚ್ ದಕ್ಷಿಣ ಭಾರತ ಚರ್ಚ್‌ನ ಪ್ಯಾರಿಷ್. 1853ರಲ್ಲಿ ಅಡಿಪಾಯ ಹಾಕಿ 1857ರಲ್ಲಿ ಚರ್ಚ್ ಸಮರ್ಪಿಸಲಾಯಿತು. ಇದು ಕಂಟೋನ್ಮೆಂಟ್‌ನ ಆಂಗ್ಲಿಕನ್ ಕಾಲದ ಕ್ಲೀವ್‌ಲ್ಯಾಂಡ್ ಟೌನ್ ಹೆಗ್ಗುರುತು.",
+      "features": "ಚರ್ಚ್ ರಸ್ತೆಯಿಂದ ಗೋಪುರದ ಗಡಿಯಾರ ಮತ್ತು ಪಕ್ಕದ ಮೊನಚು ಕಮಾನುಗಳನ್ನು ಗಮನಿಸಿ. ಮೊದಲು ಎದುರಿನ ಕಲ್ಲಿನ ಶಿಲುಬೆಯನ್ನು ಹತ್ತಿರದಿಂದ ನೋಡಿ, ಬಳಿಕ ಅದು ಗೋಪುರದೊಂದಿಗೆ ಹೇಗೆ ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಕಾಣುತ್ತದೆ ನೋಡಿ.",
+      "steps": [
+        "132 ಚರ್ಚ್ ರಸ್ತೆಯಿಂದ ಆರಂಭಿಸಿ",
+        "ಸಾರ್ವಜನಿಕ ದಾರಿಯಿಂದ ಶಿಲುಬೆ ಮತ್ತು ಗೋಪುರ ನೋಡಿ",
+        "ಪ್ರೊಮನೇಡ್ ರಸ್ತೆಯ ಮೂಲಕ ಕ್ಯಾಥೆಡ್ರಲ್‌ಗೆ ಸಾಗಿರಿ"
+      ],
+      "transport": "ಕ್ಲೀವ್‌ಲ್ಯಾಂಡ್ ಟೌನ್‌ನ ಚರ್ಚ್ ರಸ್ತೆ ಪ್ರವೇಶ ಕೇಳಿ. ಕ್ಯಾಥೆಡ್ರಲ್‌ನಿಂದ ಬಂದರೆ ಪ್ರೊಮನೇಡ್ ರಸ್ತೆಯಿಂದ ಚರ್ಚ್ ರಸ್ತೆಗೆ ನಡೆದು ಬನ್ನಿ.",
+      "faq": [
+        "ಕ್ಲೀವ್‌ಲ್ಯಾಂಡ್ ಟೌನ್‌ನ ಎರಡು ಚರ್ಚ್‌ಗಳಲ್ಲಿ ಯಾವುದು ಚರ್ಚ್ ರಸ್ತೆಯಲ್ಲಿದೆ?",
+        "ಸೇಂಟ್ ಜಾನ್ಸ್ ಚರ್ಚ್ ಚರ್ಚ್ ರಸ್ತೆಯಲ್ಲಿದೆ. ಸೇಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಝೇವಿಯರ್ ಕ್ಯಾಥೆಡ್ರಲ್ ಪ್ರೊಮನೇಡ್ ರಸ್ತೆಯ ಫಾದರ್ ಸರ್ವಾಂಟನ್ ವೃತ್ತದಲ್ಲಿದೆ."
+      ]
+    },
+    "photos": [],
+    "mapQuery": "CSI St Johns Church, 132 Church Road, Cleveland Town, Bengaluru 560005"
+  },
+  "st-francis-xavier-cathedral": {
+    "source": "https://demo.sfxcathedral.in/home/page/about",
+    "en": {
+      "about": "The cathedral parish of the Archdiocese of Bangalore looks after the Catholic cathedral at Father Servanton Circle. Its place in Cleveland Town makes it a useful comparison with the Church of South India’s St John’s Church nearby. The present church opened in 1932 and became a cathedral in 1940.",
+      "features": "Look up at the twin towers from the forecourt, then compare the pale stone frontage with the blue doors and the much deeper side elevation. The corner view shows how the building sits at the junction.",
+      "steps": [
+        "Enter from Promenade Road when the gate is open",
+        "Pause in the forecourt for the two towers",
+        "Use the pavement back toward Church Road for St John’s"
+      ],
+      "transport": "Set the drop-off to Father Servanton Circle on Promenade Road. From St John’s, follow the connecting public streets to the circle.",
+      "faq": [
+        "Where can I stand for a full façade photo?",
+        "Use the forecourt when open. Give people entering for worship room at the steps and stay out of the traffic circle."
+      ]
+    },
+    "kn": {
+      "about": "ಬೆಂಗಳೂರು ಮಹಾಧರ್ಮಕ್ಷೇತ್ರದ ಕ್ಯಾಥೆಡ್ರಲ್ ಪ್ಯಾರಿಷ್ ಫಾದರ್ ಸರ್ವಾಂಟನ್ ವೃತ್ತದ ಈ ಕ್ಯಾಥೋಲಿಕ್ ಚರ್ಚ್ ನೋಡಿಕೊಳ್ಳುತ್ತದೆ. ಕ್ಲೀವ್‌ಲ್ಯಾಂಡ್ ಟೌನ್‌ನಲ್ಲಿರುವುದರಿಂದ ಪಕ್ಕದ ದಕ್ಷಿಣ ಭಾರತ ಚರ್ಚ್‌ನ ಸೇಂಟ್ ಜಾನ್ಸ್ ಚರ್ಚ್ ಜೊತೆಗೆ ವಾಸ್ತುಶಿಲ್ಪ ಹೋಲಿಸಬಹುದು. ಈಗಿನ ಚರ್ಚ್ 1932ರಲ್ಲಿ ಉದ್ಘಾಟನೆಯಾಗಿ 1940ರಲ್ಲಿ ಕ್ಯಾಥೆಡ್ರಲ್ ಆಯಿತು.",
+      "features": "ಎದುರಿನ ಅಂಗಳದಿಂದ ಜೋಡಿ ಗೋಪುರ ನೋಡಿ. ತಿಳಿ ಕಲ್ಲಿನ ಮುಂಭಾಗವನ್ನು ನೀಲಿ ಬಾಗಿಲುಗಳು ಮತ್ತು ಉದ್ದನೆಯ ಪಾರ್ಶ್ವದೊಂದಿಗೆ ಹೋಲಿಸಿ. ಮೂಲೆಯ ನೋಟ ಕಟ್ಟಡವು ರಸ್ತೆ ಕೂಡುವ ಸ್ಥಳದಲ್ಲಿ ಹೇಗೆ ನಿಂತಿದೆ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ.",
+      "steps": [
+        "ಗೇಟ್ ತೆರೆದಿದ್ದರೆ ಪ್ರೊಮನೇಡ್ ರಸ್ತೆಯಿಂದ ಬನ್ನಿ",
+        "ಎದುರಿನ ಅಂಗಳದಲ್ಲಿ ನಿಂತು ಜೋಡಿ ಗೋಪುರ ನೋಡಿ",
+        "ಸೇಂಟ್ ಜಾನ್ಸ್‌ಗೆ ಚರ್ಚ್ ರಸ್ತೆಯ ಪಾದಚಾರಿ ಮಾರ್ಗ ಹಿಡಿಯಿರಿ"
+      ],
+      "transport": "ಪ್ರೊಮನೇಡ್ ರಸ್ತೆಯ ಫಾದರ್ ಸರ್ವಾಂಟನ್ ವೃತ್ತದಲ್ಲಿ ಇಳಿಯಿರಿ. ಸೇಂಟ್ ಜಾನ್ಸ್‌ನಿಂದ ವೃತ್ತದವರೆಗೆ ಸಾರ್ವಜನಿಕ ಬೀದಿಗಳ ಮೂಲಕ ನಡೆದು ಬನ್ನಿ.",
+      "faq": [
+        "ಮುಂಭಾಗದ ಪೂರ್ಣ ಚಿತ್ರಕ್ಕೆ ಎಲ್ಲಿ ನಿಲ್ಲಬಹುದು?",
+        "ತೆರೆದಿದ್ದರೆ ಎದುರಿನ ಅಂಗಳ ಬಳಸಿ. ಆರಾಧನೆಗೆ ಬರುವವರಿಗೆ ಮೆಟ್ಟಿಲುಗಳಲ್ಲಿ ಜಾಗ ಬಿಡಿ ಮತ್ತು ವೃತ್ತದ ವಾಹನ ದಾರಿಗೆ ಇಳಿಯಬೇಡಿ."
+      ]
+    },
+    "photos": [
+      {
+        "image": "/images/nearby/st-francis-xavier-cathedral-detail.jpg",
+        "source": "https://www.outlooktraveller.com/destinations/india/top-5-most-beautiful-churches-to-visit-in-bangalore-this-christmas-2024",
+        "caption": {
+          "en": "Oblique view of the cathedral towers and side wall",
+          "kn": "ಕ್ಯಾಥೆಡ್ರಲ್ ಗೋಪುರ ಮತ್ತು ಪಕ್ಕದ ಗೋಡೆಯ ಓರೆ ನೋಟ"
+        }
+      }
+    ],
+    "mapQuery": "St Francis Xavier Cathedral, Father Servanton Circle, Promenade Road, Bengaluru 560005"
+  },
+  "coles-park": {
+    "source": "https://www.newindianexpress.com/cities/bengaluru/2012/Nov/26/coles-park-a-park-right-out-of-history--428233.html",
+    "en": {
+      "about": "Coles Park, also called Freedom Fighters Park, is a public municipal garden in Fraser Town. The park’s paths and pavilion sit apart from the busy St John’s Road frontage and have long served the surrounding neighbourhood.",
+      "features": "Look along the tree-lined walking path before turning toward the pavilion. A short loop offers both close shade and a wider view of the garden without walking across planted beds.",
+      "steps": [
+        "Read the gate notice on St John’s Road",
+        "Take the main path toward the pavilion",
+        "Use the loop to return to the same gate"
+      ],
+      "transport": "Ask for Coles Park on St John’s Road. From Cleveland Town, use the street-side gate and allow time for crossings.",
+      "faq": [
+        "Why does a map show Freedom Fighters Park?",
+        "That is another name for Coles Park in Fraser Town. Use St John’s Road to identify the garden."
+      ]
+    },
+    "kn": {
+      "about": "ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರ ಉದ್ಯಾನ ಎಂದೂ ಕರೆಯುವ ಕೋಲ್ಸ್ ಪಾರ್ಕ್ ಫ್ರೇಸರ್ ಟೌನ್‌ನ ನಗರಪಾಲಿಕೆಯ ಸಾರ್ವಜನಿಕ ಉದ್ಯಾನ. ಸೇಂಟ್ ಜಾನ್ಸ್ ರಸ್ತೆಯ ದಟ್ಟ ಸಂಚಾರದಿಂದ ಒಳಗಿರುವ ದಾರಿ ಮತ್ತು ಮಂಟಪ ಬಹುಕಾಲದಿಂದ ಸ್ಥಳೀಯರಿಗೆ ಬಳಕೆಯಾಗುತ್ತಿವೆ.",
+      "features": "ಮಂಟಪದ ಕಡೆ ತಿರುಗುವ ಮುನ್ನ ಮರಗಳ ಸಾಲಿನ ನಡಿಗೆ ದಾರಿ ನೋಡಿ. ಚಿಕ್ಕ ಸುತ್ತು ಹಾಕಿದರೆ ನೆಟ್ಟ ಗಿಡಗಳ ನಡುವೆ ನಡೆಯದೆ ನೆರಳು ಮತ್ತು ತೋಟದ ವಿಶಾಲ ನೋಟ ಎರಡೂ ಸಿಗುತ್ತವೆ.",
+      "steps": [
+        "ಸೇಂಟ್ ಜಾನ್ಸ್ ರಸ್ತೆಯ ಗೇಟಿನ ಫಲಕ ಓದಿ",
+        "ಮುಖ್ಯ ದಾರಿಯಲ್ಲಿ ಮಂಟಪದತ್ತ ಸಾಗಿರಿ",
+        "ಸುತ್ತುದಾರಿಯಿಂದ ಅದೇ ಗೇಟಿಗೆ ಮರಳಿ"
+      ],
+      "transport": "ಸೇಂಟ್ ಜಾನ್ಸ್ ರಸ್ತೆಯ ಕೋಲ್ಸ್ ಪಾರ್ಕ್ ಕೇಳಿ. ಕ್ಲೀವ್‌ಲ್ಯಾಂಡ್ ಟೌನ್‌ನಿಂದ ಬಂದರೆ ರಸ್ತೆ ಪಕ್ಕದ ಗೇಟ್ ಬಳಸಿ ಮತ್ತು ರಸ್ತೆ ದಾಟಲು ಸಮಯ ಇಡಿ.",
+      "faq": [
+        "ನಕ್ಷೆಯಲ್ಲಿ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರ ಉದ್ಯಾನ ಎಂದು ಏಕೆ ಕಾಣುತ್ತದೆ?",
+        "ಅದು ಫ್ರೇಸರ್ ಟೌನ್‌ನ ಕೋಲ್ಸ್ ಪಾರ್ಕ್‌ನ ಇನ್ನೊಂದು ಹೆಸರು. ಉದ್ಯಾನ ಗುರುತಿಸಲು ಸೇಂಟ್ ಜಾನ್ಸ್ ರಸ್ತೆ ನೋಡಿ."
+      ]
+    },
+    "photos": [
+      {
+        "image": "/images/nearby/coles-park-detail.jpg",
+        "source": "https://wikimapia.org/9478342/Coles-Park",
+        "caption": {
+          "en": "Pavilion at the end of the garden path",
+          "kn": "ಉದ್ಯಾನದ ದಾರಿಯ ತುದಿಯ ಮಂಟಪ"
+        }
+      }
+    ],
+    "mapQuery": "Coles Park Freedom Fighters Park, St Johns Road, Fraser Town, Bengaluru"
+  },
+  "holy-ghost-church": {
+    "source": "https://holyghostchurch.in/parish-history/",
+    "en": {
+      "about": "The Redemptorists serve the Holy Ghost parish in Richards Town under the Archdiocese of Bangalore. The parish’s own history and service schedule provide the context for this active place of worship. The congregation established the parish on Davis Road in 1953.",
+      "features": "The tall rounded window sits between two broad towers. View it from the forecourt first, then shift to one side to see the depth of the building and the planting around the approach.",
+      "steps": [
+        "Start at the Richards Town gate",
+        "Read the parish service schedule before approaching the entrance",
+        "Continue to Richards Park for the outdoor part of the visit"
+      ],
+      "transport": "Ask for Holy Ghost Church in Richards Town and use the parish gate as your drop-off. Walk onward to Richards Park on public streets.",
+      "faq": [
+        "Is the church a good stop during Mass?",
+        "Plan exterior viewing outside the service. When Mass is underway, leave the doors and forecourt clear for worshippers."
+      ]
+    },
+    "kn": {
+      "about": "ಬೆಂಗಳೂರು ಮಹಾಧರ್ಮಕ್ಷೇತ್ರದ ರಿಚರ್ಡ್ಸ್ ಟೌನ್ ಹೋಲಿ ಘೋಸ್ಟ್ ಪ್ಯಾರಿಷ್‌ನಲ್ಲಿ ರಿಡೆಂಪ್ಟರಿಸ್ಟ್ ಸಂಘ ಸೇವೆ ಸಲ್ಲಿಸುತ್ತದೆ. ಸಕ್ರಿಯ ಆರಾಧನಾ ಸ್ಥಳದ ಹಿನ್ನೆಲೆ ಮತ್ತು ಪೂಜಾ ಸಮಯ ಪ್ಯಾರಿಷ್‌ನ ಪ್ರಕಟಣೆಯಲ್ಲಿ ಸಿಗುತ್ತದೆ. ರಿಡೆಂಪ್ಟರಿಸ್ಟ್ ಸಂಘವು 1953ರಲ್ಲಿ ಡೇವಿಸ್ ರಸ್ತೆಯಲ್ಲಿ ಈ ಪ್ಯಾರಿಷ್ ಸ್ಥಾಪಿಸಿತು.",
+      "features": "ಎತ್ತರದ ದುಂಡು ತುದಿಯ ಕಿಟಕಿ ಎರಡು ಅಗಲ ಗೋಪುರಗಳ ಮಧ್ಯದಲ್ಲಿದೆ. ಮೊದಲು ಅಂಗಳದಿಂದ ನೋಡಿ. ನಂತರ ಬದಿಗೆ ಸರಿದು ಕಟ್ಟಡದ ಉದ್ದ ಮತ್ತು ದಾರಿಯ ಪಕ್ಕದ ಗಿಡಗಳನ್ನು ಗಮನಿಸಿ.",
+      "steps": [
+        "ರಿಚರ್ಡ್ಸ್ ಟೌನ್ ಗೇಟಿನಿಂದ ಆರಂಭಿಸಿ",
+        "ಪ್ರವೇಶದತ್ತ ಹೋಗುವ ಮುನ್ನ ಪ್ಯಾರಿಷ್ ಆರಾಧನಾ ಸಮಯ ಓದಿ",
+        "ಹೊರಾಂಗಣ ಭೇಟಿಗೆ ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್‌ಗೆ ಸಾಗಿರಿ"
+      ],
+      "transport": "ರಿಚರ್ಡ್ಸ್ ಟೌನ್‌ನ ಹೋಲಿ ಘೋಸ್ಟ್ ಚರ್ಚ್ ಕೇಳಿ, ಪ್ಯಾರಿಷ್ ಗೇಟಿನಲ್ಲಿ ಇಳಿಯಿರಿ. ಸಾರ್ವಜನಿಕ ಬೀದಿಗಳ ಮೂಲಕ ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್ ಕಡೆ ನಡೆಯಿರಿ.",
+      "faq": [
+        "ಮಾಸ್ ನಡೆಯುವಾಗ ಚರ್ಚ್ ನೋಡಲು ಬರಬಹುದೇ?",
+        "ಹೊರಭಾಗದ ವೀಕ್ಷಣೆಯನ್ನು ಆರಾಧನಾ ಸಮಯದ ಹೊರಗೆ ಯೋಜಿಸಿ. ಮಾಸ್ ನಡೆಯುವಾಗ ಬಂದವರಿಗೆ ಬಾಗಿಲು ಮತ್ತು ಅಂಗಳದಲ್ಲಿ ದಾರಿ ಬಿಡಿ."
+      ]
+    },
+    "photos": [
+      {
+        "image": "/images/nearby/holy-ghost-church-detail.jpg",
+        "source": "https://karnatakatravel.blogspot.com/2015/08/churches-of-bangalore.html",
+        "caption": {
+          "en": "Church frontage and approach",
+          "kn": "ಚರ್ಚ್ ಮುಂಭಾಗ ಮತ್ತು ಪ್ರವೇಶ ದಾರಿ"
+        }
+      }
+    ],
+    "mapQuery": "Holy Ghost Church, Davis Road, Richards Town, Bengaluru 560084"
+  },
+  "richards-park": {
+    "source": "https://pms.bbmpgov.in/view-park/1081",
+    "en": {
+      "about": "Bengaluru’s municipal parks register lists Richards Park in Sagayara Puram. The garden sits among the residential streets of Richards Town, where its trees, pavilion and paths preserve the character of a neighbourhood walking park.",
+      "features": "Compare the straight approach to the pavilion with the quieter side path under mature trees. For a short stop, choose the main path and a bench before adding a full loop.",
+      "steps": [
+        "Read the day’s hours at the gate",
+        "Walk toward the pavilion and pause off the main path",
+        "Return to the gate for the short onward trip to Cooke Town"
+      ],
+      "transport": "Use Richards Park in Richards Town as your destination and choose a pedestrian entrance. From the church, walk along the surrounding residential streets.",
+      "faq": [
+        "How can I fit this into a short walk?",
+        "Take the main path to the pavilion and back. Add the side paths if you have time before continuing to Holy Ghost Church or Cooke Town."
+      ]
+    },
+    "kn": {
+      "about": "ಬೆಂಗಳೂರು ನಗರಪಾಲಿಕೆಯ ಉದ್ಯಾನ ನೋಂದಣಿಯಲ್ಲಿ ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್ ಸಾಗಾಯರಪುರಂನಲ್ಲಿದೆ. ರಿಚರ್ಡ್ಸ್ ಟೌನ್‌ನ ವಸತಿ ಬೀದಿಗಳ ನಡುವೆ ಮರಗಳು, ಮಂಟಪ ಮತ್ತು ದಾರಿಗಳು ಬಡಾವಣೆಯ ನಡಿಗೆ ಉದ್ಯಾನದ ಸ್ವರೂಪ ಉಳಿಸಿವೆ.",
+      "features": "ಮಂಟಪದತ್ತ ನೇರ ದಾರಿ ಮತ್ತು ಹಳೆಯ ಮರಗಳ ಕೆಳಗಿನ ಶಾಂತ ಪಕ್ಕದ ದಾರಿಯನ್ನು ಹೋಲಿಸಿ. ಚಿಕ್ಕ ಭೇಟಿಗೆ ಮೊದಲು ಮುಖ್ಯ ದಾರಿ ಮತ್ತು ಬೆಂಚ್ ಆರಿಸಿ, ಸಮಯವಿದ್ದರೆ ಒಂದು ಸುತ್ತು ಹಾಕಿ.",
+      "steps": [
+        "ಗೇಟಿನಲ್ಲಿ ಆ ದಿನದ ಸಮಯ ನೋಡಿ",
+        "ಮಂಟಪದತ್ತ ನಡೆದು ಮುಖ್ಯ ದಾರಿಯ ಅಂಚಿನಲ್ಲಿ ನಿಲ್ಲಿ",
+        "ಕುಕ್ ಟೌನ್‌ಗೆ ಮುಂದುವರಿಯಲು ಗೇಟಿಗೆ ಮರಳಿ"
+      ],
+      "transport": "ರಿಚರ್ಡ್ಸ್ ಟೌನ್‌ನ ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್ ಅನ್ನು ಗಮ್ಯಸ್ಥಾನವಾಗಿ ಆಯ್ದು ಪಾದಚಾರಿ ಪ್ರವೇಶ ಬಳಸಿ. ಚರ್ಚ್‌ನಿಂದ ಸುತ್ತಿನ ವಸತಿ ಬೀದಿಗಳ ಮೂಲಕ ನಡೆಯಿರಿ.",
+      "faq": [
+        "ಚಿಕ್ಕ ನಡಿಗೆಯಲ್ಲಿ ಉದ್ಯಾನವನ್ನು ಹೇಗೆ ಸೇರಿಸಬಹುದು?",
+        "ಮುಖ್ಯ ದಾರಿಯಿಂದ ಮಂಟಪದವರೆಗೆ ಹೋಗಿ ಮರಳಿ. ಹೋಲಿ ಘೋಸ್ಟ್ ಚರ್ಚ್ ಅಥವಾ ಕುಕ್ ಟೌನ್‌ಗೆ ಹೋಗುವ ಮುನ್ನ ಸಮಯವಿದ್ದರೆ ಪಕ್ಕದ ದಾರಿಗಳನ್ನೂ ನೋಡಿ."
+      ]
+    },
+    "photos": [
+      {
+        "image": "/images/nearby/richards-park-detail.jpg",
+        "source": "https://indianexpress.com/article/cities/bangalore/richards-town-colonial-era-locality-old-world-charm-8922624/",
+        "caption": {
+          "en": "Tree canopy and planting in Richards Park",
+          "kn": "ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್‌ನ ಮರಗಳ ನೆರಳು ಮತ್ತು ಗಿಡಗಳು"
+        }
+      }
+    ],
+    "mapQuery": "Richards Park, Richards Town, Bengaluru 560084"
+  },
+  "cooke-town-high-street-childrens-park": {
+    "source": "https://bangaloremirror.indiatimes.com/bangalore/others/new-lease-on-life-for-cooke-towns-parks/articleshow/133447527.cms",
+    "en": {
+      "about": "The High Street playground is a municipal neighbourhood park. The Cooke Town residents’ association helped coordinate its renewal, and the Prestige Group supported the work through its community funding programme.",
+      "features": "The renewal levelled the play area and improved paths, planting and lighting. Use the High Street gate and look at the approach and play surface first when you arrive with younger children.",
+      "steps": [
+        "Find the High Street gate",
+        "Read the park notice and choose equipment suited to your child",
+        "Return via High Street for the connection toward Richards Town"
+      ],
+      "transport": "Ask for the children’s park on High Street, Cooke Town. Use an auto-rickshaw between Richards Town and High Street if visiting with younger children.",
+      "faq": [
+        "Is this the same park as the one on Milton Street?",
+        "The children’s playground is on High Street. Milton Street has a separate neighbourhood park, so use the street name when setting your drop-off location."
+      ]
+    },
+    "kn": {
+      "about": "ಹೈ ಸ್ಟ್ರೀಟ್ ಆಟದ ಮೈದಾನ ನಗರಪಾಲಿಕೆಯ ಬಡಾವಣೆ ಉದ್ಯಾನ. ಕುಕ್ ಟೌನ್ ನಿವಾಸಿಗಳ ಸಂಘ ನವೀಕರಣವನ್ನು ಸಂಯೋಜಿಸಲು ನೆರವಾಯಿತು. ಪ್ರೆಸ್ಟೀಜ್ ಗ್ರೂಪ್ ತನ್ನ ಸಮುದಾಯ ನಿಧಿಯಿಂದ ಕಾಮಗಾರಿಗೆ ಬೆಂಬಲ ನೀಡಿತು.",
+      "features": "ನವೀಕರಣದಲ್ಲಿ ಆಟದ ನೆಲ ಸಮತಟ್ಟುಗೊಳಿಸಿ, ನಡಿಗೆ ದಾರಿ, ಗಿಡಗಳು ಮತ್ತು ದೀಪಗಳನ್ನು ಸುಧಾರಿಸಲಾಯಿತು. ಚಿಕ್ಕ ಮಕ್ಕಳೊಂದಿಗೆ ಬಂದಾಗ ಹೈ ಸ್ಟ್ರೀಟ್ ಗೇಟ್ ಬಳಸಿ, ಮೊದಲು ಪ್ರವೇಶದ ದಾರಿ ಮತ್ತು ಆಟದ ನೆಲ ಗಮನಿಸಿ.",
+      "steps": [
+        "ಹೈ ಸ್ಟ್ರೀಟ್ ಗೇಟ್ ಹುಡುಕಿ",
+        "ಉದ್ಯಾನದ ಸೂಚನೆ ಓದಿ ಮಗುವಿಗೆ ತಕ್ಕ ಆಟದ ಸಾಧನ ಆರಿಸಿ",
+        "ರಿಚರ್ಡ್ಸ್ ಟೌನ್ ಸಂಪರ್ಕಕ್ಕೆ ಹೈ ಸ್ಟ್ರೀಟ್ ಮೂಲಕ ಮರಳಿ"
+      ],
+      "transport": "ಕುಕ್ ಟೌನ್‌ನ ಹೈ ಸ್ಟ್ರೀಟ್ ಮಕ್ಕಳ ಉದ್ಯಾನ ಕೇಳಿ. ಚಿಕ್ಕ ಮಕ್ಕಳೊಂದಿಗೆ ಬಂದರೆ ರಿಚರ್ಡ್ಸ್ ಟೌನ್‌ನಿಂದ ಹೈ ಸ್ಟ್ರೀಟ್‌ಗೆ ಆಟೋ ಬಳಸಿ.",
+      "faq": [
+        "ಇದು ಮಿಲ್ಟನ್ ಸ್ಟ್ರೀಟ್‌ನ ಉದ್ಯಾನವೇ?",
+        "ಮಕ್ಕಳ ಆಟದ ಮೈದಾನ ಹೈ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿದೆ. ಮಿಲ್ಟನ್ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಉದ್ಯಾನವಿದೆ. ವಾಹನದಿಂದ ಇಳಿಯುವ ಸ್ಥಳ ಆಯ್ಕೆ ಮಾಡುವಾಗ ಬೀದಿಯ ಹೆಸರು ಬಳಸಿ."
+      ]
+    },
+    "photos": [],
+    "mapQuery": "Children’s Park, High Street, Cooke Town, Bengaluru"
+  }
+}

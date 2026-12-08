@@ -5,8 +5,8 @@ export type Place = (typeof places)[number];
 export type Language = 'en' | 'kn';
 export const nearbyRoot = (lang: Language) => lang === 'en' ? '/en/nearby/' : '/nearby/';
 export const placeHref = (lang: Language, place: Place) => nearbyRoot(lang) + place.slug + '/';
-export const mapHref = (place: Place) => 'https://www.google.com/maps/search/?api=1&query=' +
-  encodeURIComponent(`${place.en.name}, ${place.en.address}, Bengaluru, Karnataka, India`);
+export const mapHref = (place: Place, query?: string) => 'https://www.google.com/maps/search/?api=1&query=' +
+  encodeURIComponent(query ?? `${place.en.name}, ${place.en.address}, Bengaluru, Karnataka, India`);
 
 export const groups = [
   { en: 'Old city and Lalbagh', kn: 'ಹಳೆಯ ನಗರ ಮತ್ತು ಲಾಲ್‌ಬಾಗ್', start: 0, end: 4 },
