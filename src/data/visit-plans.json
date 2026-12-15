@@ -1,0 +1,699 @@
+{
+  "tipu-sultans-summer-palace": {
+    "next": "kote-venkataramana-temple",
+    "en": {
+      "why": "The palace rewards a sideways glance. From the garden the arches form a flat pattern, but a few steps to one side reveal how deep the shaded verandah runs.",
+      "experience": "Follow one scalloped arch down to its timber support. Find the same outline in the row behind and watch the gaps close as you move.",
+      "when": "Come near opening for softer light under the eaves. Save the nearby temple for its worship hours.",
+      "pair": "Keep the two buildings in one walk to compare how stone and teak carry a roof.",
+      "interest": "teak arches and the design of a royal summer residence"
+    },
+    "kn": {
+      "why": "ತೋಟದಿಂದ ಕಮಾನುಗಳು ಒಂದೇ ಸಮತಲದಲ್ಲಿರುವಂತೆ ಕಾಣುತ್ತವೆ. ಬದಿಗೆ ಸರಿದಾಗ ನೆರಳಿನ ಜಗುಲಿ ಎಷ್ಟು ಆಳವಾಗಿದೆ ಎಂಬುದು ತಿಳಿಯುತ್ತದೆ.",
+      "experience": "ಅಲೆಯಾಕಾರದ ಕಮಾನಿನಿಂದ ತೇಗದ ಕಂಬದವರೆಗೆ ಕಣ್ಣು ಹಾಯಿಸಿ. ಹಿಂದಿನ ಸಾಲಿನಲ್ಲೂ ಅದೇ ಆಕಾರ ಹುಡುಕಿ, ನಡೆದಂತೆ ನಡುವಿನ ಅಂತರ ಹೇಗೆ ಮರೆಯಾಗುತ್ತದೆ ನೋಡಿ.",
+      "when": "ಸೂರಿನ ಕೆಳಗೆ ಮೃದುವಾದ ಬೆಳಕು ಸಿಗಲು ಅರಮನೆ ತೆರೆಯುವ ಹೊತ್ತಿಗೆ ಬನ್ನಿ. ಪಕ್ಕದ ದೇವಾಲಯದ ಪೂಜಾ ಸಮಯವನ್ನೂ ಗಮನಿಸಿ.",
+      "pair": "ಒಂದೇ ನಡಿಗೆಯಲ್ಲಿ ಎರಡೂ ಕಟ್ಟಡಗಳ ಛಾವಣಿಗೆ ಕಲ್ಲು ಮತ್ತು ತೇಗ ಹೇಗೆ ಆಧಾರವಾಗಿವೆ ಎಂದು ಹೋಲಿಸಿ.",
+      "interest": "ತೇಗದ ಕಮಾನು ಮತ್ತು ರಾಜರ ಬೇಸಿಗೆ ನಿವಾಸದ ವಿನ್ಯಾಸ"
+    }
+  },
+  "kote-venkataramana-temple": {
+    "next": "tipu-sultans-summer-palace",
+    "en": {
+      "why": "The gateway is the part you see from the street. Inside, the much closer spacing of the stone supports changes how you see the shrine as you approach.",
+      "experience": "From the edge of the hall pick a carved pillar and follow its outline up to the beam. Look back towards daylight to see the relief in silhouette.",
+      "when": "Aim for a gap between rituals. If the hall is occupied, visit the palace first and return during the next opening.",
+      "pair": "Carry the shape of one carved support in mind as you move from the temple hall to the palace verandah.",
+      "interest": "carved temple pillars in a working shrine"
+    },
+    "kn": {
+      "why": "ರಸ್ತೆಯಿಂದ ಮೊದಲು ಗೋಪುರ ಕಾಣುತ್ತದೆ. ಒಳಗೆ ಹತ್ತಿರ ಹತ್ತಿರ ಇರುವ ಕಲ್ಲಿನ ಕಂಬಗಳ ನಡುವೆ ನಡೆದಂತೆ ಗರ್ಭಗುಡಿಯ ನೋಟ ಬದಲಾಗುತ್ತದೆ.",
+      "experience": "ಮಂಟಪದ ಅಂಚಿನಿಂದ ಕೆತ್ತನೆಯ ಕಂಬವೊಂದನ್ನು ಆರಿಸಿ ಮೇಲಿನ ತೊಲೆಯವರೆಗೆ ಗಮನಿಸಿ. ಹೊರಗಿನ ಬೆಳಕಿನತ್ತ ತಿರುಗಿದರೆ ಕೆತ್ತನೆಯ ಹೊರರೇಖೆ ಕಾಣುತ್ತದೆ.",
+      "when": "ಎರಡು ಪೂಜೆಗಳ ನಡುವಿನ ಬಿಡುವಿನಲ್ಲಿ ಬನ್ನಿ. ಮಂಟಪ ತುಂಬಿದ್ದರೆ ಮೊದಲು ಅರಮನೆ ನೋಡಿ ಮುಂದಿನ ದರ್ಶನಕ್ಕೆ ಮರಳಿ.",
+      "pair": "ಮಂಟಪದ ಕಂಬದ ಆಕಾರ ನೆನಪಿಟ್ಟುಕೊಂಡು ಅರಮನೆಯ ಜಗುಲಿಯ ಕಂಬಕ್ಕೆ ಹೋಲಿಸಿ.",
+      "interest": "ಪೂಜೆ ನಡೆಯುವ ಗುಡಿಯ ಕೆತ್ತನೆಯ ಕಂಬಗಳು"
+    }
+  },
+  "kr-market": {
+    "next": "lalbagh-botanical-garden",
+    "en": {
+      "why": "The flower trade makes sense once you see the different units of sale. Heaps of loose petals, bundles of stems and finished garlands can all occupy a few metres of floor.",
+      "experience": "Follow one colour through the stalls. Watch how a seller measures loose flowers, then ask how a garland of the same flower is priced before buying.",
+      "when": "Give flowers the first part of the morning. If you arrive after the rush, spend longer on fruit and vegetable stalls.",
+      "pair": "After breakfast take the Green Line from K.R. Market to Lalbagh to see plants growing in the garden.",
+      "interest": "morning flower trading in the old city"
+    },
+    "kn": {
+      "why": "ಬಿಡಿ ಹೂವಿನ ರಾಶಿ, ದಂಟುಗಳ ಕಟ್ಟು ಮತ್ತು ಸಿದ್ಧ ಹಾರಗಳು ಕೆಲವೇ ಹೆಜ್ಜೆಗಳ ಅಂತರದಲ್ಲಿ ಸಿಗುತ್ತವೆ. ಹೂವಿನ ವ್ಯಾಪಾರದಲ್ಲಿ ಅಳತೆ ಹೇಗೆ ಬದಲಾಗುತ್ತದೆ ಎಂಬುದು ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.",
+      "experience": "ಒಂದೇ ಬಣ್ಣದ ಹೂವನ್ನು ಬೇರೆ ಬೇರೆ ಮಳಿಗೆಗಳಲ್ಲಿ ಹುಡುಕಿ. ಬಿಡಿ ಹೂವನ್ನು ಹೇಗೆ ಅಳೆಯುತ್ತಾರೆ ನೋಡಿ, ಅದೇ ಹೂವಿನ ಹಾರದ ಬೆಲೆ ಕೇಳಿ.",
+      "when": "ಮುಂಜಾನೆಯ ಸಮಯವನ್ನು ಹೂವಿಗೆ ಮೀಸಲಿಡಿ. ವ್ಯಾಪಾರದ ಗದ್ದಲ ಕಡಿಮೆಯಾಗಿದ್ದರೆ ಹಣ್ಣು ತರಕಾರಿ ಮಳಿಗೆಗಳಿಗೆ ಹೆಚ್ಚು ಸಮಯ ಕೊಡಿ.",
+      "pair": "ತಿಂಡಿಯ ಬಳಿಕ ಕೆ.ಆರ್. ಮಾರುಕಟ್ಟೆಯಿಂದ ಹಸಿರು ಮಾರ್ಗದ ಮೆಟ್ರೋದಲ್ಲಿ ಲಾಲ್‌ಬಾಗ್‌ಗೆ ಹೋಗಿ ಗಿಡಗಳನ್ನು ತೋಟದಲ್ಲೇ ನೋಡಿ.",
+      "interest": "ಹಳೆಯ ನಗರದ ಮುಂಜಾನೆಯ ಹೂವಿನ ವ್ಯಾಪಾರ"
+    }
+  },
+  "lalbagh-botanical-garden": {
+    "next": "kr-market",
+    "en": {
+      "why": "The Glass House gives the garden a formal centre. The contrast is strongest when you walk from the precise lines of its frame to the irregular edge of the lake.",
+      "experience": "Choose two mature trees on the approach. Read their labels where available, then compare the spread of their crowns and the size of the shadows underneath.",
+      "when": "Walk the exposed rock early and save the tree avenues for brighter hours. On flower-show days allow extra time around the Glass House.",
+      "pair": "For a flower-themed morning start with the market, then take the metro to the garden and finish by the lake.",
+      "interest": "mature trees and a long lakeside garden walk"
+    },
+    "kn": {
+      "why": "ಗಾಜಿನ ಮನೆಯ ಚೌಕಟ್ಟು ತೋಟದ ಮಧ್ಯದಲ್ಲಿ ಕ್ರಮಬದ್ಧ ರೇಖೆಗಳನ್ನು ಮೂಡಿಸುತ್ತದೆ. ಅಲ್ಲಿಂದ ಕೆರೆಯ ಅಂಕುಡೊಂಕಾದ ದಡಕ್ಕೆ ನಡೆದಾಗ ವ್ಯತ್ಯಾಸ ಸ್ಪಷ್ಟವಾಗುತ್ತದೆ.",
+      "experience": "ದಾರಿಯ ಎರಡು ದೊಡ್ಡ ಮರಗಳನ್ನು ಆರಿಸಿ. ಹೆಸರು ಫಲಕಗಳಿದ್ದರೆ ಓದಿ, ರೆಂಬೆಗಳ ಹರವು ಮತ್ತು ನೆಲದ ಮೇಲಿನ ನೆರಳನ್ನು ಹೋಲಿಸಿ.",
+      "when": "ಬಂಡೆಯ ಭಾಗಕ್ಕೆ ಬೆಳಗ್ಗೆಯೇ ಹೋಗಿ, ಬಿಸಿಲೇರಿದಾಗ ಮರಗಳ ಸಾಲಿನಲ್ಲಿ ನಡೆಯಿರಿ. ಪುಷ್ಪ ಪ್ರದರ್ಶನದ ದಿನ ಗಾಜಿನ ಮನೆಗೆ ಹೆಚ್ಚುವರಿ ಸಮಯ ಕೊಡಿ.",
+      "pair": "ಹೂವಿನ ಪ್ರವಾಸವನ್ನು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಆರಂಭಿಸಿ ಮೆಟ್ರೋದಲ್ಲಿ ತೋಟಕ್ಕೆ ಬಂದು ಕೆರೆಯ ಬಳಿ ಮುಗಿಸಿ.",
+      "interest": "ದೊಡ್ಡ ಮರಗಳು ಮತ್ತು ಕೆರೆಯ ದಡದ ತೋಟದಲ್ಲಿ ದೀರ್ಘ ನಡಿಗೆ"
+    }
+  },
+  "cubbon-park": {
+    "next": "seshadri-iyer-memorial-hall",
+    "en": {
+      "why": "The park is a way to see central Bengaluru on foot. The red library disappears behind trees and comes back into view each time the path opens onto lawn.",
+      "experience": "Use the library as a landmark. Approach through shade, then return along the open side to see how the trees frame the building from a different angle.",
+      "when": "Start early for a longer walk. For a reading-room visit, work backwards from library hours because park gates follow a separate schedule.",
+      "pair": "End the walk at the library lawn and reserve a separate pause for the building’s curved front.",
+      "interest": "a shaded walk between city landmarks"
+    },
+    "kn": {
+      "why": "ಮಧ್ಯ ಬೆಂಗಳೂರನ್ನು ನಡೆದು ನೋಡಲು ಈ ಉದ್ಯಾನ ಸೂಕ್ತ. ಮರಗಳ ಹಿಂದೆ ಮರೆಯಾಗುವ ಕೆಂಪು ಗ್ರಂಥಾಲಯ ಹುಲ್ಲುಹಾಸಿನ ಬಳಿ ಮತ್ತೆ ಕಾಣುತ್ತದೆ.",
+      "experience": "ಗ್ರಂಥಾಲಯವನ್ನು ದಾರಿ ಗುರುತಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಿ. ನೆರಳಿನಲ್ಲಿ ಹೋಗಿ ತೆರೆದ ಬದಿಯಿಂದ ಮರಳುವಾಗ ಮರಗಳ ನಡುವೆ ಕಟ್ಟಡ ಹೇಗೆ ಕಾಣುತ್ತದೆ ನೋಡಿ.",
+      "when": "ದೀರ್ಘ ನಡಿಗೆಗೆ ಬೇಗ ಬನ್ನಿ. ಓದುವ ಕೋಣೆಗೆ ಹೋಗಲು ಗ್ರಂಥಾಲಯದ ಸಮಯ ನೋಡಿ, ಉದ್ಯಾನದ ಗೇಟಿನ ಸಮಯ ಬೇರೆ.",
+      "pair": "ಗ್ರಂಥಾಲಯದ ಹುಲ್ಲುಹಾಸಿನ ಬಳಿ ನಡಿಗೆ ಮುಗಿಸಿ ಕಟ್ಟಡದ ಬಾಗಿದ ಮುಂಭಾಗಕ್ಕೆ ಪ್ರತ್ಯೇಕ ಸಮಯ ಕೊಡಿ.",
+      "interest": "ನಗರದ ಪ್ರಮುಖ ಕಟ್ಟಡಗಳ ನಡುವೆ ನೆರಳಿನ ನಡಿಗೆ"
+    }
+  },
+  "visvesvaraya-museum": {
+    "next": "cubbon-park",
+    "en": {
+      "why": "A moving model lets you see where power goes. One slow look at a linkage can explain more than a whole row of stationary machines.",
+      "experience": "Pick an engine with visible moving parts. Ask a child which part will turn and which will slide, then run the permitted demonstration and trace the motion together.",
+      "when": "Read the demonstration board on arrival. Put a fixed show on your schedule before spending time at the busiest controls.",
+      "pair": "Follow the indoor galleries with a short park walk so children can take a break between demonstrations and the ride home.",
+      "interest": "hands-on science and moving machinery"
+    },
+    "kn": {
+      "why": "ಚಲಿಸುವ ಮಾದರಿಯಲ್ಲಿ ಶಕ್ತಿ ಎಲ್ಲಿ ಸಾಗುತ್ತದೆ ಎಂದು ಕಾಣುತ್ತದೆ. ಯಂತ್ರಗಳ ಸಾಲನ್ನು ದಾಟುವ ಬದಲು ಎರಡು ಭಾಗಗಳ ಜೋಡಣೆಯನ್ನು ನಿಧಾನವಾಗಿ ಗಮನಿಸಿ.",
+      "experience": "ಚಲಿಸುವ ಭಾಗಗಳು ಕಾಣುವ ಎಂಜಿನ್ ಆರಿಸಿ. ಯಾವುದು ತಿರುಗುತ್ತದೆ, ಯಾವುದು ಜಾರುತ್ತದೆ ಎಂದು ಮಗುವನ್ನು ಕೇಳಿ, ಅನುಮತಿಸಿದ ಪ್ರದರ್ಶನದಲ್ಲಿ ಚಲನೆ ಗಮನಿಸಿ.",
+      "when": "ಬಂದೊಡನೆ ಪ್ರದರ್ಶನದ ಫಲಕ ಓದಿ. ಜನ ಹೆಚ್ಚಿರುವ ಮಾದರಿಗಳ ಬಳಿ ನಿಲ್ಲುವ ಮುನ್ನ ನಿಗದಿತ ಪ್ರದರ್ಶನಕ್ಕೆ ಸಮಯ ಮೀಸಲಿಡಿ.",
+      "pair": "ಪ್ರದರ್ಶನದ ಬಳಿಕ ಮನೆಗೆ ಹೊರಡುವ ಮುನ್ನ ಮಕ್ಕಳು ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಉದ್ಯಾನದಲ್ಲಿ ಸ್ವಲ್ಪ ನಡೆಯಿರಿ.",
+      "interest": "ಸ್ವತಃ ಪ್ರಯೋಗ ಮಾಡುವ ವಿಜ್ಞಾನ ಮತ್ತು ಚಲಿಸುವ ಯಂತ್ರಗಳು"
+    }
+  },
+  "government-museum": {
+    "next": "venkatappa-art-gallery",
+    "en": {
+      "why": "A findspot on a label can turn a carved stone into a record of a particular place. Look for the difference between the date of the object and the date it entered a collection.",
+      "experience": "Pick a sculpture and an inscription from a similar period. Compare what clothing or posture tells you with the names and places recorded in writing.",
+      "when": "Arrive with a full hour before gallery closing. Use the first few minutes to find the archaeology rooms on the day’s open route.",
+      "pair": "Move from carved figures to painted ones next door and compare how artists suggest depth with shadow.",
+      "interest": "the stories behind sculptures and inscriptions"
+    },
+    "kn": {
+      "why": "ಫಲಕದಲ್ಲಿ ವಸ್ತು ಸಿಕ್ಕ ಸ್ಥಳವನ್ನು ಓದಿದಾಗ ಕೆತ್ತಿದ ಕಲ್ಲಿಗೂ ಒಂದು ಊರಿನ ಕಥೆಗೂ ಸಂಬಂಧ ಸಿಗುತ್ತದೆ. ವಸ್ತುವಿನ ಕಾಲ ಮತ್ತು ಸಂಗ್ರಹಕ್ಕೆ ಬಂದ ದಿನಾಂಕ ಬೇರ್ಪಡಿಸಿ ನೋಡಿ.",
+      "experience": "ಒಂದೇ ಕಾಲದ ಶಿಲ್ಪ ಮತ್ತು ಶಾಸನ ಆರಿಸಿ. ಉಡುಗೆ ಅಥವಾ ಭಂಗಿ ಹೇಳುವ ಸಂಗತಿಯನ್ನು ಬರಹದಲ್ಲಿನ ಹೆಸರು ಮತ್ತು ಸ್ಥಳಗಳಿಗೆ ಹೋಲಿಸಿ.",
+      "when": "ಗ್ಯಾಲರಿ ಮುಚ್ಚುವ ಒಂದು ಗಂಟೆ ಮೊದಲೇ ಬನ್ನಿ. ತೆರೆದಿರುವ ಪುರಾತತ್ವ ಕೊಠಡಿಗಳನ್ನು ಮೊದಲು ಗುರುತಿಸಿ.",
+      "pair": "ಪಕ್ಕದ ಗ್ಯಾಲರಿಯಲ್ಲಿ ಚಿತ್ರಗಳನ್ನು ನೋಡಿ, ಶಿಲ್ಪ ಮತ್ತು ಚಿತ್ರದಲ್ಲಿ ನೆರಳಿನಿಂದ ಆಳ ಮೂಡುವ ರೀತಿ ಹೋಲಿಸಿ.",
+      "interest": "ಶಿಲ್ಪ ಮತ್ತು ಶಾಸನಗಳ ಹಿಂದಿನ ಕಥೆಗಳು"
+    }
+  },
+  "venkatappa-art-gallery": {
+    "next": "government-museum",
+    "en": {
+      "why": "This is a good place to slow down with a small group of works. A change of medium is often easier to recognise here than a change of subject.",
+      "experience": "Look at a work from the opposite wall before moving close enough to read the medium. See whether the edges you noticed first come from line, colour or bare paper.",
+      "when": "Choose the day by the exhibition listing. Ask which works by Venkatappa are on view before planning a visit around a particular picture.",
+      "pair": "Use the neighbouring museum for a second look at how a figure takes shape in stone.",
+      "interest": "a close look at Karnataka artists and their materials"
+    },
+    "kn": {
+      "why": "ಕೆಲವೇ ಕೃತಿಗಳನ್ನು ನಿಧಾನವಾಗಿ ನೋಡಲು ಇದು ಒಳ್ಳೆಯ ತಾಣ. ವಿಷಯದ ಬದಲಾವಣೆಗಿಂತ ಮಾಧ್ಯಮದ ವ್ಯತ್ಯಾಸ ಇಲ್ಲಿ ಬೇಗ ಗಮನಕ್ಕೆ ಬರುತ್ತದೆ.",
+      "experience": "ಎದುರಿನ ಗೋಡೆಯ ಬಳಿ ನಿಂತು ಚಿತ್ರ ನೋಡಿ, ಬಳಿಕ ಹತ್ತಿರ ಹೋಗಿ ಮಾಧ್ಯಮದ ವಿವರ ಓದಿ. ಆಕಾರದ ಅಂಚು ರೇಖೆ, ಬಣ್ಣ ಅಥವಾ ಖಾಲಿ ಕಾಗದದಿಂದ ಮೂಡಿದೆಯೇ ಗಮನಿಸಿ.",
+      "when": "ಪ್ರದರ್ಶನ ಪಟ್ಟಿಯಂತೆ ದಿನ ಆರಿಸಿ. ನಿರ್ದಿಷ್ಟ ಚಿತ್ರಕ್ಕಾಗಿ ಬರುವ ಮುನ್ನ ವೆಂಕಟಪ್ಪನವರ ಯಾವ ಕೃತಿಗಳು ಪ್ರದರ್ಶನದಲ್ಲಿವೆ ಎಂದು ಕೇಳಿ.",
+      "pair": "ಪಕ್ಕದ ವಸ್ತುಸಂಗ್ರಹಾಲಯದಲ್ಲಿ ಕಲ್ಲಿನಲ್ಲಿ ಆಕಾರ ಮೂಡುವ ರೀತಿ ಗಮನಿಸಿ.",
+      "interest": "ಕರ್ನಾಟಕದ ಕಲಾವಿದರು ಮತ್ತು ಅವರ ಮಾಧ್ಯಮಗಳ ಪರಿಚಯ"
+    }
+  },
+  "vidhana-soudha": {
+    "next": "attara-kacheri",
+    "en": {
+      "why": "The broad steps set the scale of the legislature. From a distance the dome dominates, while at pavement level the repeated columns become the strongest feature.",
+      "experience": "Stand still on the public side of the avenue and trace the centre line from the stairs to the dome. Count the smaller roof forms visible on either side.",
+      "when": "Choose daylight for stone detail. Allow a separate trip for illumination only if a display has been announced.",
+      "pair": "Turn towards the High Court to compare a low horizontal roofline with the rising centre of the legislature.",
+      "interest": "the scale and details of the state legislature"
+    },
+    "kn": {
+      "why": "ವಿಶಾಲ ಮೆಟ್ಟಿಲುಗಳಿಂದ ವಿಧಾನಸೌಧದ ಗಾತ್ರ ಅರಿವಾಗುತ್ತದೆ. ದೂರದಿಂದ ಗುಮ್ಮಟ ಎದ್ದು ಕಂಡರೆ ಪಾದಚಾರಿ ಮಾರ್ಗದಿಂದ ಕಂಬಗಳ ಸಾಲು ಗಮನ ಸೆಳೆಯುತ್ತದೆ.",
+      "experience": "ಸಾರ್ವಜನಿಕ ಪಾದಚಾರಿ ಮಾರ್ಗದಲ್ಲಿ ನಿಂತು ಮೆಟ್ಟಿಲಿನಿಂದ ಗುಮ್ಮಟದವರೆಗಿನ ಮಧ್ಯರೇಖೆ ಗಮನಿಸಿ. ಎರಡೂ ಬದಿಯ ಸಣ್ಣ ಗೋಪುರಗಳನ್ನು ಎಣಿಸಿ.",
+      "when": "ಕಲ್ಲಿನ ವಿವರಕ್ಕೆ ಹಗಲು ಆರಿಸಿ. ದೀಪಾಲಂಕಾರದ ಪ್ರಕಟಣೆ ಇದ್ದಾಗ ಮಾತ್ರ ಅದಕ್ಕಾಗಿ ಪ್ರತ್ಯೇಕ ಭೇಟಿ ಯೋಜಿಸಿ.",
+      "pair": "ಹೈಕೋರ್ಟ್‌ನ ತಗ್ಗಾದ ಅಡ್ಡ ಛಾವಣಿಯನ್ನು ವಿಧಾನಸೌಧದ ಎತ್ತರದ ಮಧ್ಯಭಾಗಕ್ಕೆ ಹೋಲಿಸಿ.",
+      "interest": "ವಿಧಾನಸೌಧದ ಗಾತ್ರ ಮತ್ತು ವಾಸ್ತು ವಿವರಗಳು"
+    }
+  },
+  "attara-kacheri": {
+    "next": "vidhana-soudha",
+    "en": {
+      "why": "The courthouse looks remarkably long when seen at an angle. The intervals between the columns shrink into a band of shadow towards the far end.",
+      "experience": "Compare a straight view of the centre with an oblique view from farther along the same public pavement. Notice where pale trim separates each floor.",
+      "when": "Go in daylight when the openings are easy to distinguish. Keep the court gates and vehicle approaches clear throughout the visit.",
+      "pair": "Stay on the public route along the avenue for the contrasting stone façade opposite.",
+      "interest": "the rhythm of a historic red colonnade"
+    },
+    "kn": {
+      "why": "ಕೋನದಿಂದ ನೋಡಿದಾಗ ನ್ಯಾಯಾಲಯ ಬಹಳ ಉದ್ದವಾಗಿ ಕಾಣುತ್ತದೆ. ದೂರದ ತುದಿಯಲ್ಲಿ ಕಂಬಗಳ ನಡುವಿನ ಅಂತರ ನೆರಳಿನ ಪಟ್ಟಿಯಂತೆ ಸೇರುತ್ತದೆ.",
+      "experience": "ಅದೇ ಪಾದಚಾರಿ ಮಾರ್ಗದಲ್ಲಿ ಮುಂದೆ ನಡೆದು ಮಧ್ಯಭಾಗದ ನೇರ ನೋಟ ಮತ್ತು ಓರೆ ನೋಟ ಹೋಲಿಸಿ. ಮಹಡಿಗಳನ್ನು ಬೇರ್ಪಡಿಸುವ ತಿಳಿ ಅಂಚು ಗಮನಿಸಿ.",
+      "when": "ಕಮಾನುಗಳು ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವ ಹಗಲಿನಲ್ಲಿ ಬನ್ನಿ. ನ್ಯಾಯಾಲಯದ ಗೇಟು ಮತ್ತು ವಾಹನಗಳ ದಾರಿ ಬಿಡಿ.",
+      "pair": "ಎದುರಿನ ಕಲ್ಲಿನ ಕಟ್ಟಡ ನೋಡಲು ರಸ್ತೆಯ ಸಾರ್ವಜನಿಕ ಪಾದಚಾರಿ ಮಾರ್ಗದಲ್ಲೇ ಸಾಗಿರಿ.",
+      "interest": "ಐತಿಹಾಸಿಕ ಕೆಂಪು ಕಟ್ಟಡದ ಕಂಬಗಳ ಸಾಲು"
+    }
+  },
+  "bangalore-palace": {
+    "next": "national-gallery-of-modern-art",
+    "en": {
+      "why": "The battlements give a royal residence the silhouette of a castle. Inside, look for the change from a dramatic skyline to rooms arranged for receiving guests.",
+      "experience": "Choose one turret from the lawn and try to place it as you follow the permitted interior circuit. Window shapes make useful clues.",
+      "when": "Arrive early in the admission window for an unhurried audio tour. Confirm the visitor gate separately from event entrances.",
+      "pair": "Take an auto to the gallery to see how another grand residence now serves a public collection.",
+      "interest": "royal interiors and a castle skyline"
+    },
+    "kn": {
+      "why": "ಕೋಟೆಯಂತೆ ಕಾಣುವ ಅರಮನೆಯ ಮೇಲಂಚಿನ ಬಳಿಕ ಒಳಗಿನ ಅತಿಥಿ ಸತ್ಕಾರದ ಕೋಣೆಗಳ ವಿನ್ಯಾಸ ಗಮನಿಸಿ.",
+      "experience": "ಹುಲ್ಲುಹಾಸಿನಿಂದ ಒಂದು ಗೋಪುರ ಆರಿಸಿ ಒಳಗೆ ನಡೆಯುವಾಗ ಅದು ಯಾವ ಕಡೆ ಇದೆ ಎಂದು ಕಿಟಕಿಗಳ ಆಕಾರದಿಂದ ಗುರುತಿಸಿ.",
+      "when": "ಧ್ವನಿ ಮಾರ್ಗದರ್ಶಿ ಕೇಳಲು ಬೇಗ ಬನ್ನಿ. ಕಾರ್ಯಕ್ರಮದ ಗೇಟು ಮತ್ತು ಸಂದರ್ಶಕರ ಪ್ರವೇಶ ಬೇರ್ಪಡಿಸಿ ನೋಡಿ.",
+      "pair": "ಇನ್ನೊಂದು ದೊಡ್ಡ ನಿವಾಸ ಹೇಗೆ ಕಲಾಸಂಗ್ರಹಕ್ಕೆ ನೆಲೆಯಾಗಿದೆ ಎಂದು ನೋಡಲು ಆಟೋದಲ್ಲಿ ಗ್ಯಾಲರಿಗೆ ಹೋಗಿ.",
+      "interest": "ಅರಮನೆಯ ಒಳಾಂಗಣ ಮತ್ತು ಕೋಟೆಯಂತಹ ಹೊರನೋಟ"
+    }
+  },
+  "national-gallery-of-modern-art": {
+    "next": "bangalore-palace",
+    "en": {
+      "why": "Moving between a mansion and newer galleries changes the distance from which you can see a painting. Notice how a doorway frames the next work.",
+      "experience": "Find two portraits or landscapes in different rooms. Compare the patch of colour that first draws your eye before reading either label.",
+      "when": "On a weekend the later opening leaves room for a morning stop elsewhere. Keep the garden for daylight.",
+      "pair": "For a day of architecture, see the palace in the morning and leave the longer gallery session for later.",
+      "interest": "modern Indian art in a historic mansion"
+    },
+    "kn": {
+      "why": "ಹಳೆಯ ನಿವಾಸ ಮತ್ತು ಹೊಸ ಗ್ಯಾಲರಿಗಳಲ್ಲಿ ಚಿತ್ರ ನೋಡುವ ಅಂತರ ಬದಲಾಗುತ್ತದೆ. ಬಾಗಿಲಿನ ಚೌಕಟ್ಟಿನಲ್ಲಿ ಮುಂದಿನ ಚಿತ್ರ ಹೇಗೆ ಕಾಣುತ್ತದೆ ಗಮನಿಸಿ.",
+      "experience": "ಬೇರೆ ಕೋಣೆಗಳಲ್ಲಿ ಎರಡು ಭಾವಚಿತ್ರ ಅಥವಾ ಭೂದೃಶ್ಯ ಆರಿಸಿ. ವಿವರ ಓದುವ ಮುನ್ನ ಕಣ್ಣು ಸೆಳೆಯುವ ಮೊದಲ ಬಣ್ಣ ಹೋಲಿಸಿ.",
+      "when": "ವಾರಾಂತ್ಯದಲ್ಲಿ ತಡವಾಗಿ ತೆರೆಯುವುದರಿಂದ ಬೆಳಗ್ಗೆ ಬೇರೆ ತಾಣ ನೋಡಬಹುದು. ಹಗಲಿನಲ್ಲೇ ತೋಟ ನೋಡಿ.",
+      "pair": "ವಾಸ್ತುಶಿಲ್ಪದ ಪ್ರವಾಸಕ್ಕೆ ಬೆಳಗ್ಗೆ ಅರಮನೆ ನೋಡಿ ನಂತರ ಗ್ಯಾಲರಿಗೆ ಹೆಚ್ಚು ಸಮಯ ಕೊಡಿ.",
+      "interest": "ಐತಿಹಾಸಿಕ ಭವನದಲ್ಲಿ ಆಧುನಿಕ ಭಾರತೀಯ ಕಲೆ"
+    }
+  },
+  "karnataka-chitrakala-parishath": {
+    "next": "gandhi-bhavan",
+    "en": {
+      "why": "The campus pairs a collection you can return to with shows that change between visits. The exhibition board is the best starting point for deciding what deserves a second look.",
+      "experience": "Choose a material such as paper and follow it from a collection display into a current show. Compare how much of the surface each artist leaves untouched.",
+      "when": "Look up the closing date of a temporary show first. Visit that hall before the collection if it has shorter hours.",
+      "pair": "Continue along Kumarakrupa Road for a different use of images in a photographic history.",
+      "interest": "changing exhibitions on an arts campus"
+    },
+    "kn": {
+      "why": "ಕಾಯಂ ಸಂಗ್ರಹದ ಜೊತೆಗೆ ಪ್ರತಿ ಭೇಟಿಗೂ ಬದಲಾಗುವ ಪ್ರದರ್ಶನಗಳಿವೆ. ಮತ್ತೆ ಯಾವ ಕೃತಿ ನೋಡಬೇಕೆಂದು ನಿರ್ಧರಿಸಲು ಪ್ರದರ್ಶನ ಫಲಕ ಸಹಾಯಕ.",
+      "experience": "ಕಾಗದದಂತಹ ಒಂದು ಮಾಧ್ಯಮವನ್ನು ಸಂಗ್ರಹದಲ್ಲೂ ಇಂದಿನ ಪ್ರದರ್ಶನದಲ್ಲೂ ಹುಡುಕಿ. ಕಲಾವಿದರು ಎಷ್ಟು ಖಾಲಿ ಜಾಗ ಬಿಟ್ಟಿದ್ದಾರೆ ನೋಡಿ.",
+      "when": "ತಾತ್ಕಾಲಿಕ ಪ್ರದರ್ಶನದ ಕೊನೆಯ ದಿನ ನೋಡಿ. ಅದರ ಅವಧಿ ಕಡಿಮೆಯಿದ್ದರೆ ಆ ಸಭಾಂಗಣ ಮೊದಲು ನೋಡಿ.",
+      "pair": "ಚಿತ್ರಗಳ ಮೂಲಕ ಇತಿಹಾಸ ತಿಳಿಯಲು ಕುಮಾರಕೃಪಾ ರಸ್ತೆಯಲ್ಲಿ ಮುಂದುವರಿಯಿರಿ.",
+      "interest": "ಕಲಾ ಆವರಣದಲ್ಲಿ ಬದಲಾಗುವ ಪ್ರದರ್ಶನಗಳು"
+    }
+  },
+  "jawaharlal-nehru-planetarium": {
+    "next": "vidhana-soudha",
+    "en": {
+      "why": "A dome show lets you follow a pattern of stars as it changes position across the whole sky. The language of the narration matters as much as the subject.",
+      "experience": "Choose one shape from the programme to remember. After dark, try to locate it outside using the direction and season described in the show.",
+      "when": "Build the day around a confirmed session in your language. Use spare time before seating for one science park experiment.",
+      "pair": "Allow for the transfer to the civic centre after the show while there is still light on the stonework.",
+      "interest": "a narrated journey across the night sky"
+    },
+    "kn": {
+      "why": "ಗುಮ್ಮಟದ ಮೇಲೆ ನಕ್ಷತ್ರಗಳ ಗುಂಪು ಆಕಾಶದಲ್ಲಿ ಸ್ಥಾನ ಬದಲಿಸುವುದು ಕಾಣುತ್ತದೆ. ವಿಷಯದಷ್ಟೇ ನಿರೂಪಣೆಯ ಭಾಷೆಯೂ ಮುಖ್ಯ.",
+      "experience": "ಕಾರ್ಯಕ್ರಮದ ಒಂದು ಆಕಾರ ನೆನಪಿಡಿ. ತಿಳಿಸಿದ ದಿಕ್ಕು ಮತ್ತು ಋತುವಿನ ಆಧಾರದಲ್ಲಿ ರಾತ್ರಿ ಆಕಾಶದಲ್ಲಿ ಹುಡುಕಿ.",
+      "when": "ನಿಮ್ಮ ಭಾಷೆಯ ಪ್ರದರ್ಶನ ಖಚಿತಪಡಿಸಿ. ಆಸನಕ್ಕೆ ಹೋಗುವ ಮುನ್ನ ಬಿಡುವಿದ್ದರೆ ವಿಜ್ಞಾನ ಉದ್ಯಾನದಲ್ಲಿ ಒಂದು ಪ್ರಯೋಗ ಮಾಡಿ.",
+      "pair": "ಪ್ರದರ್ಶನದ ಬಳಿಕ ಹಗಲಿನ ಬೆಳಕಿನಲ್ಲೇ ವಿಧಾನಸೌಧ ತಲುಪಲು ಪ್ರಯಾಣದ ಸಮಯ ಸೇರಿಸಿ.",
+      "interest": "ನಿರೂಪಣೆಯೊಂದಿಗೆ ರಾತ್ರಿ ಆಕಾಶದ ಪಯಣ"
+    }
+  },
+  "bengaluru-aquarium": {
+    "next": "cubbon-park",
+    "en": {
+      "why": "A tank is easiest to read in layers. Some fish hold close to the bottom while others turn together in open water, even when the most colourful fish has hidden away.",
+      "experience": "Let a child choose one fish to follow for a minute. Watch which fins move when it stops, then try the same game at a second tank.",
+      "when": "Weekend opening gives families an earlier start. Leave a few minutes for eyes to adjust before the first display.",
+      "pair": "Use the Kasturba Road side of the park for an outdoor break after the tanks.",
+      "interest": "watching fish at close range with children"
+    },
+    "kn": {
+      "why": "ತೊಟ್ಟಿಯನ್ನು ಪದರಗಳಾಗಿ ನೋಡಿ. ಕೆಲವು ಮೀನುಗಳು ತಳದಲ್ಲಿದ್ದರೆ ಇನ್ನು ಕೆಲವು ತೆರೆದ ನೀರಿನಲ್ಲಿ ಒಟ್ಟಾಗಿ ತಿರುಗುತ್ತವೆ.",
+      "experience": "ಮಗು ಆರಿಸಿದ ಮೀನನ್ನು ಒಂದು ನಿಮಿಷ ಗಮನಿಸಿ. ಅದು ನಿಂತಾಗ ಚಲಿಸುವ ಈಜುರೆಕ್ಕೆಗಳನ್ನು ನೋಡಿ ಮತ್ತೊಂದು ತೊಟ್ಟಿಯಲ್ಲಿ ಹೋಲಿಸಿ.",
+      "when": "ವಾರಾಂತ್ಯದಲ್ಲಿ ಬೇಗ ಬರಬಹುದು. ಮೊದಲ ತೊಟ್ಟಿಯ ಬಳಿ ಬೆಳಕಿಗೆ ಕಣ್ಣು ಹೊಂದಿಕೊಳ್ಳಲು ಸಮಯ ಕೊಡಿ.",
+      "pair": "ತೊಟ್ಟಿಗಳನ್ನು ನೋಡಿದ ಮೇಲೆ ಕಸ್ತೂರಬಾ ರಸ್ತೆಯ ಬದಿಯ ಉದ್ಯಾನದಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
+      "interest": "ಮಕ್ಕಳೊಂದಿಗೆ ಹತ್ತಿರದಿಂದ ಮೀನುಗಳ ವೀಕ್ಷಣೆ"
+    }
+  },
+  "st-marks-cathedral": {
+    "next": "st-andrews-church",
+    "en": {
+      "why": "The shift from busy M.G. Road to a long, quiet nave is part of the appeal. Coloured glass is most legible from inside with daylight behind it.",
+      "experience": "If entry is open, follow one window from its outer frame to the smallest areas of colour. Step back to see which details merge into a single scene.",
+      "when": "Visit between services in daylight. If a service is beginning, keep the visit to the street view.",
+      "pair": "Continue towards Cubbon Road and compare the cathedral with the red Scottish kirk.",
+      "interest": "stained glass in daylight"
+    },
+    "kn": {
+      "why": "ಎಂ.ಜಿ. ರಸ್ತೆಯ ಗದ್ದಲದಿಂದ ಶಾಂತ ಪ್ರಾರ್ಥನಾ ಮಂದಿರಕ್ಕೆ ಬಂದಾಗ ವ್ಯತ್ಯಾಸ ತಿಳಿಯುತ್ತದೆ. ಹಗಲಿನಲ್ಲಿ ಒಳಗಿನಿಂದ ಬಣ್ಣದ ಗಾಜು ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುತ್ತದೆ.",
+      "experience": "ಪ್ರವೇಶವಿದ್ದರೆ ಕಿಟಕಿಯ ಚೌಕಟ್ಟಿನಿಂದ ಸಣ್ಣ ಬಣ್ಣದ ತುಂಡುಗಳವರೆಗೆ ನೋಡಿ. ಹಿಂದೆ ಸರಿದು ಇಡೀ ದೃಶ್ಯ ಗಮನಿಸಿ.",
+      "when": "ಹಗಲಿನಲ್ಲಿ ಪ್ರಾರ್ಥನೆಗಳ ನಡುವೆ ಬನ್ನಿ. ಆರಾಧನೆ ಆರಂಭವಾದರೆ ಹೊರಗಿನಿಂದ ನೋಡಿ.",
+      "pair": "ಕಬ್ಬನ್ ರಸ್ತೆಯತ್ತ ಸಾಗಿ ಕೆಂಪು ಬಣ್ಣದ ಸ್ಕಾಟಿಷ್ ಚರ್ಚಿಗೆ ಹೋಲಿಸಿ.",
+      "interest": "ಹಗಲಿನ ಬೆಳಕಿನಲ್ಲಿ ಬಣ್ಣದ ಗಾಜು"
+    }
+  },
+  "st-marys-basilica": {
+    "next": "russell-market",
+    "en": {
+      "why": "From the market the spire gives you a bearing among narrow streets. Close to the basilica the pointed openings repeat that same upward movement on a smaller scale.",
+      "experience": "Find a place clear of traffic where the spire rises above shop signs. At the forecourt compare the outline with the arch over the door.",
+      "when": "For architectural detail choose a quieter interval between Masses. Feast days need more time for pedestrian queues.",
+      "pair": "Start with the market if trading is your priority and use the spire to find your way back.",
+      "interest": "a Gothic spire above the market streets"
+    },
+    "kn": {
+      "why": "ಮಾರುಕಟ್ಟೆಯ ಕಿರಿದಾದ ಬೀದಿಗಳಲ್ಲಿ ಶಿಖರ ದಾರಿ ತೋರಿಸುತ್ತದೆ. ಹತ್ತಿರ ಹೋದಾಗ ಅದೇ ಆಕಾರ ಸಣ್ಣ ಕಮಾನುಗಳಲ್ಲಿ ಕಾಣುತ್ತದೆ.",
+      "experience": "ಸಂಚಾರಕ್ಕೆ ಅಡ್ಡಿಯಾಗದ ಸ್ಥಳದಿಂದ ಅಂಗಡಿಗಳ ಮೇಲಿನ ಶಿಖರ ಗಮನಿಸಿ. ಅಂಗಳದಲ್ಲಿ ಬಾಗಿಲಿನ ಕಮಾನಿಗೆ ಹೋಲಿಸಿ.",
+      "when": "ವಾಸ್ತುಶಿಲ್ಪ ನೋಡಲು ಬಲಿಪೂಜೆಗಳ ನಡುವೆ ಬನ್ನಿ. ಹಬ್ಬಗಳಲ್ಲಿ ಸಾಲಿಗೆ ಹೆಚ್ಚು ಸಮಯ ಬೇಕು.",
+      "pair": "ವ್ಯಾಪಾರ ನೋಡಬೇಕಾದರೆ ಮಾರುಕಟ್ಟೆಯಿಂದ ಆರಂಭಿಸಿ ಶಿಖರದ ಗುರುತಿನಿಂದ ಮರಳಿ.",
+      "interest": "ಮಾರುಕಟ್ಟೆಯ ಮೇಲೆ ಗೋಥಿಕ್ ಶೈಲಿಯ ಶಿಖರ"
+    }
+  },
+  "ulsoor-lake": {
+    "next": "ulsoor-gurdwara",
+    "en": {
+      "why": "The islands break a broad sheet of water into smaller views. A short walk changes the apparent gap between two tree lines more than a long stop at one railing.",
+      "experience": "Choose an island tip and line it up with a distant building. Walk a little along the public edge and see how quickly the two separate.",
+      "when": "Try early daylight for reflections. Turn back at half your available time because shore access can end before a full circuit.",
+      "pair": "Use the white domes as a second landmark and check the street approach before leaving the water.",
+      "interest": "island views along a short waterside walk"
+    },
+    "kn": {
+      "why": "ದ್ವೀಪಗಳು ವಿಶಾಲ ನೀರಿನ ನೋಟವನ್ನು ವಿಭಜಿಸುತ್ತವೆ. ಸ್ವಲ್ಪ ನಡೆದರೂ ಮರಗಳ ಎರಡು ಸಾಲುಗಳ ನಡುವಿನ ಅಂತರ ಬದಲಾಗುತ್ತದೆ.",
+      "experience": "ದ್ವೀಪದ ತುದಿ ಮತ್ತು ದೂರದ ಕಟ್ಟಡ ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಕಾಣುವ ಜಾಗ ಆರಿಸಿ. ದಡದಲ್ಲಿ ನಡೆದಂತೆ ಅವು ದೂರವಾಗುವುದನ್ನು ನೋಡಿ.",
+      "when": "ಪ್ರತಿಬಿಂಬಕ್ಕೆ ಬೆಳಗ್ಗೆ ಬನ್ನಿ. ದಡದ ದಾರಿ ಸುತ್ತಲೂ ಇರದಿರಬಹುದು, ಅರ್ಧ ಸಮಯಕ್ಕೆ ಹಿಂದಿರುಗಿ.",
+      "pair": "ಬಿಳಿ ಗುಮ್ಮಟಗಳನ್ನು ಗುರುತಾಗಿ ಬಳಸಿ ದಡದಿಂದ ಹೊರಡುವ ಮುನ್ನ ರಸ್ತೆ ಮಾರ್ಗ ನೋಡಿ.",
+      "interest": "ದಡದ ಚಿಕ್ಕ ನಡಿಗೆಯಲ್ಲಿ ದ್ವೀಪಗಳ ನೋಟ"
+    }
+  },
+  "halasuru-someshwara-temple": {
+    "next": "ulsoor-lake",
+    "en": {
+      "why": "The most striking change is in height. A tall street gateway gives way to much lower stone spaces where the carving comes within easy view.",
+      "experience": "Look back from the courtyard to see the tower framed by a lower opening. From the side compare the bases of two adjoining pillars.",
+      "when": "Come during daylight darshan for the contrast between the bright court and shaded hall. Leave time to collect shoes.",
+      "pair": "Take an auto towards the lake for an open view after the enclosed courtyard.",
+      "interest": "the sequence of temple gateways and stone halls"
+    },
+    "kn": {
+      "why": "ಎತ್ತರದ ಗೋಪುರ ದಾಟಿದಾಗ ತಗ್ಗಾದ ಕಲ್ಲಿನ ಮಂಟಪದಲ್ಲಿ ಕೆತ್ತನೆ ಹತ್ತಿರದಿಂದ ಕಾಣುತ್ತದೆ. ಎತ್ತರದ ವ್ಯತ್ಯಾಸವೇ ಇಲ್ಲಿನ ವಿಶೇಷ.",
+      "experience": "ಅಂಗಳದಿಂದ ತಿರುಗಿ ತಗ್ಗಾದ ಕಮಾನಿನ ಮೂಲಕ ಗೋಪುರ ನೋಡಿ. ಪಕ್ಕದ ಎರಡು ಕಂಬಗಳ ಬುಡ ಹೋಲಿಸಿ.",
+      "when": "ಅಂಗಳದ ಬೆಳಕು ಮತ್ತು ಮಂಟಪದ ನೆರಳು ನೋಡಲು ಹಗಲಿನ ದರ್ಶನ ಆರಿಸಿ. ಪಾದರಕ್ಷೆ ಪಡೆಯಲು ಸಮಯ ಬಿಡಿ.",
+      "pair": "ಅಂಗಳದ ಬಳಿಕ ವಿಶಾಲ ನೋಟಕ್ಕಾಗಿ ಆಟೋದಲ್ಲಿ ಕೆರೆಗೆ ಹೋಗಿ.",
+      "interest": "ದೇವಾಲಯದ ಗೋಪುರ ಮತ್ತು ಕಲ್ಲಿನ ಮಂಟಪಗಳ ವಿನ್ಯಾಸ"
+    }
+  },
+  "ulsoor-gurdwara": {
+    "next": "ulsoor-lake",
+    "en": {
+      "why": "Seen from the lakeside, the white domes stand out against trees. At the entrance the focus shifts to the congregation and the shared routines of worship.",
+      "experience": "Ask a volunteer where to cover your head, leave shoes and wash before entering. Sit quietly where directed and listen without recording.",
+      "when": "Allow a calm interval for entry and worship. If you only have a few minutes, stay on the lakeside for the exterior.",
+      "pair": "Return to a public section of shore to see how the domes sit against the water.",
+      "interest": "Sikh worship and the lakeside domes"
+    },
+    "kn": {
+      "why": "ಕೆರೆಯಿಂದ ಮರಗಳ ನಡುವೆ ಬಿಳಿ ಗುಮ್ಮಟಗಳು ಎದ್ದು ಕಾಣುತ್ತವೆ. ಪ್ರವೇಶದಲ್ಲಿ ಸಂಗತಿನ ಸಾಮೂಹಿಕ ಪ್ರಾರ್ಥನೆಯ ಕ್ರಮ ಗಮನಕ್ಕೆ ಬರುತ್ತದೆ.",
+      "experience": "ತಲೆ ಮುಚ್ಚಲು, ಪಾದರಕ್ಷೆ ಬಿಡಲು ಮತ್ತು ತೊಳೆಯಲು ಸ್ಥಳವನ್ನು ಸ್ವಯಂಸೇವಕರಲ್ಲಿ ಕೇಳಿ. ಸೂಚಿಸಿದಲ್ಲಿ ಕುಳಿತು ಧ್ವನಿಮುದ್ರಿಸದೆ ಆಲಿಸಿ.",
+      "when": "ಪ್ರವೇಶ ಮತ್ತು ಪ್ರಾರ್ಥನೆಗೆ ಸಮಯ ಕೊಡಿ. ಕೆಲವೇ ನಿಮಿಷವಿದ್ದರೆ ಕೆರೆಯಿಂದ ಹೊರನೋಟ ನೋಡಿ.",
+      "pair": "ನೀರಿನ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಗುಮ್ಮಟಗಳನ್ನು ನೋಡಲು ಸಾರ್ವಜನಿಕ ದಡಕ್ಕೆ ಮರಳಿ.",
+      "interest": "ಸಿಖ್ ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಕೆರೆಬದಿಯ ಗುಮ್ಮಟಗಳು"
+    }
+  },
+  "bull-temple": {
+    "next": "bugle-rock-park",
+    "en": {
+      "why": "The size of Nandi is easiest to grasp from the side, where the folded legs and rising shoulders fill much of the shrine. The outline becomes clearer as you move away.",
+      "experience": "Look for the line of the carved necklace against the smooth neck. Keep moving with the queue and leave close study for a permitted side view.",
+      "when": "Choose an ordinary morning for a quieter view. The groundnut fair brings a different experience with stalls and heavy foot traffic.",
+      "pair": "Continue on foot for the contrast between carved stone and natural outcrops.",
+      "interest": "the monumental carving of Nandi"
+    },
+    "kn": {
+      "why": "ಮಡಿಸಿದ ಕಾಲು ಮತ್ತು ಎತ್ತರದ ಭುಜಗಳು ಗುಡಿಯನ್ನು ತುಂಬಿರುವುದು ಬದಿಯಿಂದ ಕಾಣುತ್ತದೆ. ಹಿಂದೆ ಸರಿದಾಗ ನಂದಿಯ ಪೂರ್ಣ ಆಕಾರ ಸ್ಪಷ್ಟವಾಗುತ್ತದೆ.",
+      "experience": "ನಯವಾದ ಕತ್ತಿನ ಮೇಲೆ ಕೆತ್ತಿದ ಹಾರದ ರೇಖೆ ಹುಡುಕಿ. ಸಾಲಿನೊಂದಿಗೆ ಸಾಗಿ ಅನುಮತಿಸಿದ ಬದಿಯಿಂದ ವಿವರ ನೋಡಿ.",
+      "when": "ನೆಮ್ಮದಿಯ ನೋಟಕ್ಕೆ ಸಾಮಾನ್ಯ ಬೆಳಗ್ಗೆ ಆರಿಸಿ. ಕಡಲೆಕಾಯಿ ಪರಿಷೆಯಲ್ಲಿ ಮಳಿಗೆಗಳು ಮತ್ತು ಜನದಟ್ಟಣೆ ಇರುತ್ತವೆ.",
+      "pair": "ಕೆತ್ತಿದ ಕಲ್ಲು ಮತ್ತು ನೈಸರ್ಗಿಕ ಬಂಡೆ ಹೋಲಿಸಲು ನಡೆದು ಮುಂದುವರಿಯಿರಿ.",
+      "interest": "ನಂದಿಯ ಬೃಹತ್ ಕೆತ್ತನೆ"
+    }
+  },
+  "gavi-gangadhareshwara-temple": {
+    "next": "bull-temple",
+    "en": {
+      "why": "The open court gives the stone discs room to cast distinct shadows. A few steps away, the cave draws your attention down towards the rock overhead and the narrow floor.",
+      "experience": "Stand clear of the queue and compare the edges of the discs with their shadows. Pause at the transition into shade before continuing.",
+      "when": "For an ordinary visit choose daylight worship hours. The Sankranti sun event draws a crowd and requires its own queue plan.",
+      "pair": "Take an auto to Basavanagudi to compare a shrine cut into rock with one built around a stone bull.",
+      "interest": "the contrast between a sunlit court and a cave shrine"
+    },
+    "kn": {
+      "why": "ತೆರೆದ ಅಂಗಳದಲ್ಲಿ ಕಲ್ಲಿನ ಚಕ್ರಗಳ ನೆರಳು ಸ್ಪಷ್ಟ. ಕೆಲವೇ ಹೆಜ್ಜೆ ಮುಂದೆ ಗುಹೆಯ ತಗ್ಗಾದ ಬಂಡೆ ಮತ್ತು ಕಿರಿದಾದ ನೆಲ ಗಮನ ಸೆಳೆಯುತ್ತವೆ.",
+      "experience": "ಸಾಲಿನಿಂದ ದೂರ ನಿಂತು ಚಕ್ರಗಳ ಅಂಚು ಮತ್ತು ನೆರಳು ಹೋಲಿಸಿ. ಕತ್ತಲಿಗೆ ಕಣ್ಣು ಹೊಂದಿದ ಮೇಲೆ ಮುಂದುವರಿಯಿರಿ.",
+      "when": "ಸಾಮಾನ್ಯ ಭೇಟಿಗೆ ಹಗಲಿನ ಪೂಜಾ ಸಮಯ ಆರಿಸಿ. ಸಂಕ್ರಾಂತಿಯ ಸೂರ್ಯಕಿರಣ ವೀಕ್ಷಣೆಗೆ ದಟ್ಟಣೆಯ ಸಾಲಿಗೆ ಸಮಯ ಬೇಕು.",
+      "pair": "ಬಂಡೆಯೊಳಗಿನ ಗುಡಿಯನ್ನು ಕಲ್ಲಿನ ನಂದಿಯ ಗುಡಿಗೆ ಹೋಲಿಸಲು ಆಟೋದಲ್ಲಿ ಬಸವನಗುಡಿಗೆ ಹೋಗಿ.",
+      "interest": "ಬೆಳಕಿನ ಅಂಗಳ ಮತ್ತು ಗುಹೆಯ ಗುಡಿಯ ವ್ಯತ್ಯಾಸ"
+    }
+  },
+  "ramakrishna-math": {
+    "next": "bull-temple",
+    "en": {
+      "why": "A short period of stillness gives this part of Bull Temple Road a different pace. The prayer hall and reading spaces serve different purposes and can keep different hours.",
+      "experience": "Put the phone away before approaching the hall. Sit for a few minutes where visitors are welcome, then ask about reading access outside the prayer area.",
+      "when": "Choose a gap between programmes for a quiet pause. For a talk, plan by the language and start time on the Math notice.",
+      "pair": "Save the busier temple approach for the second part of the outing.",
+      "interest": "quiet reflection between temple visits"
+    },
+    "kn": {
+      "why": "ಬುಲ್ ಟೆಂಪಲ್ ರಸ್ತೆಯ ಈ ಭಾಗದಲ್ಲಿ ಕೆಲ ಹೊತ್ತು ಮೌನವಾಗಿ ಕುಳಿತುಕೊಳ್ಳಬಹುದು. ಪ್ರಾರ್ಥನಾ ಮಂದಿರ ಮತ್ತು ಓದುವ ಕೋಣೆಯ ಸಮಯ ಬೇರೆ ಇರಬಹುದು.",
+      "experience": "ಮಂದಿರಕ್ಕೆ ಮುನ್ನ ಫೋನ್ ಇಟ್ಟುಬಿಡಿ. ಅನುಮತಿಸಿದಲ್ಲಿ ಕುಳಿತು ಬಳಿಕ ಹೊರಗೆ ಓದುವ ಕೋಣೆಯ ಬಗ್ಗೆ ಕೇಳಿ.",
+      "when": "ಮೌನಕ್ಕೆ ಕಾರ್ಯಕ್ರಮಗಳ ನಡುವಿನ ಸಮಯ ಆರಿಸಿ. ಉಪನ್ಯಾಸಕ್ಕೆ ಮಠದ ಪ್ರಕಟಣೆಯಲ್ಲಿ ಭಾಷೆ ಮತ್ತು ಸಮಯ ನೋಡಿ.",
+      "pair": "ಜನ ಹೆಚ್ಚಿರುವ ದೇವಾಲಯದ ದಾರಿಯನ್ನು ಭೇಟಿಯ ಎರಡನೇ ಭಾಗಕ್ಕೆ ಬಿಡಿ.",
+      "interest": "ಗುಡಿಗಳ ಭೇಟಿಯ ನಡುವೆ ಮೌನ ಚಿಂತನೆ"
+    }
+  },
+  "bugle-rock-park": {
+    "next": "bull-temple",
+    "en": {
+      "why": "Here the path bends around rock instead of following a regular garden grid. From below you can see how trees find pockets of soil between slabs.",
+      "experience": "Pick a crack in the granite visible from the path. Follow it towards a patch of grass or roots and notice where the surface changes colour.",
+      "when": "Choose a dry morning for the sloping sections. After rain stay on the lower paths and skip polished rock.",
+      "pair": "Finish near Bull Temple Road and carry the scale of the exposed rock in mind when you see Nandi.",
+      "interest": "granite outcrops on a hillside trail"
+    },
+    "kn": {
+      "why": "ಉದ್ಯಾನದ ದಾರಿ ನೇರವಾಗಿ ಹೋಗದೆ ಬಂಡೆಗಳನ್ನು ಸುತ್ತುತ್ತದೆ. ಕೆಳಗಿನಿಂದ ಕಲ್ಲುಗಳ ನಡುವೆ ಮರ ಬೆಳೆದ ಮಣ್ಣಿನ ಜಾಗ ಕಾಣುತ್ತದೆ.",
+      "experience": "ದಾರಿಯಿಂದ ಕಾಣುವ ಬಂಡೆಯ ಬಿರುಕನ್ನು ಹುಲ್ಲು ಅಥವಾ ಬೇರಿನವರೆಗೆ ಗಮನಿಸಿ. ಮೇಲ್ಮೈ ಬಣ್ಣ ಬದಲಾಗುವ ಜಾಗ ನೋಡಿ.",
+      "when": "ಇಳಿಜಾರಿಗೆ ಒಣ ಬೆಳಗ್ಗೆ ಆರಿಸಿ. ಮಳೆಯ ಬಳಿಕ ಕೆಳದಾರಿಯಲ್ಲೇ ಇರಿ, ನಯವಾದ ಬಂಡೆ ತಪ್ಪಿಸಿ.",
+      "pair": "ಬುಲ್ ಟೆಂಪಲ್ ರಸ್ತೆಯ ಬಳಿ ಮುಗಿಸಿ ಬಂಡೆಯ ಗಾತ್ರವನ್ನು ನಂದಿಗೆ ಹೋಲಿಸಿ.",
+      "interest": "ಬೆಟ್ಟದ ದಾರಿಯಲ್ಲಿನ ಬಂಡೆಗಳು"
+    }
+  },
+  "gandhi-bhavan": {
+    "next": "karnataka-chitrakala-parishath",
+    "en": {
+      "why": "The photographs reward a second pass. A date or a place name in a neighbouring document can explain who is standing beside Gandhi in a crowded scene.",
+      "experience": "Pick one event and read the photograph first without the caption. Check the date, people and setting against the text, then return to the faces.",
+      "when": "Choose a time when the display area is open to visitors. A public meeting in the building can follow a separate timetable.",
+      "pair": "Stay on Kumarakrupa Road for an art stop and compare a documentary image with an artist’s composition.",
+      "interest": "Gandhi’s life in photographs and documents"
+    },
+    "kn": {
+      "why": "ಛಾಯಾಚಿತ್ರಗಳನ್ನು ಮತ್ತೆ ನೋಡಿದಾಗ ಹೊಸ ವಿವರ ಸಿಗುತ್ತದೆ. ಪಕ್ಕದ ದಾಖಲೆಯ ದಿನಾಂಕ ಅಥವಾ ಊರಿನ ಹೆಸರು ಗಾಂಧಿಯವರ ಜೊತೆ ನಿಂತವರ ಪರಿಚಯ ನೀಡಬಹುದು.",
+      "experience": "ಮೊದಲು ಶೀರ್ಷಿಕೆ ಓದದೆ ಚಿತ್ರ ನೋಡಿ. ಬಳಿಕ ದಿನಾಂಕ, ವ್ಯಕ್ತಿ ಮತ್ತು ಸ್ಥಳದ ವಿವರ ಓದಿ ಮುಖಗಳನ್ನು ಮತ್ತೆ ಗಮನಿಸಿ.",
+      "when": "ಪ್ರದರ್ಶನ ತೆರೆದಿರುವ ಹೊತ್ತು ಆರಿಸಿ. ಕಟ್ಟಡದ ಸಾರ್ವಜನಿಕ ಸಭೆಗೆ ಬೇರೆ ವೇಳಾಪಟ್ಟಿ ಇರಬಹುದು.",
+      "pair": "ಕುಮಾರಕೃಪಾ ರಸ್ತೆಯಲ್ಲೇ ಮುಂದುವರಿದು ದಾಖಲೆಯ ಚಿತ್ರವನ್ನು ಕಲಾವಿದರ ಸಂಯೋಜನೆಗೆ ಹೋಲಿಸಿ.",
+      "interest": "ಚಿತ್ರ ಮತ್ತು ದಾಖಲೆಗಳಲ್ಲಿ ಗಾಂಧಿಯವರ ಜೀವನ"
+    }
+  },
+  "freedom-park": {
+    "next": "cubbon-park",
+    "en": {
+      "why": "The old jail plan is still readable in the way several lines of sight meet. The watchtower gives a point of reference as you move between open sections.",
+      "experience": "Face the tower from two public paths and compare the angles. Imagine which stretches of ground would have been visible from the same elevated point.",
+      "when": "Pick daylight and check for public gatherings before travelling. A cordoned section can change the walk considerably.",
+      "pair": "Continue by metro or auto for a second park shaped by avenues and civic buildings.",
+      "interest": "the surviving geometry of the old jail"
+    },
+    "kn": {
+      "why": "ಹಲವು ದೃಷ್ಟಿರೇಖೆಗಳು ಸೇರುವ ಜಾಗದಲ್ಲಿ ಹಳೆಯ ಜೈಲಿನ ವಿನ್ಯಾಸ ಕಾಣುತ್ತದೆ. ತೆರೆದ ಭಾಗಗಳಲ್ಲಿ ಕಾವಲುಗೋಪುರ ದಾರಿ ಗುರುತಾಗುತ್ತದೆ.",
+      "experience": "ಎರಡು ಸಾರ್ವಜನಿಕ ದಾರಿಗಳಿಂದ ಗೋಪುರ ನೋಡಿ. ಒಂದೇ ಎತ್ತರದ ಸ್ಥಳದಿಂದ ಯಾವ ಭಾಗಗಳು ಕಾಣುತ್ತಿದ್ದವು ಎಂದು ಊಹಿಸಿ.",
+      "when": "ಹಗಲು ಆರಿಸಿ, ಸಭೆಗಳ ಮಾಹಿತಿ ನೋಡಿ. ತಡೆ ಇರುವ ಭಾಗದಿಂದ ದಾರಿ ಬದಲಾಗಬಹುದು.",
+      "pair": "ಮರಗಳ ಸಾಲು ಮತ್ತು ಆಡಳಿತ ಕಟ್ಟಡಗಳ ನಡುವಿನ ಮತ್ತೊಂದು ಉದ್ಯಾನಕ್ಕೆ ಮೆಟ್ರೋ ಅಥವಾ ಆಟೋದಲ್ಲಿ ಹೋಗಿ.",
+      "interest": "ಹಳೆಯ ಜೈಲಿನ ಉಳಿದ ವಿನ್ಯಾಸ"
+    }
+  },
+  "sankey-tank": {
+    "next": "daksinamukha-nandi-temple",
+    "en": {
+      "why": "The reservoir gives a long, level sightline across a busy neighbourhood. Along the bank, a small bend can bring an entirely different stretch of trees into reflection.",
+      "experience": "Choose a spot away from passing walkers. Watch the reflection of a trunk break into short lines as ripples reach the bank.",
+      "when": "Use the cooler part of a posted walking session. Leave enough of that session to retrace the bank before the gate closes.",
+      "pair": "Use the Malleshwaram side for an onward ride to a much smaller enclosed temple tank.",
+      "interest": "a reservoir walk with long views"
+    },
+    "kn": {
+      "why": "ಜನನಿಬಿಡ ಪ್ರದೇಶದಲ್ಲಿ ಜಲಾಶಯದ ಮೇಲೆ ದೂರದ ನೋಟ ಸಿಗುತ್ತದೆ. ದಡದ ಸಣ್ಣ ತಿರುವಿನಲ್ಲೇ ಬೇರೆ ಮರಗಳ ಪ್ರತಿಬಿಂಬ ಕಾಣುತ್ತದೆ.",
+      "experience": "ನಡೆಯುವವರಿಗೆ ದಾರಿ ಬಿಟ್ಟು ನಿಲ್ಲಿ. ಅಲೆ ದಡಕ್ಕೆ ಬಂದಾಗ ಮರದ ಪ್ರತಿಬಿಂಬ ಸಣ್ಣ ರೇಖೆಗಳಾಗಿ ಒಡೆಯುವುದನ್ನು ನೋಡಿ.",
+      "when": "ತಂಪಾದ ನಡಿಗೆಯ ಅವಧಿ ಆರಿಸಿ. ಗೇಟು ಮುಚ್ಚುವ ಮುನ್ನ ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಲು ಸಮಯ ಬಿಡಿ.",
+      "pair": "ಮಲ್ಲೇಶ್ವರದ ಕಡೆಯಿಂದ ಚಿಕ್ಕ ದೇವಾಲಯದ ಕಲ್ಯಾಣಿಗೆ ವಾಹನದಲ್ಲಿ ಹೋಗಿ.",
+      "interest": "ದೂರದ ನೋಟದೊಂದಿಗೆ ಜಲಾಶಯದ ನಡಿಗೆ"
+    }
+  },
+  "daksinamukha-nandi-temple": {
+    "next": "sankey-tank",
+    "en": {
+      "why": "This temple is easiest to understand by following the water down through the shrine. The stepped edges make the change in level visible from above.",
+      "experience": "From a dry public landing find the bull first, then the point where the stream meets the shrine below. Listen for the water before moving again.",
+      "when": "Use daylight opening hours to see the step edges. When the landings are crowded, wait at the upper level.",
+      "pair": "Compare this concentrated flow with the broad surface of the nearby reservoir.",
+      "interest": "the course of water through a stepped shrine"
+    },
+    "kn": {
+      "why": "ನೀರು ಕೆಳಗೆ ಹರಿಯುವ ದಾರಿಯೇ ದೇವಾಲಯದ ವಿನ್ಯಾಸ ತಿಳಿಸುತ್ತದೆ. ಮೇಲಿನಿಂದ ಮೆಟ್ಟಿಲುಗಳ ಮೂಲಕ ಎತ್ತರದ ವ್ಯತ್ಯಾಸ ಕಾಣುತ್ತದೆ.",
+      "experience": "ಒಣಗಿದ ಸಾರ್ವಜನಿಕ ಜಾಗದಿಂದ ನಂದಿ ಮತ್ತು ಕೆಳಗೆ ನೀರು ಗುಡಿಯನ್ನು ಸೇರುವ ಬಿಂದು ಹುಡುಕಿ. ನೀರಿನ ಸದ್ದು ಆಲಿಸಿ.",
+      "when": "ಮೆಟ್ಟಿಲು ಕಾಣಲು ಹಗಲಿನಲ್ಲಿ ಬನ್ನಿ. ಜನ ತುಂಬಿದ್ದರೆ ಮೇಲೆಯೇ ಕಾಯಿರಿ.",
+      "pair": "ಇಲ್ಲಿನ ನೀರಿನ ಹರಿವನ್ನು ಸಮೀಪದ ಜಲಾಶಯದ ವಿಶಾಲ ಮೇಲ್ಮೈಗೆ ಹೋಲಿಸಿ.",
+      "interest": "ಮೆಟ್ಟಿಲುಗಳ ಗುಡಿಯಲ್ಲಿ ನೀರಿನ ಹರಿವು"
+    }
+  },
+  "iskcon-bangalore": {
+    "next": "sankey-tank",
+    "en": {
+      "why": "The ascent is part of the visit. The enclosed queue brings you towards the worship hall and the terrace opens the view back out over the neighbourhood.",
+      "experience": "Listen to the rhythm of the chanting as the line advances. Save conversation and the longer pause for an open terrace where stopping is allowed.",
+      "when": "On weekdays leave a margin before the midday break. An evening visit works best if you allow for the uphill queue before darshan.",
+      "pair": "For a slower morning, take an auto to the reservoir during its walking hours after worship.",
+      "interest": "hilltop darshan and congregational chanting"
+    },
+    "kn": {
+      "why": "ಏರುದಾರಿಯೂ ಭೇಟಿಯ ಭಾಗ. ಸಾಲು ಪ್ರಾರ್ಥನಾ ಮಂದಿರದತ್ತ ಸಾಗುತ್ತದೆ, ಹೊರಾಂಗಣದಿಂದ ಬಡಾವಣೆಯ ವಿಶಾಲ ನೋಟ ಸಿಗುತ್ತದೆ.",
+      "experience": "ಸಾಲಿನಲ್ಲಿ ಸಾಗುವಾಗ ನಾಮಸಂಕೀರ್ತನೆಯ ಲಯ ಆಲಿಸಿ. ಮಾತನಾಡಲು ಮತ್ತು ನಿಲ್ಲಲು ಅನುಮತಿ ಇರುವ ಹೊರಾಂಗಣ ಬಳಸಿ.",
+      "when": "ವಾರದ ಕೆಲಸದ ದಿನ ಮಧ್ಯಾಹ್ನದ ವಿರಾಮಕ್ಕೆ ಮುನ್ನ ಸಮಯ ಬಿಡಿ. ಸಂಜೆ ದರ್ಶನಕ್ಕೆ ಏರುದಾರಿಯ ಸಾಲನ್ನು ಲೆಕ್ಕಿಸಿ.",
+      "pair": "ಪೂಜೆಯ ಬಳಿಕ ನಡಿಗೆಯ ಸಮಯದಲ್ಲಿ ಆಟೋದಲ್ಲಿ ಜಲಾಶಯಕ್ಕೆ ಹೋಗಿ.",
+      "interest": "ಬೆಟ್ಟದ ಮೇಲಿನ ದರ್ಶನ ಮತ್ತು ಸಾಮೂಹಿಕ ಸಂಕೀರ್ತನೆ"
+    }
+  },
+  "seshadri-iyer-memorial-hall": {
+    "next": "cubbon-park",
+    "en": {
+      "why": "The building stands free of its neighbours, so you can see the curve of the red frontage without losing sight of either end. The lawn gives the clearest sense of its width.",
+      "experience": "Start opposite the centre and move towards one end along the path. Watch the openings overlap as the curve turns away from you.",
+      "when": "Choose daylight for the exterior. If you want to read, check library opening and entry requirements before setting out through the park.",
+      "pair": "Extend the walk under the trees towards the park’s metro approach.",
+      "interest": "the curved library façade in its park setting"
+    },
+    "kn": {
+      "why": "ಕಟ್ಟಡ ಪ್ರತ್ಯೇಕವಾಗಿ ನಿಂತಿರುವುದರಿಂದ ಕೆಂಪು ಮುಂಭಾಗದ ಬಾಗು ಮತ್ತು ಎರಡೂ ತುದಿಗಳು ಕಾಣುತ್ತವೆ. ಹುಲ್ಲುಹಾಸಿನಿಂದ ಅಗಲ ಅರಿವಾಗುತ್ತದೆ.",
+      "experience": "ಮಧ್ಯಭಾಗದ ಎದುರಿನಿಂದ ದಾರಿಯಲ್ಲಿ ಒಂದು ತುದಿಗೆ ನಡೆಯಿರಿ. ತಿರುವಿನಲ್ಲಿ ಕಮಾನುಗಳು ಒಂದರ ಹಿಂದೆ ಒಂದು ಕಾಣುತ್ತವೆ.",
+      "when": "ಹೊರನೋಟಕ್ಕೆ ಹಗಲು ಆರಿಸಿ. ಓದಬೇಕಾದರೆ ಉದ್ಯಾನಕ್ಕೆ ಬರುವ ಮುನ್ನ ಗ್ರಂಥಾಲಯದ ಸಮಯ ಮತ್ತು ಪ್ರವೇಶ ನಿಯಮ ನೋಡಿ.",
+      "pair": "ಮರಗಳ ಕೆಳಗೆ ಉದ್ಯಾನದ ಮೆಟ್ರೋ ದಾರಿಯತ್ತ ನಡಿಗೆ ಮುಂದುವರಿಸಿ.",
+      "interest": "ಉದ್ಯಾನದಲ್ಲಿನ ಗ್ರಂಥಾಲಯದ ಬಾಗಿದ ಮುಂಭಾಗ"
+    }
+  },
+  "indian-music-experience": {
+    "next": "ranga-shankara",
+    "en": {
+      "why": "The sound garden makes vibration tangible. Indoors, a recording lets you hear how a similar sound fits into a melody or a repeating pulse.",
+      "experience": "Try a permitted sound installation twice with a different touch. At a listening station follow just the beat for one verse, then replay it for the voice.",
+      "when": "Allow daylight for the outdoor section. In rain start with recordings and return to the garden if the installations reopen.",
+      "pair": "Choose an evening play in JP Nagar and keep a generous transfer and meal break between the two venues.",
+      "interest": "interactive listening and sound experiments"
+    },
+    "kn": {
+      "why": "ಧ್ವನಿ ತೋಟದಲ್ಲಿ ಕಂಪನ ಅನುಭವಿಸಬಹುದು. ಒಳಗಿನ ಧ್ವನಿಮುದ್ರಿಕೆಯಲ್ಲಿ ಅದೇ ಧ್ವನಿ ರಾಗ ಅಥವಾ ತಾಳಕ್ಕೆ ಹೇಗೆ ಸೇರುತ್ತದೆ ಕೇಳಿ.",
+      "experience": "ಅನುಮತಿಸಿದ ಉಪಕರಣವನ್ನು ಎರಡು ರೀತಿಯಲ್ಲಿ ಮುಟ್ಟಿ ನೋಡಿ. ಹಾಡಿನ ಒಂದು ಚರಣದಲ್ಲಿ ತಾಳ, ಮತ್ತೆ ಕೇಳುವಾಗ ದನಿ ಗಮನಿಸಿ.",
+      "when": "ಹೊರಭಾಗಕ್ಕೆ ಹಗಲು ಮೀಸಲಿಡಿ. ಮಳೆಯಾದರೆ ಮೊದಲು ಹಾಡು ಕೇಳಿ, ಉಪಕರಣಗಳು ಮತ್ತೆ ತೆರೆದರೆ ತೋಟಕ್ಕೆ ಬನ್ನಿ.",
+      "pair": "ಜೆ.ಪಿ. ನಗರದ ಸಂಜೆ ನಾಟಕ ಆರಿಸಿ ಪ್ರಯಾಣ ಮತ್ತು ಊಟಕ್ಕೆ ಸಾಕಷ್ಟು ಬಿಡುವಿಡಿ.",
+      "interest": "ಸಂಗೀತ ಆಲಿಕೆ ಮತ್ತು ಧ್ವನಿ ಪ್ರಯೋಗಗಳು"
+    }
+  },
+  "ranga-shankara": {
+    "next": "indian-music-experience",
+    "en": {
+      "why": "The attraction changes with every production. A short synopsis tells you the story, but language, running time and staging determine whether the evening works for your group.",
+      "experience": "Read the cast list before taking your seat. Watch how a change in light or a single prop turns the same stage into a different setting.",
+      "when": "Use the advertised curtain time as a deadline. Aim to be at the theatre half an hour earlier and put dinner after the play if time is tight.",
+      "pair": "For an arts day, visit the music museum first and leave for the theatre well before seating.",
+      "interest": "a live performance in your chosen language"
+    },
+    "kn": {
+      "why": "ಪ್ರತಿ ನಾಟಕಕ್ಕೂ ಅನುಭವ ಬದಲಾಗುತ್ತದೆ. ಕಥಾಸಾರದಿಂದ ಕಥೆ ತಿಳಿದರೆ ಭಾಷೆ, ಅವಧಿ ಮತ್ತು ರಂಗವಿನ್ಯಾಸದಿಂದ ನಿಮ್ಮ ಗುಂಪಿಗೆ ಹೊಂದುವುದೇ ತಿಳಿಯುತ್ತದೆ.",
+      "experience": "ಕುಳಿತುಕೊಳ್ಳುವ ಮುನ್ನ ಪಾತ್ರಪಟ್ಟಿ ಓದಿ. ಬೆಳಕು ಅಥವಾ ಒಂದೇ ವಸ್ತು ಬದಲಾದಾಗ ವೇದಿಕೆ ಬೇರೆ ಸ್ಥಳವಾಗುವುದನ್ನು ಗಮನಿಸಿ.",
+      "when": "ಪ್ರದರ್ಶನಕ್ಕೆ ಅರ್ಧ ಗಂಟೆ ಮೊದಲೇ ತಲುಪಿ. ಸಮಯ ಕಡಿಮೆಯಿದ್ದರೆ ಊಟವನ್ನು ನಾಟಕದ ಬಳಿಕ ಮಾಡಿ.",
+      "pair": "ಕಲಾ ಪ್ರವಾಸಕ್ಕೆ ಸಂಗೀತ ವಸ್ತುಸಂಗ್ರಹಾಲಯ ಮೊದಲು ನೋಡಿ ಆಸನ ಪ್ರವೇಶಕ್ಕೆ ಸಾಕಷ್ಟು ಮುನ್ನ ಹೊರಡಿ.",
+      "interest": "ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ನೇರ ನಾಟಕ ಪ್ರದರ್ಶನ"
+    }
+  },
+  "bannerghatta-biological-park": {
+    "next": "indian-music-experience",
+    "en": {
+      "why": "The safari fixes your pace while the zoo lets you wait. That difference matters for children who may want to watch a single animal for longer than the vehicle can stop.",
+      "experience": "Choose one behaviour to watch for on foot, such as resting in shade or searching for food. Compare two enclosures without tapping or calling to the animals.",
+      "when": "Give this trip the first part of the day. Work around the safari cutoff and allow for the journey back before adding another stop.",
+      "pair": "Keep the music museum for another south Bengaluru day if the safari and zoo take the full afternoon.",
+      "interest": "a longer wildlife outing with a choice of zoo and safari"
+    },
+    "kn": {
+      "why": "ಸಫಾರಿಯ ವೇಗ ವಾಹನದ ಮೇಲೆ ಅವಲಂಬಿತ. ಮೃಗಾಲಯದಲ್ಲಿ ಒಂದೇ ಪ್ರಾಣಿಯನ್ನು ಹೆಚ್ಚು ಹೊತ್ತು ನೋಡಲು ಬಯಸುವ ಮಕ್ಕಳಿಗೆ ನಿಲ್ಲುವ ಅವಕಾಶವಿದೆ.",
+      "experience": "ನೆರಳಿನಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಅಥವಾ ಆಹಾರ ಹುಡುಕುವ ನಡವಳಿಕೆ ಆರಿಸಿ. ಪ್ರಾಣಿಗಳನ್ನು ಕರೆಯದೆ ಅಥವಾ ತಟ್ಟದೆ ಎರಡು ಆವರಣ ಹೋಲಿಸಿ.",
+      "when": "ದಿನದ ಮೊದಲ ಭಾಗ ಮೀಸಲಿಡಿ. ಸಫಾರಿಯ ಕೊನೆಯ ಸಮಯ ಮತ್ತು ವಾಪಸ್ ಪ್ರಯಾಣ ಲೆಕ್ಕಿಸಿ ನಂತರವೇ ಮುಂದಿನ ತಾಣ ಸೇರಿಸಿ.",
+      "pair": "ಸಫಾರಿ ಮತ್ತು ಮೃಗಾಲಯಕ್ಕೆ ಮಧ್ಯಾಹ್ನವೆಲ್ಲ ಬೇಕಾದರೆ ಸಂಗೀತ ವಸ್ತುಸಂಗ್ರಹಾಲಯವನ್ನು ದಕ್ಷಿಣ ಬೆಂಗಳೂರಿನ ಮತ್ತೊಂದು ದಿನಕ್ಕೆ ಬಿಡಿ.",
+      "interest": "ಮೃಗಾಲಯ ಅಥವಾ ಸಫಾರಿಯ ದೀರ್ಘ ವನ್ಯಜೀವಿ ಪ್ರವಾಸ"
+    }
+  },
+  "st-andrews-church": {
+    "next": "russell-market",
+    "en": {
+      "why": "The pale edging against red walls makes even distant architectural details easy to follow. Look at the pointed openings below the steeple before turning along the nave.",
+      "experience": "Use one window as a measure and count how many repeats are visible from the gate. Change position on the pavement to see which ones the tower hides.",
+      "when": "Allow daylight on Cubbon Road and avoid the rush at the end of a service. The public view fits a short gap before the market.",
+      "pair": "Follow the change from a long church frontage to the compact gabled market entrance.",
+      "interest": "Scottish church architecture on Cubbon Road"
+    },
+    "kn": {
+      "why": "ಕೆಂಪು ಗೋಡೆಯ ತಿಳಿ ಅಂಚಿನಿಂದ ದೂರದ ವಿವರಗಳೂ ಕಾಣುತ್ತವೆ. ಸಭಾಂಗಣದ ಕಡೆ ತಿರುಗುವ ಮುನ್ನ ಶಿಖರದ ಕೆಳಗಿನ ಕಮಾನು ನೋಡಿ.",
+      "experience": "ಒಂದು ಕಿಟಕಿ ಅಳತೆಯಾಗಿ ಇಟ್ಟು ಗೇಟಿನಿಂದ ಕಾಣುವ ಕಿಟಕಿ ಎಣಿಸಿ. ಪಾದಚಾರಿ ಮಾರ್ಗದಲ್ಲಿ ಸರಿದು ಗೋಪುರ ಮರೆಮಾಡುವ ಭಾಗ ನೋಡಿ.",
+      "when": "ಕಬ್ಬನ್ ರಸ್ತೆಯಲ್ಲಿ ಹಗಲು ಬನ್ನಿ. ಪ್ರಾರ್ಥನೆ ಮುಗಿಯುವ ಹೊತ್ತಿನ ದಟ್ಟಣೆ ತಪ್ಪಿಸಿ ಮಾರುಕಟ್ಟೆಗೆ ಮುನ್ನ ಹೊರನೋಟ ನೋಡಿ.",
+      "pair": "ಉದ್ದನೆಯ ಚರ್ಚಿನ ಮುಂಭಾಗ ಮತ್ತು ಮಾರುಕಟ್ಟೆಯ ಚಿಕ್ಕ ತ್ರಿಕೋನ ಮೇಲ್ಭಾಗ ಹೋಲಿಸಿ.",
+      "interest": "ಕಬ್ಬನ್ ರಸ್ತೆಯ ಸ್ಕಾಟಿಷ್ ಚರ್ಚಿನ ವಾಸ್ತುಶಿಲ್ಪ"
+    }
+  },
+  "russell-market": {
+    "next": "st-marys-basilica",
+    "en": {
+      "why": "The old market front is easiest to recognise above eye level. Beneath it the colours change from stall to stall as crates are emptied and flowers unpacked.",
+      "experience": "Choose one fruit and compare the way it is displayed by the crate and by the piece. Ask the selling unit before comparing two prices.",
+      "when": "Morning gives the best chance to see deliveries. If carts fill a passage, start at the outer shops and come back after unloading.",
+      "pair": "Walk towards the basilica spire and leave extra time at the crossings on busy trading mornings.",
+      "interest": "a historic market hall still busy with traders"
+    },
+    "kn": {
+      "why": "ಮೇಲೆ ನೋಡಿದರೆ ಹಳೆಯ ಮಾರುಕಟ್ಟೆಯ ಮುಂಭಾಗ ಕಾಣುತ್ತದೆ. ಕೆಳಗೆ ಪೆಟ್ಟಿಗೆ ತೆರೆದು ಹೂ ಬಿಡಿಸಿದಂತೆ ಮಳಿಗೆಗಳ ಬಣ್ಣ ಬದಲಾಗುತ್ತದೆ.",
+      "experience": "ಒಂದು ಹಣ್ಣನ್ನು ಪೆಟ್ಟಿಗೆ ಮತ್ತು ಬಿಡಿಯಾಗಿ ಇಟ್ಟ ರೀತಿ ಹೋಲಿಸಿ. ಬೆಲೆ ಹೋಲಿಸುವ ಮುನ್ನ ಅಳತೆ ಕೇಳಿ.",
+      "when": "ಸರಕು ಬರಲು ಬೆಳಗ್ಗೆ ಸೂಕ್ತ. ಗಾಡಿಗಳು ತುಂಬಿದ್ದರೆ ಹೊರ ಅಂಗಡಿಗಳಿಂದ ಆರಂಭಿಸಿ ಇಳಿಸಿದ ಮೇಲೆ ಮರಳಿ.",
+      "pair": "ಬೆಸಿಲಿಕಾದ ಶಿಖರದತ್ತ ನಡೆಯಿರಿ. ವ್ಯಾಪಾರ ಹೆಚ್ಚಿರುವ ಬೆಳಗ್ಗೆ ರಸ್ತೆ ದಾಟಲು ಸಮಯ ಬಿಡಿ.",
+      "interest": "ವ್ಯಾಪಾರಿಗಳಿಂದ ತುಂಬಿದ ಐತಿಹಾಸಿಕ ಮಾರುಕಟ್ಟೆ"
+    }
+  },
+  "st-johns-church-cleveland-town": {
+    "next": "st-francis-xavier-cathedral",
+    "en": {
+      "why": "The hill gives the tower a head start above the surrounding roofs. From nearer the church the length of the nave becomes as striking as its height.",
+      "experience": "Watch for the point on the approach where the tower first clears the trees. Compare that distant outline with the roof seen from Church Road.",
+      "when": "Come in daylight between services. If walking uphill takes longer than expected, keep the tower view and shorten the second stop.",
+      "pair": "Compare this single tower with the paired towers at Father Servanton Circle.",
+      "interest": "a single church tower on the hill"
+    },
+    "kn": {
+      "why": "ಬೆಟ್ಟದ ಕಾರಣ ಗೋಪುರ ಸುತ್ತಲಿನ ಛಾವಣಿಗಳ ಮೇಲೆ ಎದ್ದು ಕಾಣುತ್ತದೆ. ಹತ್ತಿರ ಬಂದಾಗ ಸಭಾಂಗಣದ ಉದ್ದವೂ ಗಮನ ಸೆಳೆಯುತ್ತದೆ.",
+      "experience": "ಮರಗಳ ಮೇಲೆ ಗೋಪುರ ಮೊದಲು ಕಾಣುವ ಜಾಗ ಗಮನಿಸಿ. ದೂರದ ಆಕಾರವನ್ನು ಚರ್ಚ್ ರಸ್ತೆಯಿಂದ ಕಾಣುವ ಛಾವಣಿಗೆ ಹೋಲಿಸಿ.",
+      "when": "ಪ್ರಾರ್ಥನೆಗಳ ಮಧ್ಯೆ ಹಗಲು ಬನ್ನಿ. ಏರಲು ಹೆಚ್ಚು ಸಮಯ ಬೇಕಾದರೆ ಗೋಪುರ ನೋಡಿ ಮುಂದಿನ ಭೇಟಿ ಚಿಕ್ಕದಾಗಿಸಿ.",
+      "pair": "ಒಂದೇ ಗೋಪುರವನ್ನು ಫಾದರ್ ಸರ್ವಾಂಟನ್ ವೃತ್ತದ ಜೋಡಿ ಗೋಪುರಗಳಿಗೆ ಹೋಲಿಸಿ.",
+      "interest": "ಬೆಟ್ಟದ ಮೇಲಿನ ಚರ್ಚಿನ ಒಂಟಿ ಗೋಪುರ"
+    }
+  },
+  "st-francis-xavier-cathedral": {
+    "next": "st-johns-church-cleveland-town",
+    "en": {
+      "why": "The front is built around a strong centre line. From the side of the circle one tower appears wider, while from the forecourt the two balance each other.",
+      "experience": "Find the central arch from a spot away from the doors. Follow its curve up to the space between the towers and compare the openings on both sides.",
+      "when": "Check Mass times before setting off. Leave the forecourt free as the congregation arrives and return when the doors are less busy.",
+      "pair": "Head towards Church Road for a second view of how a tower marks a neighbourhood skyline.",
+      "interest": "the symmetry of the cathedral towers"
+    },
+    "kn": {
+      "why": "ವೃತ್ತದ ಬದಿಯಿಂದ ಒಂದು ಗೋಪುರ ಅಗಲವಾಗಿ ಕಾಣುತ್ತದೆ. ಅಂಗಳದಿಂದ ಎರಡೂ ಮಧ್ಯರೇಖೆಯ ಬದಿಯಲ್ಲಿ ಸಮವಾಗಿ ಕಾಣುತ್ತವೆ.",
+      "experience": "ಬಾಗಿಲಿನಿಂದ ದೂರ ನಿಂತು ಮಧ್ಯದ ಕಮಾನಿನಿಂದ ಗೋಪುರಗಳ ನಡುವಿನ ಜಾಗದವರೆಗೆ ನೋಡಿ. ಎರಡೂ ಬದಿಯ ಕಿಟಕಿಗಳನ್ನು ಹೋಲಿಸಿ.",
+      "when": "ಬಲಿಪೂಜೆಯ ಸಮಯ ನೋಡಿ. ಜನ ಬರುವಾಗ ಅಂಗಳ ಬಿಡಿ, ದಟ್ಟಣೆ ಕಡಿಮೆಯಾದ ಮೇಲೆ ಮರಳಿ.",
+      "pair": "ಬಡಾವಣೆಯ ಆಕಾಶರೇಖೆಯಲ್ಲಿ ಗೋಪುರ ಕಾಣುವ ಇನ್ನೊಂದು ಬಗೆ ನೋಡಲು ಚರ್ಚ್ ರಸ್ತೆಯತ್ತ ಹೋಗಿ.",
+      "interest": "ಕೆಥೆಡ್ರಲ್ ಗೋಪುರಗಳ ಸಮಮಿತಿ"
+    }
+  },
+  "coles-park": {
+    "next": "st-johns-church-cleveland-town",
+    "en": {
+      "why": "The pavilion gives a natural halfway pause for a walk through Fraser Town. The gaps between mature trees offer longer views than the shaded entrance suggests.",
+      "experience": "Follow the same tree canopy from two sides of the loop. See where branches meet above the path and where the pavilion becomes visible again.",
+      "when": "Pick a cooler walking session and check closing time before settling down at the pavilion. Keep the hill walk for daylight.",
+      "pair": "Use the garden as a rest before the climb towards St John’s Hill.",
+      "interest": "a shaded rest on a Fraser Town walk"
+    },
+    "kn": {
+      "why": "ಫ್ರೇಸರ್ ಟೌನ್ ನಡಿಗೆಯಲ್ಲಿ ಮಂಟಪ ವಿಶ್ರಾಂತಿಗೆ ಸೂಕ್ತ. ಮರಗಳ ನಡುವಿನಿಂದ ಪ್ರವೇಶದಲ್ಲಿ ತೋರುವುದಕ್ಕಿಂತ ದೂರದ ನೋಟ ಸಿಗುತ್ತದೆ.",
+      "experience": "ಸುತ್ತಿನ ಎರಡೂ ಕಡೆಯಿಂದ ಒಂದೇ ಮರ ನೋಡಿ. ದಾರಿಯ ಮೇಲೆ ರೆಂಬೆಗಳು ಸೇರುವ ಮತ್ತು ಮಂಟಪ ಮತ್ತೆ ಕಾಣುವ ಜಾಗ ಗಮನಿಸಿ.",
+      "when": "ತಂಪಾದ ಅವಧಿ ಆರಿಸಿ ಮಂಟಪದಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳುವ ಮುನ್ನ ಮುಚ್ಚುವ ಸಮಯ ನೋಡಿ. ಬೆಟ್ಟಕ್ಕೆ ಹಗಲಿನಲ್ಲಿ ಹೋಗಿ.",
+      "pair": "ಸೇಂಟ್ ಜಾನ್ಸ್ ಬೆಟ್ಟ ಏರುವ ಮುನ್ನ ಉದ್ಯಾನದಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
+      "interest": "ಫ್ರೇಸರ್ ಟೌನ್ ನಡಿಗೆಯಲ್ಲಿ ನೆರಳಿನ ವಿಶ್ರಾಂತಿ"
+    }
+  },
+  "holy-ghost-church": {
+    "next": "richards-park",
+    "en": {
+      "why": "The broad arch gathers the separate doors and towers into one view. A short stop at the gate gives the proportions of the whole church before you approach the porch.",
+      "experience": "Trace the outer line of the arch and compare its width with one tower. Step aside from the main approach to see the depth of the entrance.",
+      "when": "Choose daylight outside Mass. If people are gathering, start at the garden and come back once the entrance clears.",
+      "pair": "Check the garden session before leaving the church so the walk ends at an open gate.",
+      "interest": "the broad arch of a neighbourhood parish"
+    },
+    "kn": {
+      "why": "ಅಗಲ ಕಮಾನಿನ ನಡುವೆ ಬಾಗಿಲು ಮತ್ತು ಗೋಪುರಗಳು ಒಂದೇ ನೋಟದಲ್ಲಿ ಕಾಣುತ್ತವೆ. ಮುಖಮಂಟಪಕ್ಕೆ ಮುನ್ನ ಗೇಟಿನಿಂದ ಇಡೀ ಕಟ್ಟಡ ನೋಡಿ.",
+      "experience": "ಕಮಾನಿನ ಹೊರರೇಖೆಯ ಅಗಲವನ್ನು ಒಂದು ಗೋಪುರಕ್ಕೆ ಹೋಲಿಸಿ. ಮುಖ್ಯ ದಾರಿಯಿಂದ ಬದಿಗೆ ಸರಿದು ಪ್ರವೇಶದ ಆಳ ನೋಡಿ.",
+      "when": "ಬಲಿಪೂಜೆಯ ಹೊರತಾಗಿ ಹಗಲು ಬನ್ನಿ. ಜನ ಸೇರುತ್ತಿದ್ದರೆ ಉದ್ಯಾನ ಮೊದಲು ನೋಡಿ ಬಳಿಕ ಮರಳಿ.",
+      "pair": "ನಡಿಗೆ ಕೊನೆಯಲ್ಲಿ ಗೇಟು ತೆರೆದಿರಲು ಚರ್ಚಿನಿಂದ ಹೊರಡುವ ಮುನ್ನ ಉದ್ಯಾನದ ಸಮಯ ನೋಡಿ.",
+      "interest": "ಬಡಾವಣೆಯ ಚರ್ಚಿನ ವಿಶಾಲ ಕಮಾನು"
+    }
+  },
+  "richards-park": {
+    "next": "holy-ghost-church",
+    "en": {
+      "why": "The pavilion is a useful landmark in a garden where much of the view is green. A single circuit shows how shade shifts from the perimeter to the central paths.",
+      "experience": "Choose a bench with a view of the pavilion. Follow the line of trunks behind it and look for the point where the path curves out of sight.",
+      "when": "Use the first part of a posted session if you want time to sit. Leave before closing for the walk through Richards Town.",
+      "pair": "Continue to the parish church while there is daylight on the twin towers.",
+      "interest": "a quiet garden circuit around a pavilion"
+    },
+    "kn": {
+      "why": "ಹಸಿರಿನ ನಡುವೆ ಮಂಟಪ ದಾರಿ ಗುರುತಾಗುತ್ತದೆ. ಒಂದು ಸುತ್ತಿನಲ್ಲಿ ಅಂಚಿನಿಂದ ಮಧ್ಯದ ದಾರಿಯವರೆಗೆ ನೆರಳು ಬದಲಾಗುವುದು ಕಾಣುತ್ತದೆ.",
+      "experience": "ಮಂಟಪ ಕಾಣುವ ಆಸನ ಆರಿಸಿ. ಹಿಂಬದಿಯ ಮರಗಳ ಸಾಲಿನ ನಡುವೆ ದಾರಿ ತಿರುಗಿ ಮರೆಯಾಗುವ ಜಾಗ ಹುಡುಕಿ.",
+      "when": "ಕುಳಿತುಕೊಳ್ಳಲು ಅವಧಿಯ ಆರಂಭದಲ್ಲೇ ಬನ್ನಿ. ರಿಚರ್ಡ್ಸ್ ಟೌನ್ ನಡಿಗೆಗೆ ಮುಚ್ಚುವ ಮುನ್ನ ಹೊರಡಿ.",
+      "pair": "ಜೋಡಿ ಗೋಪುರಗಳ ಮೇಲೆ ಬೆಳಕಿರುವಾಗಲೇ ಚರ್ಚಿನತ್ತ ಮುಂದುವರಿಯಿರಿ.",
+      "interest": "ಮಂಟಪದ ಸುತ್ತ ಶಾಂತ ನಡಿಗೆ"
+    }
+  },
+  "cooke-town-high-street-childrens-park": {
+    "next": "richards-park",
+    "en": {
+      "why": "This is the stop to choose when a child needs active play between longer street walks. The compact layout makes it worth picking a meeting point before everyone spreads out.",
+      "experience": "Walk the edge together first. Let children choose equipment suited to their age and show them where to return for water before starting a second round.",
+      "when": "Try the cooler part of the opening session. After rain inspect seats and steps before play and switch to a walk if surfaces are wet.",
+      "pair": "For a quieter finish take the street route to the shaded garden in Richards Town.",
+      "interest": "a play break for children on High Street"
+    },
+    "kn": {
+      "why": "ದೀರ್ಘ ನಡಿಗೆಯ ನಡುವೆ ಮಕ್ಕಳ ಆಟಕ್ಕೆ ಇದು ಸೂಕ್ತ. ಚಿಕ್ಕ ಉದ್ಯಾನದಲ್ಲಿ ಚದುರುವ ಮುನ್ನ ಭೇಟಿಯ ಜಾಗ ಆರಿಸಿ.",
+      "experience": "ಮೊದಲು ಒಟ್ಟಿಗೆ ಅಂಚಿನಲ್ಲಿ ನಡೆಯಿರಿ. ವಯಸ್ಸಿಗೆ ತಕ್ಕ ಆಟ ಆರಿಸಿ ಎರಡನೇ ಸುತ್ತಿಗೆ ಮುನ್ನ ನೀರು ಕುಡಿಯಲು ಮರಳುವ ಜಾಗ ತೋರಿಸಿ.",
+      "when": "ತಂಪಾದ ಸಮಯ ಆರಿಸಿ. ಮಳೆಯ ಬಳಿಕ ಆಸನ ಮತ್ತು ಮೆಟ್ಟಿಲು ನೋಡಿ, ಒದ್ದೆಯಾಗಿದ್ದರೆ ನಡಿಗೆ ಆರಿಸಿ.",
+      "pair": "ನೆಮ್ಮದಿಯ ಅಂತ್ಯಕ್ಕೆ ರಸ್ತೆಯ ಮೂಲಕ ರಿಚರ್ಡ್ಸ್ ಟೌನ್‌ನ ನೆರಳಿನ ಉದ್ಯಾನಕ್ಕೆ ಹೋಗಿ.",
+      "interest": "ಹೈ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿ ಮಕ್ಕಳ ಆಟದ ವಿರಾಮ"
+    }
+  }
+}

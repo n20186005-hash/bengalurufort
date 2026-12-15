@@ -4,6 +4,7 @@ import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 
 interface Props {
+  placeName?: string;
   title: string;
   description: string;
   image?: string | null;
@@ -15,6 +16,7 @@ interface Props {
   robots?: 'index,follow' | 'noindex,follow';
 }
 const {
+  placeName,
   title,
   description,
   image = '/images/bengaluru-fort-courtyard.jpg',
@@ -58,10 +60,10 @@ const defaultUrl = lang === defaultLanguage ? canonical : alternateAbsolute;
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content={isEnglish ? 'Bengaluru Fort' : 'ಬೆಂಗಳೂರು ಕೋಟೆ'} />
+    <meta name="apple-mobile-web-app-title" content={placeName ?? (isEnglish ? 'Bengaluru Fort' : 'ಬೆಂಗಳೂರು ಕೋಟೆ')} />
     <meta property="og:locale" content={isEnglish ? 'en_IN' : 'kn_IN'} />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={siteName} />
+    <meta property="og:site_name" content={placeName ?? siteName} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     {ogImage && <meta property="og:image" content={ogImage} />}
@@ -82,8 +84,8 @@ const defaultUrl = lang === defaultLanguage ? canonical : alternateAbsolute;
     </script>
   </head>
   <body class="fort-texture min-h-screen">
-    <Header lang={lang} />
+    <Header lang={lang} placeName={placeName} />
     <main><slot /></main>
-    <Footer lang={lang} />
+    <Footer lang={lang} placeName={placeName} />
   </body>
 </html>

@@ -1,15 +1,21 @@
 ---
 import Logo from './Logo.astro';
-interface Props { lang?: 'kn-IN' | 'en-IN'; }
-const { lang = 'kn-IN' } = Astro.props;
+interface Props { placeName?: string; lang?: 'kn-IN' | 'en-IN'; }
+const { placeName, lang = 'kn-IN' } = Astro.props;
 const en = lang === 'en-IN';
 const root = en ? '/en/' : '/';
 const topic=Astro.url.pathname.replace(/^\/en(?=\/)/,''); const switchHref = en ? topic : '/en'+(topic==='/'?'/':topic);
 ---
 <header class="sticky top-0 z-40 border-b border-fort-deep/10 bg-parchment/92 backdrop-blur">
   <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 lg:px-8">
-    <Logo lang={lang} />
+    {placeName ? <a class="min-w-0 max-w-lg text-base font-extrabold leading-snug text-fort-deep [overflow-wrap:anywhere] lg:text-xl" href="#visit-top">{placeName}</a> : <Logo lang={lang} />}
     <nav aria-label={en ? 'Main navigation' : 'ಮುಖ್ಯ ನ್ಯಾವಿಗೇಶನ್'} class="hidden items-center gap-5 text-sm font-semibold lg:flex">
+      {placeName ? <>
+        <a href="#highlights">{en ? 'Highlights' : 'ವಿಶೇಷತೆಗಳು'}</a>
+        <a href="#route">{en ? 'Route' : 'ಮಾರ್ಗ'}</a>
+        <a href="#faq">{en ? 'FAQ' : 'ಪ್ರಶ್ನೆಗಳು'}</a>
+        <a href={root+'nearby/'}>{en ? 'Nearby' : 'ಸುತ್ತಮುತ್ತ'}</a>
+      </> : <>
       <a class="focus-ring rounded hover:text-fort" href={`${root}#history`}>{en ? 'History' : 'ಇತಿಹಾಸ'}</a>
       <a class="focus-ring rounded hover:text-fort" href={`${root}#stories`}>{en ? 'Stories' : 'ಕಥೆಗಳು'}</a>
       <a class="focus-ring rounded hover:text-fort" href={`${root}#visit`}>{en ? 'Visit' : 'ಭೇಟಿ ಮಾಹಿತಿ'}</a>
@@ -20,10 +26,11 @@ const topic=Astro.url.pathname.replace(/^\/en(?=\/)/,''); const switchHref = en 
       <a class="focus-ring rounded hover:text-fort" href={`${root}#nearby`}>{en ? 'Nearby' : 'ಸುತ್ತಮುತ್ತ'}</a>
       <a class="focus-ring rounded hover:text-fort" href={`${root}#responsibility`}>{en ? 'Care' : 'ಜವಾಬ್ದಾರಿ'}</a>
       <a class="focus-ring rounded hover:text-fort" href={`${root}#faq`}>{en ? 'FAQ' : 'ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು'}</a>
+      </>}
     </nav>
-    <div class="flex items-center gap-2">
+    <div class="flex shrink-0 items-center gap-2">
       <a class="focus-ring rounded-full border border-fort/25 px-3 py-2 text-xs font-extrabold text-fort hover:bg-white" href={switchHref} hreflang={en ? 'kn' : 'en'}>{en ? 'ಕನ್ನಡ' : 'English'}</a>
-      <a class="focus-ring hidden rounded-full bg-fort px-4 py-2 text-sm font-bold text-white transition hover:bg-fort-deep sm:inline-flex" href={`${root}#map`}>{en ? 'View map' : 'ನಕ್ಷೆ ನೋಡಿ'}</a>
+      <a class="focus-ring hidden rounded-full bg-fort px-4 py-2 text-sm font-bold text-white transition hover:bg-fort-deep sm:inline-flex" href={placeName ? "#directions" : `${root}#map`}>{en ? 'View map' : 'ನಕ್ಷೆ ನೋಡಿ'}</a>
     </div>
   </div>
 </header>

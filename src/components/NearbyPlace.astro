@@ -1,4 +1,6 @@
 ---
+import plans from '../data/visit-plans.json';
+import { visitAdvice } from '../lib/visitAdvice';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import cantonmentGuides from '../data/cantonment-guides.json';
 import { groups, mapHref, nearbyRoot, placeHref, places, type Language, type Place } from '../lib/nearby';
@@ -6,6 +8,12 @@ interface Props { lang: Language; place: Place }
 const { lang, place } = Astro.props;
 const en = lang === 'en';
 const p = place[lang];
+const plan = plans[place.slug as keyof typeof plans];
+const story = plan[lang];
+const next = places.find(item => item.slug === plan.next)!;
+const pairedMinutes = place.minutes + next.minutes;
+const nextName = next[lang].name;
+const other = plans[next.slug as keyof typeof plans][lang];
 const guide = cantonmentGuides[place.slug as keyof typeof cantonmentGuides];
 const detail = guide?.[lang];
 const map = mapHref(place, guide?.mapQuery);
@@ -47,16 +55,20 @@ const notes = place.kind === 'temple' || place.kind === 'church'
   : place.kind === 'market'
     ? en ? 'Keep the loading lanes clear and carry small change.' : 'ಸರಕು ಸಾಗಣೆಯ ದಾರಿಯನ್ನು ತೆರವಾಗಿಡಿ ಮತ್ತು ಚಿಲ್ಲರೆ ಹಣ ಇಟ್ಟುಕೊಳ್ಳಿ.'
     : en ? 'Check the route back to the entrance before leaving the main path.' : 'ಮುಖ್ಯ ದಾರಿಯನ್ನು ಬಿಡುವ ಮುನ್ನ ಪ್ರವೇಶಕ್ಕೆ ಹಿಂತಿರುಗುವ ಮಾರ್ಗ ನೋಡಿ.';
-const keep = en ? 'Stay in central Bengaluru for a fort-and-museum trip. If this is your first stop, compare stays near the local approach on the map.' : 'ಕೋಟೆ ಮತ್ತು ವಸ್ತುಸಂಗ್ರಹಾಲಯಗಳ ಪ್ರವಾಸಕ್ಕೆ ಮಧ್ಯ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಉಳಿಯಿರಿ. ಇದು ಮೊದಲ ತಾಣವಾದರೆ ನಕ್ಷೆಯಲ್ಲಿ ಇಲ್ಲಿನ ಪ್ರವೇಶಕ್ಕೆ ಹತ್ತಿರದ ವಸತಿಗಳನ್ನು ಹೋಲಿಸಿ.';
+const keep = p.metro
+  ? en ? `For an early start, look for a room within walking distance of ${p.metro} metro or near ${p.address}. Compare the door-to-door journey to ${nextName} before booking.`
+       : `ಬೇಗ ಹೊರಡಲು ${p.metro} ಮೆಟ್ರೋಗೆ ನಡೆದು ಹೋಗಬಹುದಾದ ಅಥವಾ ${p.address} ಬಳಿ ಇರುವ ವಸತಿ ಆರಿಸಿ. ಕಾಯ್ದಿರಿಸುವ ಮುನ್ನ ${nextName} ತಲುಪುವ ಸಮಯ ಹೋಲಿಸಿ.`
+  : en ? `Use ${p.address} as your accommodation search point. Check the drive to the visitor entrance at your planned arrival time.`
+       : `${p.address} ಬಳಿ ವಸತಿ ಹುಡುಕಿ. ನೀವು ಬರುವ ಹೊತ್ತಿನಲ್ಲಿ ಪ್ರವೇಶಕ್ಕೆ ವಾಹನದಲ್ಲಿ ಬೇಕಾಗುವ ಸಮಯ ನೋಡಿ.`;
 const duration = en ? `About ${place.minutes} minutes` : `ಸುಮಾರು ${place.minutes} ನಿಮಿಷ`;
 const standardFaq = en ? [
-  [`Where is the entrance to ${p.name}?`, `Use the location pin for ${p.address}. ${transport}`],
+  [`Where is ${p.name}?`, `${p.address}, Bengaluru. Use the map in the directions section for the final approach.`],
   [`How long should I allow at ${p.name}?`, `${duration}. ${p.route}`],
   ['When should I arrive?', hours],
   ['What should I check before paying?', tickets],
   ['Where can I take a photo?', p.photoTip],
 ] : [
-  [`${p.name} ಪ್ರವೇಶ ಎಲ್ಲಿ?`, `${p.address} ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ. ${transport}`],
+  [`${p.name} ಎಲ್ಲಿದೆ?`, `${p.address}, ಬೆಂಗಳೂರು. ಕೊನೆಯ ಹಂತಕ್ಕೆ ದಾರಿ ವಿಭಾಗದ ನಕ್ಷೆ ನೋಡಿ.`],
   [`${p.name} ಭೇಟಿಗೆ ಎಷ್ಟು ಸಮಯ ಬೇಕು?`, `${duration}. ${p.route}`],
   ['ಯಾವ ಸಮಯದಲ್ಲಿ ಬರಬೇಕು?', hours],
   ['ಹಣ ಪಾವತಿಸುವ ಮುನ್ನ ಏನು ನೋಡಬೇಕು?', tickets],
@@ -68,8 +80,16 @@ const visitFaq = en
      ['Can I get there by public transport?', transport]]
   : [['ಚಿಕ್ಕ ಭೇಟಿಯಲ್ಲಿ ಯಾವುದಕ್ಕೆ ಆದ್ಯತೆ ಕೊಡಬೇಕು?', highlight],
      ['ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಯಲ್ಲಿ ಹೋಗಬಹುದೇ?', transport]];
-const faq = [...standardFaq, ...(p.practicalFaq ? [p.practicalFaq] : []), ...(detail ? [detail.faq] : []), ...visitFaq];
-const title = `${p.name} | ${en ? 'Visit, Directions & Tips' : 'ಭೇಟಿ, ಸಾರಿಗೆ ಮತ್ತು ಸಲಹೆಗಳು'}`;
+const extras = visitAdvice(place.kind, lang);
+const specific = p.practicalFaq ?? detail?.faq;
+const faq = [
+  ...standardFaq, ...visitFaq,
+  en ? ['What can I try while I am here?', story.experience] : ['ಇಲ್ಲಿ ಯಾವ ಅನುಭವ ಪಡೆಯಬಹುದು?', story.experience],
+  en ? [`How long would a visit including ${nextName} take?`, `Allow ${pairedMinutes} minutes at the two sites, plus travel and queues. ${story.pair}`]
+     : [`${nextName} ಕೂಡ ನೋಡಲು ಎಷ್ಟು ಸಮಯ ಬೇಕು?`, `ಎರಡೂ ತಾಣಗಳಿಗೆ ${pairedMinutes} ನಿಮಿಷ, ಪ್ರಯಾಣ ಮತ್ತು ಸಾಲಿಗೆ ಹೆಚ್ಚುವರಿ ಸಮಯ ಬೇಕು. ${story.pair}`],
+  ...extras.slice(0, 2), specific ?? extras[2]
+];
+const title = en ? `Things to Do at ${p.name} | Bengaluru Visitor Guide` : `${p.name} ಭೇಟಿಯಲ್ಲಿ ಏನು ನೋಡಬೇಕು? | ಬೆಂಗಳೂರು ಪ್ರವಾಸಿ ಮಾರ್ಗದರ್ಶಿ`;
 const photo = place.photo;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -82,10 +102,10 @@ const jsonLd = {
   ...(photo && { image: new URL(photo.image, Astro.site).href }),
 };
 ---
-<BaseLayout defaultLanguage="kn-IN" lang={en ? 'en-IN' : 'kn-IN'} title={title} description={p.description}
+<BaseLayout placeName={p.name} defaultLanguage="kn-IN" lang={en ? 'en-IN' : 'kn-IN'} title={title} description={p.description}
   image={photo?.image ?? null} imageAlt={photo ? p.name : undefined}
   alternatePath={placeHref(en ? 'kn' : 'en', place)} jsonLd={jsonLd}>
-  <div class="mx-auto max-w-7xl px-5 py-10 lg:px-8 lg:py-16">
+  <div id="visit-top" class="[overflow-wrap:anywhere] scroll-mt-40 mx-auto max-w-7xl px-5 py-10 lg:px-8 lg:py-16">
     <nav aria-label={en ? 'Breadcrumb' : 'ಪುಟದ ಹಾದಿ'}>
       <a class="font-bold text-fort underline" href={en ? '/en/' : '/'}>{en ? 'Bengaluru Fort' : 'ಬೆಂಗಳೂರು ಕೋಟೆ'}</a>
       <span aria-hidden="true"> / </span>
@@ -93,8 +113,9 @@ const jsonLd = {
     </nav>
     <section class="mt-7 grid items-start gap-7 lg:grid-cols-[1fr_auto]">
       <div>
-        <h1 class="section-title">{p.name}</h1>
+        <h1 class="section-title leading-snug">{p.name}</h1>
         <p class="mt-4 max-w-3xl text-lg leading-8">{p.description}</p>
+        <p class="mt-3 font-bold text-fort-deep">{duration} · {p.address}</p>
         <p class="mt-3 leading-7">{hours}</p>
         <div class="mt-5 flex flex-wrap gap-4">
           <a class="rounded-full bg-fort px-5 py-3 text-sm font-bold text-white" href={map}>{detail ? (en ? `Map for ${p.name}` : `${p.name} ನಕ್ಷೆ`) : (en ? 'Open Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆ ತೆರೆಯಿರಿ')}</a>
@@ -115,22 +136,40 @@ const jsonLd = {
         <a class="mt-3 inline-block font-bold text-fort underline" href={guide.source}>{en ? 'Management and history source' : 'ನಿರ್ವಹಣೆ ಮತ್ತು ಇತಿಹಾಸದ ಮೂಲ'}</a>
       </section>
     )}
-    <section class="mt-8 grid gap-5 md:grid-cols-3">
-      {[
-        [en ? 'Explore the site' : 'ತಾಣವನ್ನು ಅನ್ವೇಷಿಸಿ', p.description],
-        [en ? 'Planning your visit' : 'ಭೇಟಿಯ ಯೋಜನೆ', p.route],
-        [en ? 'Site highlights' : 'ತಾಣದ ಮುಖ್ಯ ಆಕರ್ಷಣೆಗಳು', highlight],
-      ].map(([heading, body]) => <article class="arch-card p-6">
-        <h2 class="text-xl font-extrabold">{heading}</h2><p class="mt-3 leading-7">{body}</p>
-      </article>)}
+    <section id="highlights" class="scroll-mt-36 mt-10 max-w-4xl">
+      <h2 class="text-2xl font-extrabold">{en ? `Why visit ${p.name}?` : `${p.name} ಭೇಟಿ ಏಕೆ ವಿಶೇಷ?`}</h2>
+      <p class="mt-3 text-lg leading-8">{story.why}</p>
+      {!guide && p.operator && <p class="mt-3"><strong>{en ? 'Managing institution' : 'ನಿರ್ವಹಣಾ ಸಂಸ್ಥೆ'}</strong> · {p.operator}</p>}
+      {!guide && place.source && <a class="mt-3 inline-block font-bold text-fort underline" href={place.source}>{en ? 'Visitor information and sources' : 'ಸಂದರ್ಶಕ ಮಾಹಿತಿ ಮತ್ತು ಮೂಲಗಳು'}</a>}
     </section>
-    <div class="mt-12 grid gap-5 md:grid-cols-2">
-      {!guide && <section class="arch-card p-6">
-        <h2 class="text-2xl font-extrabold">{en ? 'About the landmark' : 'ತಾಣದ ಪರಿಚಯ'}</h2>
-        <p class="mt-3 leading-7">{p.description}</p>
-        {p.operator && <p class="mt-3 leading-7"><strong>{en ? 'Managing institution' : 'ನಿರ್ವಹಣಾ ಸಂಸ್ಥೆ'}</strong> · {p.operator}</p>}
-        {place.source && <a class="mt-3 inline-block font-bold text-fort underline" href={place.source}>{en ? 'Visitor information and sources' : 'ಸಂದರ್ಶಕ ಮಾಹಿತಿ ಮತ್ತು ಮೂಲಗಳು'}</a>}
-      </section>}
+    <section class="mt-10">
+      <h2 class="text-2xl font-extrabold">{en ? `Things to do at ${p.name}` : `${p.name} ಭೇಟಿಯಲ್ಲಿ ಏನು ನೋಡಬೇಕು?`}</h2>
+      <ol class="mt-5 grid gap-5 lg:grid-cols-3">
+        {[
+          [en ? 'What to look for' : 'ಗಮನಿಸಬೇಕಾದ ವಿಶೇಷತೆ', highlight],
+          [en ? 'A local experience' : 'ಸ್ಥಳೀಯ ಅನುಭವ', story.experience],
+          [en ? 'Photo viewpoint' : 'ಛಾಯಾಚಿತ್ರದ ಸ್ಥಳ', p.photoTip],
+        ].map(([heading, body],i) => <li class="arch-card p-6">
+          <h3 class="text-xl font-extrabold"><span class="text-fort">{i+1}. </span>{heading}</h3>
+          <p class="mt-3 leading-7">{body}</p>
+        </li>)}
+      </ol>
+    </section>
+    <div id="route" class="scroll-mt-36 mt-8 grid gap-5 md:grid-cols-2">
+      <section class="arch-card p-6">
+        <h2 class="text-2xl font-extrabold">{en ? 'Suggested itinerary' : 'ಸೂಚಿಸಿದ ಪ್ರವಾಸ ಕ್ರಮ'}</h2>
+        <p class="mt-3 font-bold">1. {p.name} · {duration}</p>
+        <p class="mt-2 leading-7">{p.route}</p>
+        {detail && <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">{detail.steps.map(step => <li>{step}</li>)}</ol>}
+        <h3 class="mt-5 font-bold">2. <a class="text-fort underline" href={placeHref(lang,next)}>{nextName}</a> · {next.minutes} {en ? 'minutes' : 'ನಿಮಿಷ'}</h3>
+        <p class="mt-2 leading-7">{story.pair}</p>
+      </section>
+      <section class="arch-card p-6">
+        <h2 class="text-2xl font-extrabold">{en ? 'Best time to visit' : 'ಭೇಟಿಗೆ ಸೂಕ್ತ ಸಮಯ'}</h2>
+        <p class="mt-3 leading-7">{story.when}</p>
+        <h3 class="mt-5 font-bold">{en ? 'Getting there' : 'ತಲುಪುವ ವಿಧಾನ'}</h3>
+        <p class="mt-2 leading-7">{transport}</p>
+      </section>
       <section class="arch-card p-6">
         <h2 class="text-2xl font-extrabold">{en ? 'Visit at a glance' : 'ಭೇಟಿಯ ಮುಖ್ಯ ಮಾಹಿತಿ'}</h2>
         <table class="mt-3 w-full text-left leading-7"><tbody>
@@ -142,41 +181,19 @@ const jsonLd = {
           {p.metro && <tr><th scope="row" class="py-1 pr-4 align-top font-bold">{en ? 'Approach by metro' : 'ಮೆಟ್ರೋ ಮೂಲಕ'}</th><td class="py-1 align-top">{p.metro}</td></tr>}
         </tbody></table>
       </section>
-      {[
-        [en ? 'Opening hours' : 'ತೆರೆಯುವ ಸಮಯ', hours, true],
-        [en ? 'Tickets and costs' : 'ಟಿಕೆಟ್ ಮತ್ತು ವೆಚ್ಚ', tickets, true],
-        [en ? 'Getting there' : 'ತಲುಪುವ ವಿಧಾನ', transport, false],
-        [en ? 'What to look for' : 'ಗಮನಿಸಬೇಕಾದ ವಿಶೇಷತೆ', highlight, false],
-      ].map(([heading, body, withSource]) => (
-        <section class="arch-card p-6">
-          <h2 class="text-2xl font-extrabold">{heading}</h2>
-          <p class="mt-3 leading-7">{body}</p>
-          {withSource && <a class="mt-3 inline-block font-bold text-fort underline" href={source}>{en ? 'Check visitor information' : 'ಸಂದರ್ಶಕ ಮಾಹಿತಿ ನೋಡಿ'}</a>}
-        </section>
-      ))}
       <section class="arch-card p-6">
-        <h2 class="text-2xl font-extrabold">{en ? 'Suggested route' : 'ಸೂಚಿಸಿದ ವೀಕ್ಷಣಾ ದಾರಿ'}</h2>
-        <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">
-          {detail ? detail.steps.map(step => <li>{step}</li>) : <>
-          <li>{en ? `Start at the mapped entrance in ${p.address}.` : `${p.address} ಪ್ರದೇಶದ ನಕ್ಷೆಯ ಪ್ರವೇಶದಿಂದ ಆರಂಭಿಸಿ.`}</li>
-          <li>{p.route}</li>
-          <li>{p.photoTip}</li>
-          </>}
-        </ol>
+        <h2 class="text-2xl font-extrabold">{en ? 'Practical tips' : 'ಭೇಟಿಯ ಸಲಹೆಗಳು'}</h2>
+        <p class="mt-3 leading-7">{notes}</p>
+        <a class="mt-3 inline-block font-bold text-fort underline" href={source}>{en ? 'Check visitor information' : 'ಸಂದರ್ಶಕ ಮಾಹಿತಿ ನೋಡಿ'}</a>
+        <h3 class="mt-5 font-bold">{en ? 'Where to stay' : 'ಎಲ್ಲಿ ಉಳಿಯುವುದು'}</h3>
+        <p class="mt-2 leading-7">{keep}</p>
       </section>
-      {[
-        [en ? 'Visitor tips' : 'ಸಂದರ್ಶಕ ಸಲಹೆಗಳು', detail ? `${p.route} ${notes}` : notes, false],
-        [en ? 'Photo viewpoint' : 'ಛಾಯಾಚಿತ್ರದ ಸ್ಥಳ', p.photoTip, false],
-        [en ? 'Where to stay' : 'ಎಲ್ಲಿ ಉಳಿಯುವುದು', keep, false],
-      ].map(([heading, body]) => <section class="arch-card p-6">
-        <h2 class="text-2xl font-extrabold">{heading}</h2><p class="mt-3 leading-7">{body}</p>
-      </section>)}
       <section id="reviews" class="arch-card scroll-mt-24 p-6">
         <h2 class="text-2xl font-extrabold">{en ? 'Visitor ratings and reviews' : 'ಸಂದರ್ಶಕರ ರೇಟಿಂಗ್ ಮತ್ತು ವಿಮರ್ಶೆಗಳು'}</h2>
         <p class="mt-3 leading-7">{en ? 'Read the latest rating, review count and visitor photos for this place on Google Maps.' : 'ಈ ತಾಣದ ಇತ್ತೀಚಿನ ರೇಟಿಂಗ್, ವಿಮರ್ಶೆಗಳ ಸಂಖ್ಯೆ ಮತ್ತು ಸಂದರ್ಶಕರ ಚಿತ್ರಗಳನ್ನು ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ.'}</p>
         <a class="mt-3 inline-block font-bold text-fort underline" href={map}>{en ? 'Open ratings on Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ರೇಟಿಂಗ್ ನೋಡಿ'}</a>
       </section>
-      <section class="arch-card p-6">
+      <section id="directions" class="arch-card scroll-mt-36 p-6">
         <h2 class="text-2xl font-extrabold">{en ? 'Address and directions' : 'ವಿಳಾಸ ಮತ್ತು ದಾರಿ'}</h2>
         <p class="mt-3 leading-7">{p.address}, {en ? 'Bengaluru, Karnataka' : 'ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ'}</p>
         <a class="mt-3 inline-block font-bold text-fort underline" href={map}>{en ? 'Get directions on Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ದಾರಿ ನೋಡಿ'}</a>
@@ -191,7 +208,13 @@ const jsonLd = {
         </figure>)}
       </div>
     </section>}
-    <section class="mt-12">
+    <section class="mt-10 max-w-4xl">
+      <h2 class="text-2xl font-extrabold">{en ? 'How much time is enough?' : 'ಎಷ್ಟು ಸಮಯ ಸಾಕು?'}</h2>
+      <p class="mt-3 leading-7">{en ? `Allow ${place.minutes} minutes for ${p.name}. With ${nextName}, the two visits total ${pairedMinutes} minutes before travel and queues.` : `${p.name} ಭೇಟಿಗೆ ${place.minutes} ನಿಮಿಷ ಮೀಸಲಿಡಿ. ${nextName} ಸೇರಿಸಿದರೆ ಪ್ರಯಾಣ ಮತ್ತು ಸಾಲಿನ ಹೊರತಾಗಿ ಒಟ್ಟು ${pairedMinutes} ನಿಮಿಷ ಬೇಕು.`}</p>
+      <h2 class="mt-8 text-2xl font-extrabold">{en ? `Is ${p.name} worth a stop?` : `${p.name} ಭೇಟಿ ನಿಮಗೆ ಸೂಕ್ತವೇ?`}</h2>
+      <p class="mt-3 leading-7">{en ? `Choose ${p.name} for ${story.interest}. If you prefer ${other.interest}, give more time to ${nextName}.` : `${story.interest} ನಿಮಗೆ ಇಷ್ಟವಾದರೆ ${p.name} ಆರಿಸಿ. ${other.interest} ಹೆಚ್ಚು ಇಷ್ಟವಾದರೆ ${nextName} ಭೇಟಿಗೆ ಹೆಚ್ಚು ಸಮಯ ಕೊಡಿ.`}</p>
+    </section>
+    <section id="faq" class="scroll-mt-36 mt-12">
       <h2 class="section-title">{en ? 'Frequently asked questions' : 'ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು'}</h2>
       <div class="mt-4 divide-y divide-fort/20">
         {faq.map(([q, a]) => (
