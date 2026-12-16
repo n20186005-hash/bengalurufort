@@ -611,7 +611,7 @@
     "source": "",
     "en": {
       "name": "Ulsoor Lake",
-      "address": "Ulsoor, near Kensington Road",
+      "address": "Ulsoor Lake Entry Gate, opposite Hermit Colony, Halasuru",
       "metro": "Halasuru",
       "operator": "",
       "description": "The wide water surface and small islands make this central lake a contrast to the surrounding streets.",
@@ -623,7 +623,7 @@
     },
     "kn": {
       "name": "ಹಲಸೂರು ಕೆರೆ",
-      "address": "ಹಲಸೂರು, ಕೆನ್ಸಿಂಗ್ಟನ್ ರಸ್ತೆ ಬಳಿ",
+      "address": "ಹಲಸೂರು ಕೆರೆ ಪ್ರವೇಶದ್ವಾರ, ಹರ್ಮಿಟ್ ಕಾಲೊನಿ ಎದುರು, ಹಲಸೂರು",
       "metro": "ಹಲಸೂರು",
       "operator": "",
       "description": "ವಿಶಾಲ ನೀರಿನ ಹರವು ಮತ್ತು ಸಣ್ಣ ದ್ವೀಪಗಳು ಮಧ್ಯ ಬೆಂಗಳೂರಿನ ಈ ಕೆರೆಯನ್ನು ಸುತ್ತಲಿನ ಬೀದಿಗಳಿಗಿಂತ ವಿಭಿನ್ನವಾಗಿಸುತ್ತವೆ.",
@@ -679,7 +679,7 @@
     "source": "https://sgssbangalore.com/",
     "en": {
       "name": "Sri Guru Singh Sabha Gurdwara Ulsoor",
-      "address": "Kensington Road, Ulsoor",
+      "address": "Gurdwara Road, Halasuru",
       "metro": "Trinity",
       "operator": "Sri Guru Singh Sabha",
       "description": "The lakeside Sikh place of worship is distinguished by its white frontage and domes.",
@@ -691,7 +691,7 @@
     },
     "kn": {
       "name": "ಶ್ರೀ ಗುರು ಸಿಂಗ್ ಸಭಾ ಗುರುದ್ವಾರ, ಹಲಸೂರು",
-      "address": "ಕೆನ್ಸಿಂಗ್ಟನ್ ರಸ್ತೆ, ಹಲಸೂರು",
+      "address": "ಗುರುದ್ವಾರ ರಸ್ತೆ, ಹಲಸೂರು",
       "metro": "ಟ್ರಿನಿಟಿ",
       "operator": "ಶ್ರೀ ಗುರು ಸಿಂಗ್ ಸಭಾ",
       "description": "ಕೆರೆ ಪಕ್ಕದ ಸಿಖ್ ಆರಾಧನಾ ತಾಣದ ಬಿಳಿ ಮುಂಭಾಗ ಮತ್ತು ಗುಮ್ಮಟಗಳು ವಿಶೇಷವಾಗಿ ಕಾಣುತ್ತವೆ.",
@@ -917,11 +917,11 @@
     "source": "",
     "en": {
       "name": "Sankey Tank",
-      "address": "Sankey Road, Sadashivanagar and Malleshwaram",
+      "address": "Sankey Tank entrance, 18th Cross Road, Kodandarampura, Malleshwaram",
       "metro": "Mantri Square Sampige Road",
       "operator": "",
       "description": "A lakeside path provides views across a reservoir dating from the nineteenth century.",
-      "route": "Choose a public entrance and follow the marked walking path, leaving time to return to the same gate.",
+      "route": "Start at the Malleshwaram gate on 18th Cross Road (2H5C+CPG). Follow the lakeside path and return to this gate for pickup.",
       "photoTip": "Use the shore path for reflections and watch for walkers before stopping.",
       "hours": "",
       "tickets": "",
@@ -929,11 +929,11 @@
     },
     "kn": {
       "name": "ಸ್ಯಾಂಕಿ ಕೆರೆ",
-      "address": "ಸ್ಯಾಂಕಿ ರಸ್ತೆ, ಸದಾಶಿವನಗರ ಮತ್ತು ಮಲ್ಲೇಶ್ವರ",
+      "address": "ಸ್ಯಾಂಕಿ ಕೆರೆ ಪ್ರವೇಶದ್ವಾರ, 18ನೇ ಅಡ್ಡರಸ್ತೆ, ಕೋದಂಡರಾಮಪುರ, ಮಲ್ಲೇಶ್ವರ",
       "metro": "ಮಂತ್ರಿ ಸ್ಕ್ವೇರ್ ಸಂಪಿಗೆ ರಸ್ತೆ",
       "operator": "",
       "description": "ಹತ್ತೊಂಬತ್ತನೇ ಶತಮಾನದ ಜಲಾಶಯದಾಚೆಯ ನೋಟ ಕೆರೆಯ ಪಕ್ಕದ ದಾರಿಯಲ್ಲಿ ಸಿಗುತ್ತದೆ.",
-      "route": "ಸಾರ್ವಜನಿಕ ಪ್ರವೇಶ ಆಯ್ದು ಗುರುತಿಸಿದ ನಡಿಗೆ ದಾರಿ ಹಿಡಿಯಿರಿ; ಅದೇ ಗೇಟಿಗೆ ಮರಳಲು ಸಮಯ ಉಳಿಸಿ.",
+      "route": "ಮಲ್ಲೇಶ್ವರದ 18ನೇ ಅಡ್ಡರಸ್ತೆಯ ಗೇಟಿನಿಂದ (2H5C+CPG) ಆರಂಭಿಸಿ. ಕೆರೆಯ ದಡದ ದಾರಿಯಲ್ಲಿ ನಡೆದು ವಾಹನ ಹತ್ತಲು ಇದೇ ಗೇಟಿಗೆ ಮರಳಿ.",
       "photoTip": "ಪ್ರತಿಬಿಂಬಗಳ ಚಿತ್ರಕ್ಕೆ ದಡದ ದಾರಿ ಬಳಸಿ; ನಿಲ್ಲುವಾಗ ಇತರ ಪಾದಚಾರಿಗಳ ಕಡೆ ಗಮನವಿರಲಿ.",
       "hours": "",
       "tickets": "",
@@ -1096,7 +1096,7 @@
     "source": "https://rangashankara.org/",
     "en": {
       "name": "Ranga Shankara",
-      "address": "JP Nagar 2nd Phase",
+      "address": "36/2, 8th Cross Road, JP Nagar 2nd Phase",
       "metro": "Rashtreeya Vidyalaya Road",
       "operator": "Sanket Trust",
       "description": "The JP Nagar theatre focuses on staged work and includes productions in multiple languages.",
@@ -1108,7 +1108,7 @@
     },
     "kn": {
       "name": "ರಂಗ ಶಂಕರ",
-      "address": "ಜೆ.ಪಿ. ನಗರ ಎರಡನೇ ಹಂತ",
+      "address": "36/2, 8ನೇ ಅಡ್ಡರಸ್ತೆ, ಜೆ.ಪಿ. ನಗರ 2ನೇ ಹಂತ",
       "metro": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾಲಯ ರಸ್ತೆ",
       "operator": "ಸಂಕೇತ್ ಟ್ರಸ್ಟ್",
       "description": "ಜೆ.ಪಿ. ನಗರದ ಈ ರಂಗಮಂದಿರ ಹಲವು ಭಾಷೆಗಳ ರಂಗಪ್ರಯೋಗಗಳನ್ನು ಆಯೋಜಿಸುತ್ತದೆ.",
@@ -1333,7 +1333,7 @@
     "source": "https://holyghostchurch.in/parish-history/",
     "en": {
       "name": "Holy Ghost Church, Richards Town",
-      "address": "Richards Town, Bengaluru 560084",
+      "address": "9/1 Clarke Road, Richards Town",
       "metro": "",
       "operator": "Redemptorist parish, Archdiocese of Bangalore",
       "description": "This Redemptorist parish is the church stop between Richards Park and Cooke Town. Look for the broad entrance arch and the paired towers framing the façade.",
@@ -1344,7 +1344,7 @@
     },
     "kn": {
       "name": "ಹೋಲಿ ಘೋಸ್ಟ್ ಚರ್ಚ್, ರಿಚರ್ಡ್ಸ್ ಟೌನ್",
-      "address": "ರಿಚರ್ಡ್ಸ್ ಟೌನ್, ಬೆಂಗಳೂರು 560084",
+      "address": "9/1 ಕ್ಲಾರ್ಕ್ ರಸ್ತೆ, ರಿಚರ್ಡ್ಸ್ ಟೌನ್",
       "metro": "",
       "operator": "ಬೆಂಗಳೂರು ಮಹಾಧರ್ಮಕ್ಷೇತ್ರದ ರಿಡೆಂಪ್ಟರಿಸ್ಟ್ ಪ್ಯಾರಿಷ್",
       "description": "ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್ ಮತ್ತು ಕುಕ್ ಟೌನ್ ನಡುವಿನ ಈ ಚರ್ಚ್ ರಿಡೆಂಪ್ಟರಿಸ್ಟ್ ಪ್ಯಾರಿಷ್‌ಗೆ ಸೇರಿದೆ. ಅಗಲವಾದ ಪ್ರವೇಶ ಕಮಾನು ಮತ್ತು ಮುಂಭಾಗದ ಎರಡು ಗೋಪುರಗಳು ನೋಡಿ.",
@@ -1365,7 +1365,7 @@
     "source": "https://indianexpress.com/article/cities/bangalore/richards-town-colonial-era-locality-old-world-charm-8922624/",
     "en": {
       "name": "Richards Park",
-      "address": "Richards Town, Bengaluru 560084",
+      "address": "Richards Town",
       "metro": "",
       "operator": "",
       "description": "The neighbourhood garden offers mature trees, shaded paths and a pavilion in the residential streets beside Fraser Town.",
@@ -1376,7 +1376,7 @@
     },
     "kn": {
       "name": "ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್",
-      "address": "ರಿಚರ್ಡ್ಸ್ ಟೌನ್, ಬೆಂಗಳೂರು 560084",
+      "address": "ರಿಚರ್ಡ್ಸ್ ಟೌನ್",
       "metro": "",
       "operator": "",
       "description": "ಫ್ರೇಸರ್ ಟೌನ್ ಪಕ್ಕದ ವಸತಿ ಬೀದಿಗಳ ಈ ಉದ್ಯಾನದಲ್ಲಿ ಬೆಳೆದ ಮರಗಳು, ನೆರಳಿನ ದಾರಿಗಳು ಮತ್ತು ಮಂಟಪವಿದೆ.",

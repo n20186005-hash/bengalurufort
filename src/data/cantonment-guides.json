@@ -38,8 +38,7 @@
           "kn": "ರಾತ್ರಿಯ ಬೆಳಕಿನಲ್ಲಿ ಗೋಪುರ ಮತ್ತು ಸಭಾಂಗಣ"
         }
       }
-    ],
-    "mapQuery": "CSI St Andrews Church, Cubbon Road, Bengaluru"
+    ]
   },
   "russell-market": {
     "source": "https://data.opencity.in/dataset/6442ea62-7f2d-49c2-9de1-320d6a5c1de1/resource/6c27af3a-3424-4329-9fd8-fd091716dc77/download/bccc-revised-new-english-speech-2026-27.pdf#page=10",
@@ -80,8 +79,7 @@
           "kn": "ಮಾರುಕಟ್ಟೆಯ ಜನನಿಬಿಡ ಮುಂಭಾಗ"
         }
       }
-    ],
-    "mapQuery": "Russell Market, Shivajinagar, Bengaluru"
+    ]
   },
   "st-johns-church-cleveland-town": {
     "source": "https://stjohnsbangalore.church/",
@@ -113,8 +111,7 @@
         "ಸೇಂಟ್ ಜಾನ್ಸ್ ಚರ್ಚ್ ಚರ್ಚ್ ರಸ್ತೆಯಲ್ಲಿದೆ. ಸೇಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಝೇವಿಯರ್ ಕ್ಯಾಥೆಡ್ರಲ್ ಪ್ರೊಮನೇಡ್ ರಸ್ತೆಯ ಫಾದರ್ ಸರ್ವಾಂಟನ್ ವೃತ್ತದಲ್ಲಿದೆ."
       ]
     },
-    "photos": [],
-    "mapQuery": "CSI St Johns Church, 132 Church Road, Cleveland Town, Bengaluru 560005"
+    "photos": []
   },
   "st-francis-xavier-cathedral": {
     "source": "https://demo.sfxcathedral.in/home/page/about",
@@ -155,8 +152,7 @@
           "kn": "ಕ್ಯಾಥೆಡ್ರಲ್ ಗೋಪುರ ಮತ್ತು ಪಕ್ಕದ ಗೋಡೆಯ ಓರೆ ನೋಟ"
         }
       }
-    ],
-    "mapQuery": "St Francis Xavier Cathedral, Father Servanton Circle, Promenade Road, Bengaluru 560005"
+    ]
   },
   "coles-park": {
     "source": "https://www.newindianexpress.com/cities/bengaluru/2012/Nov/26/coles-park-a-park-right-out-of-history--428233.html",
@@ -197,8 +193,7 @@
           "kn": "ಉದ್ಯಾನದ ದಾರಿಯ ತುದಿಯ ಮಂಟಪ"
         }
       }
-    ],
-    "mapQuery": "Coles Park Freedom Fighters Park, St Johns Road, Fraser Town, Bengaluru"
+    ]
   },
   "holy-ghost-church": {
     "source": "https://holyghostchurch.in/parish-history/",
@@ -239,8 +234,7 @@
           "kn": "ಚರ್ಚ್ ಮುಂಭಾಗ ಮತ್ತು ಪ್ರವೇಶ ದಾರಿ"
         }
       }
-    ],
-    "mapQuery": "Holy Ghost Church, Davis Road, Richards Town, Bengaluru 560084"
+    ]
   },
   "richards-park": {
     "source": "https://pms.bbmpgov.in/view-park/1081",
@@ -281,8 +275,7 @@
           "kn": "ರಿಚರ್ಡ್ಸ್ ಪಾರ್ಕ್‌ನ ಮರಗಳ ನೆರಳು ಮತ್ತು ಗಿಡಗಳು"
         }
       }
-    ],
-    "mapQuery": "Richards Park, Richards Town, Bengaluru 560084"
+    ]
   },
   "cooke-town-high-street-childrens-park": {
     "source": "https://bangaloremirror.indiatimes.com/bangalore/others/new-lease-on-life-for-cooke-towns-parks/articleshow/133447527.cms",
@@ -314,7 +307,6 @@
         "ಮಕ್ಕಳ ಆಟದ ಮೈದಾನ ಹೈ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿದೆ. ಮಿಲ್ಟನ್ ಸ್ಟ್ರೀಟ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಉದ್ಯಾನವಿದೆ. ವಾಹನದಿಂದ ಇಳಿಯುವ ಸ್ಥಳ ಆಯ್ಕೆ ಮಾಡುವಾಗ ಬೀದಿಯ ಹೆಸರು ಬಳಸಿ."
       ]
     },
-    "photos": [],
-    "mapQuery": "Children’s Park, High Street, Cooke Town, Bengaluru"
+    "photos": []
   }
 }

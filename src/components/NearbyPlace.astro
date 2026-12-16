@@ -3,7 +3,7 @@ import plans from '../data/visit-plans.json';
 import { visitAdvice } from '../lib/visitAdvice';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import cantonmentGuides from '../data/cantonment-guides.json';
-import { groups, mapHref, nearbyRoot, placeHref, places, type Language, type Place } from '../lib/nearby';
+import { groups, placeMaps, nearbyRoot, placeHref, places, type Language, type Place } from '../lib/nearby';
 interface Props { lang: Language; place: Place }
 const { lang, place } = Astro.props;
 const en = lang === 'en';
@@ -16,14 +16,14 @@ const nextName = next[lang].name;
 const other = plans[next.slug as keyof typeof plans][lang];
 const guide = cantonmentGuides[place.slug as keyof typeof cantonmentGuides];
 const detail = guide?.[lang];
-const map = mapHref(place, guide?.mapQuery);
+const { map, directions, reviews } = placeMaps(place);
 const group = groups.find(g => places.slice(g.start, g.end).some(item => item.slug === place.slug));
 const placeIndex = places.findIndex(item => item.slug === place.slug);
 const nearbyPlaces = placeIndex >= 33
   ? places.slice(Math.max(33, placeIndex - 2), placeIndex + 3)
   : group ? places.slice(group.start, group.end) : [];
 const siblings = nearbyPlaces.filter(item => item.slug !== place.slug).slice(0, 3);
-const source = place.visitSource || place.source || map;
+const source = place.visitSource || place.source || reviews;
 const accessByKind: Record<string, [string, string]> = {
   market: ['Morning is the best time to see the trade. Individual stalls set their own hours.', 'ವ್ಯಾಪಾರ ನೋಡಲು ಮುಂಜಾನೆ ಸೂಕ್ತ. ಪ್ರತಿ ಮಳಿಗೆಗೂ ಅದರದೇ ಸಮಯವಿದೆ.'],
   garden: ['Check gate hours and separate event hours on the horticulture department’s notice.', 'ಗೇಟಿನ ಸಮಯ ಮತ್ತು ಪ್ರತ್ಯೇಕ ಕಾರ್ಯಕ್ರಮದ ಸಮಯವನ್ನು ತೋಟಗಾರಿಕೆ ಇಲಾಖೆಯ ಪ್ರಕಟಣೆಯಲ್ಲಿ ನೋಡಿ.'],
@@ -191,12 +191,12 @@ const jsonLd = {
       <section id="reviews" class="arch-card scroll-mt-24 p-6">
         <h2 class="text-2xl font-extrabold">{en ? 'Visitor ratings and reviews' : 'ಸಂದರ್ಶಕರ ರೇಟಿಂಗ್ ಮತ್ತು ವಿಮರ್ಶೆಗಳು'}</h2>
         <p class="mt-3 leading-7">{en ? 'Read the latest rating, review count and visitor photos for this place on Google Maps.' : 'ಈ ತಾಣದ ಇತ್ತೀಚಿನ ರೇಟಿಂಗ್, ವಿಮರ್ಶೆಗಳ ಸಂಖ್ಯೆ ಮತ್ತು ಸಂದರ್ಶಕರ ಚಿತ್ರಗಳನ್ನು ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ನೋಡಿ.'}</p>
-        <a class="mt-3 inline-block font-bold text-fort underline" href={map}>{en ? 'Open ratings on Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ರೇಟಿಂಗ್ ನೋಡಿ'}</a>
+        <a class="mt-3 inline-block font-bold text-fort underline" href={reviews}>{en ? 'Open ratings on Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ರೇಟಿಂಗ್ ನೋಡಿ'}</a>
       </section>
       <section id="directions" class="arch-card scroll-mt-36 p-6">
         <h2 class="text-2xl font-extrabold">{en ? 'Address and directions' : 'ವಿಳಾಸ ಮತ್ತು ದಾರಿ'}</h2>
         <p class="mt-3 leading-7">{p.address}, {en ? 'Bengaluru, Karnataka' : 'ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ'}</p>
-        <a class="mt-3 inline-block font-bold text-fort underline" href={map}>{en ? 'Get directions on Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ದಾರಿ ನೋಡಿ'}</a>
+        <a class="mt-3 inline-block font-bold text-fort underline" href={directions}>{en ? 'Get directions on Google Maps' : 'ಗೂಗಲ್ ನಕ್ಷೆಯಲ್ಲಿ ದಾರಿ ನೋಡಿ'}</a>
       </section>
     </div>
     {guide && guide.photos.length > 0 && <section class="mt-12">

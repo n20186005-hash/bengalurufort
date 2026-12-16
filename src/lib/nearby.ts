@@ -1,3 +1,4 @@
+import pins from '../data/place-maps.json';
 import places from '../data/nearby.json';
 
 export { places };
@@ -5,8 +6,33 @@ export type Place = (typeof places)[number];
 export type Language = 'en' | 'kn';
 export const nearbyRoot = (lang: Language) => lang === 'en' ? '/en/nearby/' : '/nearby/';
 export const placeHref = (lang: Language, place: Place) => nearbyRoot(lang) + place.slug + '/';
-export const mapHref = (place: Place, query?: string) => 'https://www.google.com/maps/search/?api=1&query=' +
-  encodeURIComponent(query ?? `${place.en.name}, ${place.en.address}, Bengaluru, Karnataka, India`);
+interface MapPin {
+  query: string;
+  id?: string;
+  cid?: string;
+  reviewQuery?: string;
+  reviewId?: string;
+}
+
+function mapsUrl(query: string, id?: string, directions = false) {
+  const key = directions ? 'destination' : 'query';
+  const url = new URL(directions ? 'https://www.google.com/maps/dir/' : 'https://www.google.com/maps/search/');
+  url.searchParams.set('api', '1');
+  url.searchParams.set(key, query);
+  if (id) url.searchParams.set(key + '_place_id', id);
+  return url.href;
+}
+
+export function placeMaps(place: Place) {
+  const pin: MapPin = pins[place.slug as keyof typeof pins];
+  if (!pin) throw new Error('Missing map for ' + place.slug);
+  const map = pin.cid ? 'https://www.google.com/maps?cid=' + pin.cid : mapsUrl(pin.query, pin.id);
+  return {
+    map,
+    directions: mapsUrl(pin.query, pin.id, true),
+    reviews: pin.reviewQuery ? mapsUrl(pin.reviewQuery, pin.reviewId) : map,
+  };
+}
 
 export const groups = [
   { en: 'Old city and Lalbagh', kn: 'ಹಳೆಯ ನಗರ ಮತ್ತು ಲಾಲ್‌ಬಾಗ್', start: 0, end: 4 },
