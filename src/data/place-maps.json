@@ -1,7 +1,7 @@
 {
   "tipu-sultans-summer-palace": {
-    "query": "XH5F+PFR, Bengaluru, Karnataka, India",
-    "reviewQuery": "Tipu Sultan's Summer Palace, Tippu Sultan Palace Road, Chamrajpet, Bengaluru"
+    "query": "Tipu Sultan's Summer Palace, 42 Tippu Sultan Palace Road, Chamrajpet, Bengaluru",
+    "id": "ChIJAeY0tOQVrjsRdZ8hleP7aRo"
   },
   "kote-venkataramana-temple": {
     "query": "Kote Sri Prasanna Venkataramana Swamy Temple, Bengaluru, Karnataka",
@@ -20,7 +20,8 @@
     "id": "ChIJL2fQ53MWrjsRuN9D6aalLMY"
   },
   "visvesvaraya-museum": {
-    "query": "Visvesvaraya Industrial and Technological Museum, 5216 Kasturba Road, Bengaluru"
+    "query": "Visvesvaraya Industrial & Technological Museum, 5216 Kasturba Road, Bengaluru",
+    "id": "ChIJqyoigt8VrjsRp_hKR5Y_1X8"
   },
   "government-museum": {
     "query": "Government Museum, Bengaluru, Karnataka",
@@ -43,13 +44,16 @@
     "id": "ChIJN1ZKKUkWrjsRzxIVM363-LE"
   },
   "national-gallery-of-modern-art": {
-    "query": "National Gallery of Modern Art, 49 Palace Road, Vasanth Nagar, Bengaluru"
+    "query": "National Gallery of Modern Art (Bengaluru), Manikyavelu Mansion, 49 Palace Road, Bengaluru",
+    "id": "ChIJqZQybIEWrjsRezNLL4Ju2Gk"
   },
   "karnataka-chitrakala-parishath": {
-    "query": "Karnataka Chitrakala Parishath, 1 Kumarakrupa Road, Bengaluru"
+    "query": "Karnataka Chitrakala Parishath, Art Complex, 1 Kumarakrupa Road, Bengaluru",
+    "id": "ChIJzRxhID4WrjsRMW9WwS2aSzo"
   },
   "jawaharlal-nehru-planetarium": {
-    "query": "Jawaharlal Nehru Planetarium, High Grounds, Bengaluru 560001"
+    "query": "Jawaharlal Nehru Planetarium, High Grounds, Bengaluru 560001",
+    "id": "ChIJH1ja7WsWrjsRNSg89ukafXU"
   },
   "bengaluru-aquarium": {
     "query": "Namma Bengaluru Aquarium, Kasturba Road, Bengaluru",
@@ -89,8 +93,8 @@
     "id": "ChIJm8IVIPQVrjsRZA6a_jmd2pw"
   },
   "bugle-rock-park": {
-    "query": "WHV9+3QM, Bengaluru, Karnataka, India",
-    "reviewQuery": "Bugle Rock Park, Bull Temple Road, Basavanagudi, Bengaluru"
+    "query": "Bugle Rock Park, Bull Temple Road, Basavanagudi, Bengaluru",
+    "id": "ChIJmwJpvowVrjsR0JVGQxxLHms"
   },
   "gandhi-bhavan": {
     "query": "Gandhi Bhavana, Bengaluru, Karnataka",
@@ -107,8 +111,8 @@
     "reviewId": "ChIJzVAUlTIWrjsRJgrhXgyf-Gs"
   },
   "daksinamukha-nandi-temple": {
-    "query": "2H3C+QV3, Bengaluru, Karnataka, India",
-    "reviewQuery": "Sri Dakshinamukha Nandi Tirtha Kalyani Kshetra, 2nd Temple Street, Malleshwaram, Bengaluru"
+    "query": "Sri Dakshinamukha Nandi Tirtha Kalyaani Kshetra, 2nd Temple Street, Malleshwaram, Bengaluru",
+    "id": "ChIJ93YkFi4WrjsR5VI05lrnaiA"
   },
   "iskcon-bangalore": {
     "query": "ISKCON Bangalore, Hare Krishna Hill, Chord Road, Rajajinagar, Bengaluru",
@@ -120,7 +124,7 @@
   },
   "indian-music-experience": {
     "query": "Indian Music Experience Museum, Brigade Millenium Road, JP Nagar 7th Phase, Bengaluru",
-    "cid": "17536932179552111208"
+    "id": "ChIJq6oaOEcVrjsRaApSFOeyX_M"
   },
   "ranga-shankara": {
     "query": "Ranga Shankara, Bengaluru, Karnataka",

@@ -8,8 +8,7 @@ export const nearbyRoot = (lang: Language) => lang === 'en' ? '/en/nearby/' : '/
 export const placeHref = (lang: Language, place: Place) => nearbyRoot(lang) + place.slug + '/';
 interface MapPin {
   query: string;
-  id?: string;
-  cid?: string;
+  id: string;
   reviewQuery?: string;
   reviewId?: string;
 }
@@ -26,7 +25,7 @@ function mapsUrl(query: string, id?: string, directions = false) {
 export function placeMaps(place: Place) {
   const pin: MapPin = pins[place.slug as keyof typeof pins];
   if (!pin) throw new Error('Missing map for ' + place.slug);
-  const map = pin.cid ? 'https://www.google.com/maps?cid=' + pin.cid : mapsUrl(pin.query, pin.id);
+  const map = mapsUrl(pin.query, pin.id);
   return {
     map,
     directions: mapsUrl(pin.query, pin.id, true),
